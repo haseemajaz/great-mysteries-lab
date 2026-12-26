@@ -75,3 +75,8 @@ folder records exactly what existed on 26 December 2026:
   the distance ladder, not independent. Reconciling with Planck
   67.36 needs a 0.176 mag shift. Transit BLS on labelled synthetic
   curves recovered 59 of 60. No claim.
+- 26 Dec 2026: Computer science first attack, CDCL SAT solver built
+  and verified against brute force on 30 instances. VSIDS alone
+  solved 6 of 6 hard random n=150 against baseline 3 of 6, but timed
+  out on pigeonhole where baseline needed 322 conflicts. Structure
+  matters. P versus NP unsolved, shelf only. No claim.

@@ -1,0 +1,170 @@
+{
+  "php8_baseline": {
+    "status": "UNSAT",
+    "time_s": 0.2097311019897461,
+    "conflicts": 322
+  },
+  "php8_vsids_only": {
+    "status": "TIMEOUT"
+  },
+  "php8_phase_only": {
+    "status": "UNSAT",
+    "time_s": 1.3010573387145996,
+    "conflicts": 322
+  },
+  "php8_restarts_only": {
+    "status": "UNSAT",
+    "time_s": 0.675652027130127,
+    "conflicts": 322
+  },
+  "php8_full_bundle": {
+    "status": "TIMEOUT"
+  },
+  "php10_baseline": {
+    "status": "UNSAT",
+    "time_s": 5.128324747085571,
+    "conflicts": 1794
+  },
+  "php10_vsids_only": {
+    "status": "TIMEOUT"
+  },
+  "php10_phase_only": {
+    "status": "TIMEOUT"
+  },
+  "php10_restarts_only": {
+    "status": "TIMEOUT"
+  },
+  "php10_full_bundle": {
+    "status": "TIMEOUT"
+  },
+  "rand150_0_baseline": {
+    "status": "TIMEOUT"
+  },
+  "rand150_0_vsids_only": {
+    "status": "UNSAT",
+    "time_s": 5.199055433273315,
+    "conflicts": 2557
+  },
+  "rand150_0_phase_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_0_restarts_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_0_full_bundle": {
+    "status": "TIMEOUT"
+  },
+  "rand150_1_baseline": {
+    "status": "TIMEOUT"
+  },
+  "rand150_1_vsids_only": {
+    "status": "UNSAT",
+    "time_s": 4.574225902557373,
+    "conflicts": 2213
+  },
+  "rand150_1_phase_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_1_restarts_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_1_full_bundle": {
+    "status": "UNSAT",
+    "time_s": 4.4229736328125,
+    "conflicts": 2336
+  },
+  "rand150_2_baseline": {
+    "status": "SAT",
+    "time_s": 0.012788057327270508,
+    "conflicts": 14
+  },
+  "rand150_2_vsids_only": {
+    "status": "SAT",
+    "time_s": 0.011333227157592773,
+    "conflicts": 17
+  },
+  "rand150_2_phase_only": {
+    "status": "SAT",
+    "time_s": 0.00703740119934082,
+    "conflicts": 13
+  },
+  "rand150_2_restarts_only": {
+    "status": "SAT",
+    "time_s": 0.0071675777435302734,
+    "conflicts": 14
+  },
+  "rand150_2_full_bundle": {
+    "status": "SAT",
+    "time_s": 0.010910987854003906,
+    "conflicts": 14
+  },
+  "rand150_3_baseline": {
+    "status": "SAT",
+    "time_s": 0.6363115310668945,
+    "conflicts": 704
+  },
+  "rand150_3_vsids_only": {
+    "status": "SAT",
+    "time_s": 1.3490638732910156,
+    "conflicts": 829
+  },
+  "rand150_3_phase_only": {
+    "status": "SAT",
+    "time_s": 4.221605062484741,
+    "conflicts": 1742
+  },
+  "rand150_3_restarts_only": {
+    "status": "SAT",
+    "time_s": 1.5249617099761963,
+    "conflicts": 704
+  },
+  "rand150_3_full_bundle": {
+    "status": "SAT",
+    "time_s": 3.6958518028259277,
+    "conflicts": 2668
+  },
+  "rand150_4_baseline": {
+    "status": "TIMEOUT"
+  },
+  "rand150_4_vsids_only": {
+    "status": "SAT",
+    "time_s": 4.594218492507935,
+    "conflicts": 2548
+  },
+  "rand150_4_phase_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_4_restarts_only": {
+    "status": "TIMEOUT"
+  },
+  "rand150_4_full_bundle": {
+    "status": "SAT",
+    "time_s": 2.0752906799316406,
+    "conflicts": 2300
+  },
+  "rand150_5_baseline": {
+    "status": "SAT",
+    "time_s": 0.12657618522644043,
+    "conflicts": 334
+  },
+  "rand150_5_vsids_only": {
+    "status": "SAT",
+    "time_s": 0.11383295059204102,
+    "conflicts": 293
+  },
+  "rand150_5_phase_only": {
+    "status": "SAT",
+    "time_s": 0.9742157459259033,
+    "conflicts": 529
+  },
+  "rand150_5_restarts_only": {
+    "status": "SAT",
+    "time_s": 0.10477328300476074,
+    "conflicts": 334
+  },
+  "rand150_5_full_bundle": {
+    "status": "SAT",
+    "time_s": 4.706996917724609,
+    "conflicts": 4141
+  }
+}

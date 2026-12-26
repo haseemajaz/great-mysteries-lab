@@ -1,0 +1,1277 @@
+{
+  "timeout_s": 5.0,
+  "ratio": 4.26,
+  "groups": {
+    "random_3sat_n50": {
+      "baseline": {
+        "summary": {
+          "instances": 20,
+          "solved": 20,
+          "sat": 11,
+          "unsat": 9,
+          "timeout": 0,
+          "median_time_s": 0.012929439544677734,
+          "mean_time_s": 0.027459263801574707,
+          "median_decisions": 34.5,
+          "median_propagations": 436.5,
+          "median_conflicts": 26.5,
+          "total_time_s": 0.5491852760314941
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.01751399040222168,
+            "decisions": 43,
+            "propagations": 609,
+            "conflicts": 40,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311226
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.01443338394165039,
+            "decisions": 27,
+            "propagations": 353,
+            "conflicts": 21,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311227
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.00688624382019043,
+            "decisions": 28,
+            "propagations": 459,
+            "conflicts": 28,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.009566545486450195,
+            "decisions": 21,
+            "propagations": 146,
+            "conflicts": 8,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.014375448226928711,
+            "decisions": 50,
+            "propagations": 554,
+            "conflicts": 33,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.010202884674072266,
+            "decisions": 30,
+            "propagations": 320,
+            "conflicts": 18,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311231
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.06498908996582031,
+            "decisions": 28,
+            "propagations": 360,
+            "conflicts": 25,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311232
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.012767791748046875,
+            "decisions": 39,
+            "propagations": 615,
+            "conflicts": 40,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311233
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.013091087341308594,
+            "decisions": 48,
+            "propagations": 632,
+            "conflicts": 41,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311234
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.0741279125213623,
+            "decisions": 50,
+            "propagations": 656,
+            "conflicts": 44,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311235
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.00935673713684082,
+            "decisions": 43,
+            "propagations": 460,
+            "conflicts": 37,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311236
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.005028963088989258,
+            "decisions": 23,
+            "propagations": 176,
+            "conflicts": 11,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311237
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.06592249870300293,
+            "decisions": 20,
+            "propagations": 133,
+            "conflicts": 6,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311238
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.004828929901123047,
+            "decisions": 23,
+            "propagations": 50,
+            "conflicts": 0,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311239
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.005621671676635742,
+            "decisions": 65,
+            "propagations": 414,
+            "conflicts": 25,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311240
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.0695486068725586,
+            "decisions": 52,
+            "propagations": 671,
+            "conflicts": 44,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311241
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.05685067176818848,
+            "decisions": 28,
+            "propagations": 296,
+            "conflicts": 17,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311242
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.008269786834716797,
+            "decisions": 10,
+            "propagations": 110,
+            "conflicts": 4,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311243
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.07576274871826172,
+            "decisions": 50,
+            "propagations": 681,
+            "conflicts": 37,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311244
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.010040283203125,
+            "decisions": 54,
+            "propagations": 611,
+            "conflicts": 46,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311245
+          }
+        ]
+      },
+      "improved": {
+        "summary": {
+          "instances": 20,
+          "solved": 20,
+          "sat": 11,
+          "unsat": 9,
+          "timeout": 0,
+          "median_time_s": 0.015858173370361328,
+          "mean_time_s": 0.029111695289611817,
+          "median_decisions": 35.0,
+          "median_propagations": 443.0,
+          "median_conflicts": 32.0,
+          "total_time_s": 0.5822339057922363
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.06040787696838379,
+            "decisions": 49,
+            "propagations": 698,
+            "conflicts": 46,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311226
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.011972904205322266,
+            "decisions": 42,
+            "propagations": 439,
+            "conflicts": 31,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311227
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.06957221031188965,
+            "decisions": 36,
+            "propagations": 436,
+            "conflicts": 33,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.004415750503540039,
+            "decisions": 26,
+            "propagations": 177,
+            "conflicts": 11,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.07369017601013184,
+            "decisions": 59,
+            "propagations": 724,
+            "conflicts": 47,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.014266490936279297,
+            "decisions": 31,
+            "propagations": 417,
+            "conflicts": 24,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311231
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.008747577667236328,
+            "decisions": 29,
+            "propagations": 383,
+            "conflicts": 28,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311232
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.07316923141479492,
+            "decisions": 44,
+            "propagations": 594,
+            "conflicts": 42,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311233
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.009674549102783203,
+            "decisions": 34,
+            "propagations": 600,
+            "conflicts": 34,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311234
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.010315895080566406,
+            "decisions": 57,
+            "propagations": 702,
+            "conflicts": 51,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311235
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.06824851036071777,
+            "decisions": 31,
+            "propagations": 447,
+            "conflicts": 30,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311236
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.019338369369506836,
+            "decisions": 20,
+            "propagations": 151,
+            "conflicts": 10,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311237
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.0013728141784667969,
+            "decisions": 24,
+            "propagations": 178,
+            "conflicts": 8,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311238
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.0007467269897460938,
+            "decisions": 23,
+            "propagations": 50,
+            "conflicts": 0,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311239
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.01744985580444336,
+            "decisions": 56,
+            "propagations": 524,
+            "conflicts": 33,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311240
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.0319061279296875,
+            "decisions": 63,
+            "propagations": 805,
+            "conflicts": 58,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311241
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.005867481231689453,
+            "decisions": 23,
+            "propagations": 227,
+            "conflicts": 13,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311242
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.0014660358428955078,
+            "decisions": 11,
+            "propagations": 120,
+            "conflicts": 5,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311243
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.019876718521118164,
+            "decisions": 59,
+            "propagations": 875,
+            "conflicts": 47,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20311244
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.07972860336303711,
+            "decisions": 61,
+            "propagations": 699,
+            "conflicts": 57,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20311245
+          }
+        ]
+      }
+    },
+    "random_3sat_n100": {
+      "baseline": {
+        "summary": {
+          "instances": 10,
+          "solved": 10,
+          "sat": 6,
+          "unsat": 4,
+          "timeout": 0,
+          "median_time_s": 0.2529261112213135,
+          "mean_time_s": 0.28584840297698977,
+          "median_decisions": 243.5,
+          "median_propagations": 4344.0,
+          "median_conflicts": 184.0,
+          "total_time_s": 2.8584840297698975
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 0.07859134674072266,
+            "decisions": 67,
+            "propagations": 503,
+            "conflicts": 21,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361226
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.1942746639251709,
+            "decisions": 209,
+            "propagations": 3344,
+            "conflicts": 140,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361227
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.36647486686706543,
+            "decisions": 376,
+            "propagations": 7414,
+            "conflicts": 312,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20361228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.2781803607940674,
+            "decisions": 278,
+            "propagations": 5097,
+            "conflicts": 218,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.22767186164855957,
+            "decisions": 183,
+            "propagations": 3591,
+            "conflicts": 150,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361230
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.49777984619140625,
+            "decisions": 455,
+            "propagations": 8949,
+            "conflicts": 369,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20361231
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.7181594371795654,
+            "decisions": 625,
+            "propagations": 11392,
+            "conflicts": 506,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20361232
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.07015109062194824,
+            "decisions": 19,
+            "propagations": 138,
+            "conflicts": 1,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361233
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.10390257835388184,
+            "decisions": 132,
+            "propagations": 1835,
+            "conflicts": 74,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361234
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.32329797744750977,
+            "decisions": 285,
+            "propagations": 5252,
+            "conflicts": 239,
+            "restarts": 0,
+            "verified": null,
+            "seed": 20361235
+          }
+        ]
+      },
+      "improved": {
+        "summary": {
+          "instances": 10,
+          "solved": 10,
+          "sat": 6,
+          "unsat": 4,
+          "timeout": 0,
+          "median_time_s": 0.31678903102874756,
+          "mean_time_s": 0.26980774402618407,
+          "median_decisions": 338.0,
+          "median_propagations": 6199.5,
+          "median_conflicts": 258.0,
+          "total_time_s": 2.698077440261841
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 0.09927749633789062,
+            "decisions": 96,
+            "propagations": 1337,
+            "conflicts": 55,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361226
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.024914979934692383,
+            "decisions": 67,
+            "propagations": 1025,
+            "conflicts": 43,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361227
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.41316652297973633,
+            "decisions": 482,
+            "propagations": 9199,
+            "conflicts": 416,
+            "restarts": 3,
+            "verified": null,
+            "seed": 20361228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.3410835266113281,
+            "decisions": 358,
+            "propagations": 6906,
+            "conflicts": 272,
+            "restarts": 2,
+            "verified": true,
+            "seed": 20361229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.292494535446167,
+            "decisions": 358,
+            "propagations": 6936,
+            "conflicts": 285,
+            "restarts": 2,
+            "verified": true,
+            "seed": 20361230
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.3739585876464844,
+            "decisions": 371,
+            "propagations": 6920,
+            "conflicts": 319,
+            "restarts": 2,
+            "verified": null,
+            "seed": 20361231
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.5047421455383301,
+            "decisions": 449,
+            "propagations": 8823,
+            "conflicts": 383,
+            "restarts": 2,
+            "verified": null,
+            "seed": 20361232
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.0016596317291259766,
+            "decisions": 18,
+            "propagations": 138,
+            "conflicts": 1,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20361233
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.36983561515808105,
+            "decisions": 217,
+            "propagations": 3956,
+            "conflicts": 158,
+            "restarts": 1,
+            "verified": true,
+            "seed": 20361234
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.2769443988800049,
+            "decisions": 318,
+            "propagations": 5493,
+            "conflicts": 244,
+            "restarts": 2,
+            "verified": null,
+            "seed": 20361235
+          }
+        ]
+      }
+    },
+    "random_3sat_n150": {
+      "baseline": {
+        "summary": {
+          "instances": 6,
+          "solved": 3,
+          "sat": 3,
+          "unsat": 0,
+          "timeout": 3,
+          "median_time_s": 0.4655015468597412,
+          "mean_time_s": 0.46374138196309406,
+          "median_decisions": 428,
+          "median_propagations": 11643,
+          "median_conflicts": 334,
+          "total_time_s": 17.73890233039856
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.271189212799072,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411226
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.500482797622681,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411227
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.008738040924072266,
+            "decisions": 54,
+            "propagations": 615,
+            "conflicts": 14,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20411228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.4655015468597412,
+            "decisions": 847,
+            "propagations": 22837,
+            "conflicts": 704,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20411229
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.576006174087524,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.9169845581054688,
+            "decisions": 428,
+            "propagations": 11643,
+            "conflicts": 334,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20411231
+          }
+        ]
+      },
+      "improved": {
+        "summary": {
+          "instances": 6,
+          "solved": 4,
+          "sat": 3,
+          "unsat": 1,
+          "timeout": 2,
+          "median_time_s": 3.1898380517959595,
+          "mean_time_s": 2.7511356472969055,
+          "median_decisions": 2844.5,
+          "median_propagations": 71783.5,
+          "median_conflicts": 2318.0,
+          "total_time_s": 21.732157468795776
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.602952241897583,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411226
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.185476779937744,
+            "decisions": 2822,
+            "propagations": 71171,
+            "conflicts": 2336,
+            "restarts": 13,
+            "verified": null,
+            "seed": 20411227
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.008488178253173828,
+            "decisions": 56,
+            "propagations": 619,
+            "conflicts": 14,
+            "restarts": 0,
+            "verified": true,
+            "seed": 20411228
+          },
+          {
+            "status": "SAT",
+            "time_s": 4.616378307342529,
+            "decisions": 3285,
+            "propagations": 79451,
+            "conflicts": 2668,
+            "restarts": 14,
+            "verified": true,
+            "seed": 20411229
+          },
+          {
+            "status": "SAT",
+            "time_s": 3.194199323654175,
+            "decisions": 2867,
+            "propagations": 72396,
+            "conflicts": 2300,
+            "restarts": 13,
+            "verified": true,
+            "seed": 20411230
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.124662637710571,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411231
+          }
+        ]
+      }
+    },
+    "random_3sat_n200": {
+      "baseline": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "timeout": 4
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.227013349533081,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461226
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.107365846633911,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.791395664215088,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461228
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 7.393093109130859,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461229
+          }
+        ]
+      },
+      "improved": {
+        "summary": {
+          "instances": 4,
+          "solved": 1,
+          "sat": 1,
+          "unsat": 0,
+          "timeout": 3,
+          "median_time_s": 1.4871792793273926,
+          "mean_time_s": 1.4871792793273926,
+          "median_decisions": 1975,
+          "median_propagations": 58742,
+          "median_conflicts": 1573,
+          "total_time_s": 17.17686176300049
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.321993350982666,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461226
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.173389911651611,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461227
+          },
+          {
+            "status": "SAT",
+            "time_s": 1.4871792793273926,
+            "decisions": 1975,
+            "propagations": 58742,
+            "conflicts": 1573,
+            "restarts": 9,
+            "verified": true,
+            "seed": 20461228
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.194299221038818,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461229
+          }
+        ]
+      }
+    },
+    "random_3sat_n250": {
+      "baseline": {
+        "summary": {
+          "instances": 3,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "timeout": 3
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 7.0019752979278564,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511226
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.250275135040283,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.576538324356079,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511228
+          }
+        ]
+      },
+      "improved": {
+        "summary": {
+          "instances": 3,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "timeout": 3
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.717027425765991,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511226
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.442955255508423,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.577497482299805,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20511228
+          }
+        ]
+      }
+    }
+  },
+  "brute_force_verification": {
+    "random_n18_instances": 30,
+    "sat": 21,
+    "unsat": 9,
+    "pigeonhole_5_brute_force": "UNSAT",
+    "both_configurations_agree": true
+  },
+  "structured": [
+    {
+      "kind": "pigeonhole",
+      "pigeons": 6,
+      "vars": 30,
+      "clauses": 81,
+      "expected": "UNSAT",
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.0057561397552490234,
+        "decisions": 80,
+        "propagations": 669,
+        "conflicts": 50,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "UNSAT",
+        "time_s": 0.08500981330871582,
+        "decisions": 185,
+        "propagations": 1702,
+        "conflicts": 145,
+        "restarts": 1,
+        "verified": null
+      }
+    },
+    {
+      "kind": "pigeonhole",
+      "pigeons": 8,
+      "vars": 56,
+      "clauses": 204,
+      "expected": "UNSAT",
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.10336780548095703,
+        "decisions": 672,
+        "propagations": 6775,
+        "conflicts": 322,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "TIMEOUT",
+        "time_s": 5.22208309173584,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      }
+    },
+    {
+      "kind": "pigeonhole",
+      "pigeons": 10,
+      "vars": 90,
+      "clauses": 415,
+      "expected": "UNSAT",
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 2.90118408203125,
+        "decisions": 4608,
+        "propagations": 55385,
+        "conflicts": 1794,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "TIMEOUT",
+        "time_s": 5.576614856719971,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      }
+    },
+    {
+      "kind": "pigeonhole",
+      "pigeons": 12,
+      "vars": 132,
+      "clauses": 738,
+      "expected": "UNSAT",
+      "baseline": {
+        "status": "TIMEOUT",
+        "time_s": 10.06883192062378,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      },
+      "improved": {
+        "status": "TIMEOUT",
+        "time_s": 7.839473009109497,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 30,
+      "edge_p": 0.15,
+      "colours": 3,
+      "edges": 63,
+      "vars": 90,
+      "clauses": 309,
+      "baseline": {
+        "status": "SAT",
+        "time_s": 0.004465579986572266,
+        "decisions": 13,
+        "propagations": 90,
+        "conflicts": 0,
+        "restarts": 0,
+        "verified": true
+      },
+      "improved": {
+        "status": "SAT",
+        "time_s": 0.001331329345703125,
+        "decisions": 13,
+        "propagations": 90,
+        "conflicts": 0,
+        "restarts": 0,
+        "verified": true
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 40,
+      "edge_p": 0.12,
+      "colours": 3,
+      "edges": 86,
+      "vars": 120,
+      "clauses": 418,
+      "baseline": {
+        "status": "SAT",
+        "time_s": 0.006918191909790039,
+        "decisions": 15,
+        "propagations": 155,
+        "conflicts": 2,
+        "restarts": 0,
+        "verified": true
+      },
+      "improved": {
+        "status": "SAT",
+        "time_s": 0.06074357032775879,
+        "decisions": 15,
+        "propagations": 155,
+        "conflicts": 2,
+        "restarts": 0,
+        "verified": true
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 40,
+      "edge_p": 0.18,
+      "colours": 3,
+      "edges": 149,
+      "vars": 120,
+      "clauses": 607,
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.010519027709960938,
+        "decisions": 22,
+        "propagations": 334,
+        "conflicts": 12,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "UNSAT",
+        "time_s": 0.012960195541381836,
+        "decisions": 16,
+        "propagations": 255,
+        "conflicts": 10,
+        "restarts": 0,
+        "verified": null
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 50,
+      "edge_p": 0.1,
+      "colours": 3,
+      "edges": 123,
+      "vars": 150,
+      "clauses": 569,
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.077667236328125,
+        "decisions": 21,
+        "propagations": 718,
+        "conflicts": 18,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "UNSAT",
+        "time_s": 0.008385181427001953,
+        "decisions": 18,
+        "propagations": 760,
+        "conflicts": 16,
+        "restarts": 0,
+        "verified": null
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 30,
+      "edge_p": 0.3,
+      "colours": 4,
+      "edges": 114,
+      "vars": 120,
+      "clauses": 666,
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.0859074592590332,
+        "decisions": 65,
+        "propagations": 1588,
+        "conflicts": 47,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "UNSAT",
+        "time_s": 0.021722793579101562,
+        "decisions": 37,
+        "propagations": 722,
+        "conflicts": 30,
+        "restarts": 0,
+        "verified": null
+      }
+    },
+    {
+      "kind": "graph_colouring",
+      "nodes": 60,
+      "edge_p": 0.08,
+      "colours": 3,
+      "edges": 149,
+      "vars": 180,
+      "clauses": 687,
+      "baseline": {
+        "status": "UNSAT",
+        "time_s": 0.0760798454284668,
+        "decisions": 15,
+        "propagations": 512,
+        "conflicts": 12,
+        "restarts": 0,
+        "verified": null
+      },
+      "improved": {
+        "status": "UNSAT",
+        "time_s": 0.02117180824279785,
+        "decisions": 12,
+        "propagations": 535,
+        "conflicts": 10,
+        "restarts": 0,
+        "verified": null
+      }
+    }
+  ]
+}
