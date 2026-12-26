@@ -104,3 +104,7 @@ folder records exactly what existed on 26 December 2026:
   candidate downgraded. Astronomy round three, Hubble jackknife
   stable 73.25 to 73.48, transit recovery falls to 42 of 60 under
   stellar variability. No claims.
+- 26 Dec 2026: Chemistry round three, exact published
+  leave-three-additives-out split R2 0.5624 against published DFT
+  model 0.576. Close, below, no improvement claimed. Hand-built
+  fingerprints failed to improve extrapolation where it matters.

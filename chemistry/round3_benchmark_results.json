@@ -1,0 +1,321 @@
+{
+  "data": "REAL Buchwald-Hartwig, 3,955 rows, round 2 rebuild",
+  "rdkit_available": false,
+  "fingerprint_note": "Hand-built Morgan-style radius 2 bits from fingerprints.py. RDKit and scikit-learn checked 2026-12-26, neither installed.",
+  "published_holdout": {
+    "additives": [
+      "2",
+      "10",
+      "12"
+    ],
+    "names": "2=5-phenylisoxazole, 10=benzo[c]isoxazole, 12=3,5-dimethylisoxazole",
+    "published_model": "histogram gradient boosting, 120 DFT descriptors",
+    "published_r2": 0.576,
+    "published_rmse": 17.6
+  },
+  "leave_three_out_published_split": {
+    "n_train": 3415,
+    "n_test": 540,
+    "test_yield_mean": 29.025,
+    "mean": {
+      "n_test": 540,
+      "mae": 23.924,
+      "mae_ci95": [
+        22.848,
+        25.128
+      ],
+      "rmse": 27.434,
+      "r2": -0.0303
+    },
+    "pairwise_a10": {
+      "n_test": 540,
+      "mae": 13.683,
+      "mae_ci95": [
+        12.779,
+        14.62
+      ],
+      "rmse": 17.879,
+      "r2": 0.5624
+    },
+    "pairwise_plus_additive_fp_a10": {
+      "n_test": 540,
+      "mae": 16.345,
+      "mae_ci95": [
+        15.321,
+        17.372
+      ],
+      "rmse": 20.642,
+      "r2": 0.4167
+    },
+    "pairwise_plus_additive_fp_a100": {
+      "n_test": 540,
+      "mae": 17.691,
+      "mae_ci95": [
+        16.74,
+        18.684
+      ],
+      "rmse": 21.206,
+      "r2": 0.3844
+    },
+    "pairwise_plus_additive_fp_a1": {
+      "n_test": 540,
+      "mae": 16.19,
+      "mae_ci95": [
+        15.16,
+        17.233
+      ],
+      "rmse": 20.646,
+      "r2": 0.4165
+    },
+    "structure_only_a10": {
+      "n_test": 540,
+      "mae": 18.109,
+      "mae_ci95": [
+        17.064,
+        19.218
+      ],
+      "rmse": 21.987,
+      "r2": 0.3382
+    },
+    "structure_only_a100": {
+      "n_test": 540,
+      "mae": 17.948,
+      "mae_ci95": [
+        16.952,
+        19.0
+      ],
+      "rmse": 21.727,
+      "r2": 0.3538
+    },
+    "pairwise_plus_kernel_effect": {
+      "n_test": 540,
+      "mae": 13.712,
+      "mae_ci95": [
+        12.803,
+        14.651
+      ],
+      "rmse": 17.91,
+      "r2": 0.5609
+    },
+    "pairwise_plus_kernel_effect_bw030": {
+      "n_test": 540,
+      "mae": 13.666,
+      "mae_ci95": [
+        12.764,
+        14.601
+      ],
+      "rmse": 17.856,
+      "r2": 0.5635
+    },
+    "pairwise_a10_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 10.437,
+        "mae_ci95": [
+          9.369,
+          11.531
+        ],
+        "rmse": 12.856,
+        "r2": 0.7874
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 20.554,
+        "mae_ci95": [
+          18.63,
+          22.46
+        ],
+        "rmse": 24.533,
+        "r2": -1.0517
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 10.059,
+        "mae_ci95": [
+          8.769,
+          11.425
+        ],
+        "rmse": 13.85,
+        "r2": 0.728
+      }
+    },
+    "pairwise_plus_additive_fp_a10_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 11.562,
+        "mae_ci95": [
+          10.377,
+          12.725
+        ],
+        "rmse": 13.975,
+        "r2": 0.7488
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 27.383,
+        "mae_ci95": [
+          25.375,
+          29.386
+        ],
+        "rmse": 30.635,
+        "r2": -2.1993
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 10.09,
+        "mae_ci95": [
+          9.173,
+          11.063
+        ],
+        "rmse": 12.019,
+        "r2": 0.7952
+      }
+    },
+    "pairwise_plus_kernel_effect_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 10.467,
+        "mae_ci95": [
+          9.399,
+          11.562
+        ],
+        "rmse": 12.879,
+        "r2": 0.7866
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 20.635,
+        "mae_ci95": [
+          18.711,
+          22.543
+        ],
+        "rmse": 24.605,
+        "r2": -1.0638
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 10.034,
+        "mae_ci95": [
+          8.749,
+          11.4
+        ],
+        "rmse": 13.821,
+        "r2": 0.7292
+      }
+    }
+  },
+  "leave_one_additive_out_pooled": {
+    "pairwise_a10": {
+      "n_test": 3955,
+      "mae": 12.808,
+      "mae_ci95": [
+        12.464,
+        13.156
+      ],
+      "rmse": 16.96,
+      "r2": 0.6137
+    },
+    "pairwise_plus_additive_fp_a10": {
+      "n_test": 3955,
+      "mae": 12.72,
+      "mae_ci95": [
+        12.365,
+        13.076
+      ],
+      "rmse": 16.782,
+      "r2": 0.6218
+    },
+    "pairwise_plus_additive_fp_a100": {
+      "n_test": 3955,
+      "mae": 14.07,
+      "mae_ci95": [
+        13.73,
+        14.401
+      ],
+      "rmse": 17.687,
+      "r2": 0.5799
+    },
+    "pairwise_plus_additive_fp_a1": {
+      "n_test": 3955,
+      "mae": 12.602,
+      "mae_ci95": [
+        12.24,
+        12.955
+      ],
+      "rmse": 16.749,
+      "r2": 0.6233
+    },
+    "structure_only_a10": {
+      "n_test": 3955,
+      "mae": 14.093,
+      "mae_ci95": [
+        13.74,
+        14.446
+      ],
+      "rmse": 17.983,
+      "r2": 0.5657
+    },
+    "structure_only_a100": {
+      "n_test": 3955,
+      "mae": 14.233,
+      "mae_ci95": [
+        13.876,
+        14.583
+      ],
+      "rmse": 18.075,
+      "r2": 0.5613
+    },
+    "pairwise_plus_kernel_effect": {
+      "n_test": 3955,
+      "mae": 12.793,
+      "mae_ci95": [
+        12.448,
+        13.139
+      ],
+      "rmse": 16.936,
+      "r2": 0.6148
+    },
+    "pairwise_plus_kernel_effect_bw030": {
+      "n_test": 3955,
+      "mae": 12.807,
+      "mae_ci95": [
+        12.461,
+        13.153
+      ],
+      "rmse": 16.958,
+      "r2": 0.6138
+    }
+  },
+  "round2_loao_pairwise_r2": 0.6137,
+  "leave_three_out_sampled_combinations": {
+    "pairwise_a10": {
+      "n_combinations": 200,
+      "r2_mean": 0.5899,
+      "r2_median": 0.6459,
+      "r2_p10": 0.3873,
+      "r2_p90": 0.7462,
+      "r2_min": -1.3736,
+      "r2_max": 0.8132,
+      "rmse_median": 16.374,
+      "frac_r2_above_published_0.576": 0.675
+    },
+    "pairwise_plus_additive_fp_a10": {
+      "n_combinations": 200,
+      "r2_mean": 0.594,
+      "r2_median": 0.6463,
+      "r2_p10": 0.3841,
+      "r2_p90": 0.7436,
+      "r2_min": -1.0142,
+      "r2_max": 0.8238,
+      "rmse_median": 16.236,
+      "frac_r2_above_published_0.576": 0.705
+    },
+    "fingerprint_minus_pairwise_r2": {
+      "mean": 0.004,
+      "median": -0.0005,
+      "frac_combinations_improved": 0.495
+    },
+    "sampling_note": "200 seeded random combinations of 1,540 possible, including the published holdout. Sampled distribution, not exact."
+  },
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}

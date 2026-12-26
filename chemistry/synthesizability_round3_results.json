@@ -1,0 +1,1395 @@
+{
+  "test_type": "prospective-style application to a fresh public candidate list, entries not yet made. List was pre-filtered by its authors, see limits.",
+  "source_repo": "jhamlin-ufl/synthesizability",
+  "source_commit": "1f4d2627772a8a9272423c5770f74d2b0011f4ef",
+  "source_files": [
+    "tables/lists/list_C_high_tc.csv",
+    "tables/lists/list_C_arcmelt.csv",
+    "tables/lists/targets.csv"
+  ],
+  "fetched": "2026-12-26 via GitHub connector listing and browser.open of raw files, rows transcribed",
+  "n_unique_entries": 70,
+  "n_made_as_targets": 8,
+  "n_prospective_not_made": 62,
+  "pass_all_three_gates_prospective": 62,
+  "pass_rate_prospective": 1.0,
+  "p_disorder_range_prospective": [
+    0.0029,
+    0.1893
+  ],
+  "ranked_prospective_sha256": "afd59962e3b3bfe79d3e5cd214b7072d64c0545d13dfb74c5dbfe65e06347795",
+  "limits": [
+    "Pre-filtered list: authors required P_disorder below 0.2 and on the Alexandria hull, so gates 1 and 2 pass by construction. Pass rate is consistency, not discrimination.",
+    "Gate 2 here is Alexandria PBEsol hull, not the OQMD hull of the original Di Gianluca filter.",
+    "Dynamical stability proxied by phonon-derived Tc existing, not verified per candidate.",
+    "No raw unfiltered public candidate pool with disorder, hull and phonon fields was found accessible this round. GNoME summary has hull energies but no disorder or phonon fields."
+  ],
+  "ranked_prospective": [
+    {
+      "name": "CBeY (agm001413464)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm001413464",
+      "formula": "CBeY",
+      "tc_010": 2.727,
+      "p_disorder": 0.0029465457313683,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Be2P2Rb (agm002911997)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002911997",
+      "formula": "Be2P2Rb",
+      "tc_010": 2.436,
+      "p_disorder": 0.0046896315888684,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C2As2Hf4 (agm002139851)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002139851",
+      "formula": "C2As2Hf4",
+      "tc_010": 2.716,
+      "p_disorder": 0.0057176136510565,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "NaTe2Zr (agm002225524)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002225524",
+      "formula": "NaTe2Zr",
+      "tc_010": 4.529,
+      "p_disorder": 0.0059163800194722,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "O6Ru2Sr (agm003274506)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003274506",
+      "formula": "O6Ru2Sr",
+      "tc_010": 2.94,
+      "p_disorder": 0.0060069221046541,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Au2Sc2Si2 (agm003283069)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003283069",
+      "formula": "Au2Sc2Si2",
+      "tc_010": 0.02,
+      "p_disorder": 0.0061443744842153,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "Ba2O5Ru (agm003468466)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003468466",
+      "formula": "Ba2O5Ru",
+      "tc_010": 8.714,
+      "p_disorder": 0.0063295568177085,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "CaN2Ta (agm002290555)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002290555",
+      "formula": "CaN2Ta",
+      "tc_010": 13.273,
+      "p_disorder": 0.0074272452149943,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "CaN2Nb (agm002290554)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002290554",
+      "formula": "CaN2Nb",
+      "tc_010": 19.305,
+      "p_disorder": 0.0074865144120037,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C4B4Y2 (agm002136744)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002136744",
+      "formula": "C4B4Y2",
+      "tc_010": 2.309,
+      "p_disorder": 0.0075542476708531,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Bi2La6N2 (agm003106828)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003106828",
+      "formula": "Bi2La6N2",
+      "tc_010": 2.489,
+      "p_disorder": 0.0086555429068078,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "La4N3O (agm003559561)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003559561",
+      "formula": "La4N3O",
+      "tc_010": 2.461,
+      "p_disorder": 0.0092072097938633,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Cs2O6Rh2 (agm002364007)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002364007",
+      "formula": "Cs2O6Rh2",
+      "tc_010": 2.988,
+      "p_disorder": 0.0094929328006635,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Co2Lu2P2 (agm002232833)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002232833",
+      "formula": "Co2Lu2P2",
+      "tc_010": 4.271,
+      "p_disorder": 0.0096071380780765,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "BeGeY (agm001276654)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm001276654",
+      "formula": "BeGeY",
+      "tc_010": 0.08,
+      "p_disorder": 0.0099553918064322,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "RhSi3Y (agm002316517)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002316517",
+      "formula": "RhSi3Y",
+      "tc_010": 2.001,
+      "p_disorder": 0.0111340403137246,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv",
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "C2As2Zr4 (agm002139855)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002139855",
+      "formula": "C2As2Zr4",
+      "tc_010": 3.382,
+      "p_disorder": 0.0115237705748865,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Ir4P4Sc4 (agm002178989)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002178989",
+      "formula": "Ir4P4Sc4",
+      "tc_010": 6.243,
+      "p_disorder": 0.0122401517576939,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Cs2Mn2N4 (agm002858190)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002858190",
+      "formula": "Cs2Mn2N4",
+      "tc_010": 14.558,
+      "p_disorder": 0.0122746670932164,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "HfNiP (agm002305607)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002305607",
+      "formula": "HfNiP",
+      "tc_010": 4.593,
+      "p_disorder": 0.0129623311409875,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Cs2Ir2O6 (agm002302756)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002302756",
+      "formula": "Cs2Ir2O6",
+      "tc_010": 2.951,
+      "p_disorder": 0.0134736730570471,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "La3MgN (agm002535265)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002535265",
+      "formula": "La3MgN",
+      "tc_010": 3.089,
+      "p_disorder": 0.0140751752797174,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Ge2N2Ti4 (agm002224396)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002224396",
+      "formula": "Ge2N2Ti4",
+      "tc_010": 2.07,
+      "p_disorder": 0.0142670956939688,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C2P2Ti4 (agm002140438)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002140438",
+      "formula": "C2P2Ti4",
+      "tc_010": 2.214,
+      "p_disorder": 0.0160588947153798,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "La6N2Sb2 (agm003108527)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003108527",
+      "formula": "La6N2Sb2",
+      "tc_010": 2.652,
+      "p_disorder": 0.0161390469521399,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C2As2Ti4 (agm002140619)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002140619",
+      "formula": "C2As2Ti4",
+      "tc_010": 2.077,
+      "p_disorder": 0.0168853713254818,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "La2P2Rh2 (agm002178834)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002178834",
+      "formula": "La2P2Rh2",
+      "tc_010": 3.868,
+      "p_disorder": 0.0173456828360775,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C4Lu2Nb2 (agm002258145)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002258145",
+      "formula": "C4Lu2Nb2",
+      "tc_010": 3.544,
+      "p_disorder": 0.0184025638541199,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "CoLaSi2 (agm003186429)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003186429",
+      "formula": "CoLaSi2",
+      "tc_010": 0.314,
+      "p_disorder": 0.0188928929084421,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "La3OSn (agm002304892)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002304892",
+      "formula": "La3OSn",
+      "tc_010": 3.156,
+      "p_disorder": 0.020677769596838,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "La3OPb (agm002300315)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002300315",
+      "formula": "La3OPb",
+      "tc_010": 3.17,
+      "p_disorder": 0.021914190223238,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "C2ScW (agm003636380)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003636380",
+      "formula": "C2ScW",
+      "tc_010": 11.076,
+      "p_disorder": 0.0219806320539681,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "GeOsTa (agm001276690)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm001276690",
+      "formula": "GeOsTa",
+      "tc_010": 6.434,
+      "p_disorder": 0.0220503746964319,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Be2KP2 (agm002911994)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002911994",
+      "formula": "Be2KP2",
+      "tc_010": 2.565,
+      "p_disorder": 0.0224785630346936,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "NaS2Zr (agm002166238)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002166238",
+      "formula": "NaS2Zr",
+      "tc_010": 7.452,
+      "p_disorder": 0.0265996851164931,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Rh2SbSc (agm003186694)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003186694",
+      "formula": "Rh2SbSc",
+      "tc_010": 2.26,
+      "p_disorder": 0.0280067658005346,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Co2LuSi2 (agm002185993)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002185993",
+      "formula": "Co2LuSi2",
+      "tc_010": 0.0,
+      "p_disorder": 0.0308111632250035,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "LiMgPb2 (agm002158086)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002158086",
+      "formula": "LiMgPb2",
+      "tc_010": 2.493,
+      "p_disorder": 0.0322046624414853,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "N2Sn2Ti4 (agm002164937)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002164937",
+      "formula": "N2Sn2Ti4",
+      "tc_010": 2.618,
+      "p_disorder": 0.0346567237941115,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "RhSi3Sr (agm002241057)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002241057",
+      "formula": "RhSi3Sr",
+      "tc_010": 2.145,
+      "p_disorder": 0.0354840837522783,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Al3Pd2Y (agm002134131)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002134131",
+      "formula": "Al3Pd2Y",
+      "tc_010": 0.656,
+      "p_disorder": 0.037522059958479,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "Be2Si2Y2 (agm002138793)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002138793",
+      "formula": "Be2Si2Y2",
+      "tc_010": 0.037,
+      "p_disorder": 0.0421317679016567,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "Mn2N4Na2 (agm002859914)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002859914",
+      "formula": "Mn2N4Na2",
+      "tc_010": 18.565,
+      "p_disorder": 0.0446256231563696,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "CaRhSi3 (agm002240836)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002240836",
+      "formula": "CaRhSi3",
+      "tc_010": 3.164,
+      "p_disorder": 0.0453888381796133,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Al8N4Nb12 (agm003232004)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003232004",
+      "formula": "Al8N4Nb12",
+      "tc_010": 3.011,
+      "p_disorder": 0.047921056386548,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "O2Pd2Ti6 (agm003206389)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003206389",
+      "formula": "O2Pd2Ti6",
+      "tc_010": 6.464,
+      "p_disorder": 0.0498833022391672,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Mo2N2Nb2 (agm002164715)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002164715",
+      "formula": "Mo2N2Nb2",
+      "tc_010": 3.692,
+      "p_disorder": 0.0521378305449196,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Li2PPt (agm003186965)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003186965",
+      "formula": "Li2PPt",
+      "tc_010": 2.79,
+      "p_disorder": 0.0532629521458098,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "LaPtSi3 (agm002186783)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002186783",
+      "formula": "LaPtSi3",
+      "tc_010": 0.751,
+      "p_disorder": 0.089446912441899,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "CInNi3 (agm002259378)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002259378",
+      "formula": "CInNi3",
+      "tc_010": 7.373,
+      "p_disorder": 0.1106296159052491,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "CCdNi3 (agm002140304)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002140304",
+      "formula": "CCdNi3",
+      "tc_010": 9.496,
+      "p_disorder": 0.1119022125837421,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "LiS2Zr (agm002158905)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002158905",
+      "formula": "LiS2Zr",
+      "tc_010": 5.527,
+      "p_disorder": 0.1202786340562292,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "MnTe2Zr6 (agm002162762)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002162762",
+      "formula": "MnTe2Zr6",
+      "tc_010": 8.432,
+      "p_disorder": 0.1209430323932194,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "GaLiSn (agm003091839)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm003091839",
+      "formula": "GaLiSn",
+      "tc_010": 0.0,
+      "p_disorder": 0.1399509215970524,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "CaNi3Si2 (agm002239979)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002239979",
+      "formula": "CaNi3Si2",
+      "tc_010": 3.125,
+      "p_disorder": 0.1558460435408659,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "IrMgSb (agm002161208)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002161208",
+      "formula": "IrMgSb",
+      "tc_010": 2.052,
+      "p_disorder": 0.156087560217411,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Bi2TiZr6 (agm002322176)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002322176",
+      "formula": "Bi2TiZr6",
+      "tc_010": 3.435,
+      "p_disorder": 0.1629151458271353,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "RuSb2Zr6 (agm002194296)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002194296",
+      "formula": "RuSb2Zr6",
+      "tc_010": 4.586,
+      "p_disorder": 0.1650320032029464,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "LiPd2Sb (agm002692968)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002692968",
+      "formula": "LiPd2Sb",
+      "tc_010": 2.112,
+      "p_disorder": 0.1695376274852772,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "Fe2La2Si2 (agm002355711)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002355711",
+      "formula": "Fe2La2Si2",
+      "tc_010": 0.228,
+      "p_disorder": 0.1704170640190351,
+      "made_as_target": false,
+      "sources": [
+        "list_C_arcmelt.csv"
+      ]
+    },
+    {
+      "name": "AuNNi3 (agm002346649)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002346649",
+      "formula": "AuNNi3",
+      "tc_010": 4.952,
+      "p_disorder": 0.1823051249441198,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    },
+    {
+      "name": "NNi3Zn (agm002164726)",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable",
+        "soft pass: energy above hull at most 100 meV per atom"
+      ],
+      "note": "Gate 2 is Alexandria PBEsol hull, not OQMD. Dynamical stability proxied by existence of phonon-derived Tc, not verified per candidate.",
+      "mat_id": "agm002164726",
+      "formula": "NNi3Zn",
+      "tc_010": 11.279,
+      "p_disorder": 0.1892665555160233,
+      "made_as_target": false,
+      "sources": [
+        "list_C_high_tc.csv"
+      ]
+    }
+  ],
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}
