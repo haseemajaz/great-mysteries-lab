@@ -112,3 +112,7 @@ folder records exactly what existed on 26 December 2026:
   unequal-mass figure-eight is unstable at delta 0.001, critical
   delta estimated near 9.7e-05. QEC distance 9 logical rate 0.00500
   at p=0.02. Consistency with literature, no claim.
+- 26 Dec 2026: Quantum round three, QAOA on cubic and girth at
+  least 5 graphs, depth 3 ratio 0.9052 and 0.9160, beat classical
+  on 0 of 24. Structure helps about 1 point, not enough. Noise
+  degrades gracefully, algorithm gap is binding. No advantage.
