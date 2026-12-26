@@ -1,0 +1,168 @@
+{
+  "model": "circuit-level one-sector noise, explicit syndrome extraction circuit with hook errors, R=d noisy rounds plus final perfect round, exact MILP matching, unweighted Manhattan distance",
+  "toric_circuit": [
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.0005,
+      "trials": 4000,
+      "logical_error_rate": 0.01225,
+      "standard_error": 0.0017392482212151318,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 0.25,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.0003044279217720032
+    },
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.001,
+      "trials": 4000,
+      "logical_error_rate": 0.03025,
+      "standard_error": 0.0027080868477580254,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 0.538,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.00019731563329696656
+    },
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.0015,
+      "trials": 4000,
+      "logical_error_rate": 0.04125,
+      "standard_error": 0.003144377422479687,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 0.791,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.0003225221037864685
+    },
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.002,
+      "trials": 4000,
+      "logical_error_rate": 0.05375,
+      "standard_error": 0.00356584272998684,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 1.041,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.0006767212152481079
+    },
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.003,
+      "trials": 4000,
+      "logical_error_rate": 0.0805,
+      "standard_error": 0.004301736567945555,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 1.57,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.0007504284977912903
+    },
+    {
+      "distance": 3,
+      "rounds": 3,
+      "physical_error_rate_p": 0.005,
+      "trials": 4000,
+      "logical_error_rate": 0.13425,
+      "standard_error": 0.005390429887773331,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 2.5155,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 0.0006431712508201599
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.0005,
+      "trials": 2000,
+      "logical_error_rate": 0.0,
+      "standard_error": 0.0,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 1.247,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.0007491331100463867
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.001,
+      "trials": 2000,
+      "logical_error_rate": 0.003,
+      "standard_error": 0.0012229063741758812,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 2.507,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.0005066214799880982
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.0015,
+      "trials": 2000,
+      "logical_error_rate": 0.0055,
+      "standard_error": 0.0016537457482938543,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 3.575,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.0007833607196807861
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.002,
+      "trials": 2000,
+      "logical_error_rate": 0.012,
+      "standard_error": 0.002434748446965312,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 4.87,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.0005759199857711792
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.003,
+      "trials": 2000,
+      "logical_error_rate": 0.0245,
+      "standard_error": 0.003456859123539749,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 6.948,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.0023308844566345215
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "physical_error_rate_p": 0.005,
+      "trials": 2000,
+      "logical_error_rate": 0.0765,
+      "standard_error": 0.005943389184631947,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 11.253,
+      "fault_locations_per_round": 200,
+      "seconds_per_trial": 0.006982810735702514
+    }
+  ],
+  "independent_check_d3_r1_p_0.005": {
+    "exact_dp_over_fault_locations": 0.04629972906528907,
+    "exact_truncated_mass_below_1e-14": 1.1140393017379418e-10,
+    "exact_total_probability": 1.0000000000000002,
+    "monte_carlo": {
+      "distance": 3,
+      "rounds": 1,
+      "physical_error_rate_p": 0.005,
+      "trials": 20000,
+      "logical_error_rate": 0.04615,
+      "standard_error": 0.0014835797501314178,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 0.8546,
+      "fault_locations_per_round": 72,
+      "seconds_per_trial": 5.0220704078674314e-05
+    },
+    "within_3_standard_errors": true,
+    "note": "translation-canonical decoder cache in first run was wrong (0.1077); direct state sum 0.04630 and uncached exact agree with Monte Carlo"
+  }
+}

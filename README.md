@@ -131,3 +131,6 @@ folder records exactly what existed on 26 December 2026:
 - 26 Dec 2026: Astronomy round four, GP whitening cuts transit
   false positives 12 of 60 to 1 of 60, recovery 44 of 60. Hubble
   systematics budget: internal effects move H0 about 0.5, gap is 6.1.
+- 26 Dec 2026: Physics round four, critical mass delta corrected to
+  about 4.03e-5 by continuation, mass equality 1 part in 25,000.
+  Circuit-level QEC distance 5 beats 3 at every tested p.
