@@ -1,7 +1,7 @@
 # Great Mysteries Lab
 
-Open problems in mathematics, physics, chemistry and biology, attacked
-in public, with AI help declared.
+Open problems across the sciences, attacked in public, with AI help
+declared. See SUBJECTS.md for all active and shelf subjects.
 
 Author and director: Muhammad Haseem Ajaz, Wah Cantonment, Pakistan.
 AI assistance declared: Muse (Meta AI), used for literature search,
@@ -33,6 +33,10 @@ folder records exactly what existed on 26 December 2026:
 - Physics: three-body periodic orbits, quantum error correction.
 - Chemistry: reaction yield prediction, synthesizable materials.
 - Biology: dark proteome protein function.
+- Quantum physics: quantum algorithms against classical baselines.
+- Computer science: SAT, complexity, verified algorithms.
+- Astronomy and cosmology: Hubble tension, exoplanet signals.
+- Earth and climate: public climate data, forecast benchmarks.
 
 ## Declaration log
 
@@ -59,3 +63,6 @@ folder records exactly what existed on 26 December 2026:
   Real is far harder, stated plainly. Tardigrade candidates ranked,
   one GLTP-like lipid transfer hypothesis with killer experiment.
   No claim.
+- 26 Dec 2026: Four subjects added at Haseem direction, quantum
+  physics, computer science, astronomy and cosmology, earth and
+  climate. Eight active lanes. Shelf subjects listed in SUBJECTS.md.
