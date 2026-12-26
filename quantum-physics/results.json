@@ -1,0 +1,6220 @@
+{
+  "experiment": "QAOA MaxCut exact statevector versus greedy plus local search",
+  "date": "2026-12-26",
+  "seed": 20261226,
+  "graph_model": "Erdos-Renyi G(n, 0.5)",
+  "sizes": [
+    8,
+    10,
+    12,
+    14
+  ],
+  "instances_per_size": 8,
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "self_checks": {
+    "single_edge_expected_cut": 1.0,
+    "uniform_expected_cut": 2.5
+  },
+  "max_state_norm_error": 3.1086244689504383e-15,
+  "total_seconds": 550.9496221542358,
+  "summary": {
+    "8": {
+      "instances": 8,
+      "mean_edges": 15.0,
+      "classical_mean_ratio": 1.0,
+      "classical_optimum_hits": 8,
+      "classical_mean_seconds": 0.039889007806777954,
+      "qaoa_p1_mean_ratio": 0.8026774908322362,
+      "qaoa_p1_min_ratio": 0.7579607459032333,
+      "qaoa_p1_max_ratio": 0.8551244853205378,
+      "qaoa_p1_mean_probability_optimum": 0.1392025452790541,
+      "qaoa_p1_mean_seconds": 0.2883305549621582,
+      "qaoa_p1_wins_vs_classical_expected": 0,
+      "qaoa_p2_mean_ratio": 0.878722656335531,
+      "qaoa_p2_min_ratio": 0.8484117960991089,
+      "qaoa_p2_max_ratio": 0.900934291464358,
+      "qaoa_p2_mean_probability_optimum": 0.33704867700657026,
+      "qaoa_p2_mean_seconds": 1.5645740330219269,
+      "qaoa_p2_wins_vs_classical_expected": 0,
+      "qaoa_p3_mean_ratio": 0.9230671345509851,
+      "qaoa_p3_min_ratio": 0.8969367159572752,
+      "qaoa_p3_max_ratio": 0.9435184853972087,
+      "qaoa_p3_mean_probability_optimum": 0.5179866289133612,
+      "qaoa_p3_mean_seconds": 3.139140546321869,
+      "qaoa_p3_wins_vs_classical_expected": 0
+    },
+    "10": {
+      "instances": 8,
+      "mean_edges": 23.375,
+      "classical_mean_ratio": 1.0,
+      "classical_optimum_hits": 8,
+      "classical_mean_seconds": 0.15474209189414978,
+      "qaoa_p1_mean_ratio": 0.8341768199295823,
+      "qaoa_p1_min_ratio": 0.801000286396917,
+      "qaoa_p1_max_ratio": 0.8509179037194367,
+      "qaoa_p1_mean_probability_optimum": 0.06645476984250448,
+      "qaoa_p1_mean_seconds": 0.6656044721603394,
+      "qaoa_p1_wins_vs_classical_expected": 0,
+      "qaoa_p2_mean_ratio": 0.8893700103696651,
+      "qaoa_p2_min_ratio": 0.8548802677961995,
+      "qaoa_p2_max_ratio": 0.9082657198535755,
+      "qaoa_p2_mean_probability_optimum": 0.18389915347892588,
+      "qaoa_p2_mean_seconds": 2.528008908033371,
+      "qaoa_p2_wins_vs_classical_expected": 0,
+      "qaoa_p3_mean_ratio": 0.9203029531813739,
+      "qaoa_p3_min_ratio": 0.8909963149127439,
+      "qaoa_p3_max_ratio": 0.9388359386244535,
+      "qaoa_p3_mean_probability_optimum": 0.3025978181816802,
+      "qaoa_p3_mean_seconds": 5.7869347631931305,
+      "qaoa_p3_wins_vs_classical_expected": 0
+    },
+    "12": {
+      "instances": 8,
+      "mean_edges": 32.125,
+      "classical_mean_ratio": 1.0,
+      "classical_optimum_hits": 8,
+      "classical_mean_seconds": 0.05515143275260925,
+      "qaoa_p1_mean_ratio": 0.8320762500465122,
+      "qaoa_p1_min_ratio": 0.7781430276313173,
+      "qaoa_p1_max_ratio": 0.8570272439348515,
+      "qaoa_p1_mean_probability_optimum": 0.039545183281457154,
+      "qaoa_p1_mean_seconds": 0.6334177255630493,
+      "qaoa_p1_wins_vs_classical_expected": 0,
+      "qaoa_p2_mean_ratio": 0.8935489053466193,
+      "qaoa_p2_min_ratio": 0.8473313215183284,
+      "qaoa_p2_max_ratio": 0.9144395698984298,
+      "qaoa_p2_mean_probability_optimum": 0.13664854311297808,
+      "qaoa_p2_mean_seconds": 4.169783234596252,
+      "qaoa_p2_wins_vs_classical_expected": 0,
+      "qaoa_p3_mean_ratio": 0.923591089854376,
+      "qaoa_p3_min_ratio": 0.8863025850504136,
+      "qaoa_p3_max_ratio": 0.9426352195856826,
+      "qaoa_p3_mean_probability_optimum": 0.24301544459566418,
+      "qaoa_p3_mean_seconds": 9.577299565076828,
+      "qaoa_p3_wins_vs_classical_expected": 0
+    },
+    "14": {
+      "instances": 8,
+      "mean_edges": 44.875,
+      "classical_mean_ratio": 1.0,
+      "classical_optimum_hits": 8,
+      "classical_mean_seconds": 0.10330551862716675,
+      "qaoa_p1_mean_ratio": 0.8252498316433974,
+      "qaoa_p1_min_ratio": 0.8019706750367239,
+      "qaoa_p1_max_ratio": 0.8678302029413935,
+      "qaoa_p1_mean_probability_optimum": 0.013546288566708213,
+      "qaoa_p1_mean_seconds": 2.4114085137844086,
+      "qaoa_p1_wins_vs_classical_expected": 0,
+      "qaoa_p2_mean_ratio": 0.8836629635633995,
+      "qaoa_p2_min_ratio": 0.8564116040194817,
+      "qaoa_p2_max_ratio": 0.918639417488385,
+      "qaoa_p2_mean_probability_optimum": 0.057663628673850394,
+      "qaoa_p2_mean_seconds": 13.35311245918274,
+      "qaoa_p2_wins_vs_classical_expected": 0,
+      "qaoa_p3_mean_ratio": 0.9127345552533748,
+      "qaoa_p3_min_ratio": 0.8856354522986324,
+      "qaoa_p3_max_ratio": 0.9433084154455303,
+      "qaoa_p3_mean_probability_optimum": 0.11606954735239783,
+      "qaoa_p3_mean_seconds": 24.31596228480339,
+      "qaoa_p3_wins_vs_classical_expected": 0
+    }
+  },
+  "instances": [
+    {
+      "n": 8,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "edge_count": 16,
+      "optimum": 12.0,
+      "optimum_assignments": 10,
+      "classical_cut": 12,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "classical_seconds": 0.02908468246459961,
+      "qaoa": {
+        "1": {
+          "expected_cut": 9.89572516468085,
+          "angles": [
+            0.4756383092240968,
+            0.3229274772740247
+          ],
+          "state_norm": 0.9999999999999996,
+          "probability_sum": 0.9999999999999993,
+          "evaluations": 242,
+          "ratio": 0.8246437637234042,
+          "probability_optimum": 0.22162821439910277,
+          "probability_at_least_classical": 0.22162821439910277,
+          "seconds": 0.4001328945159912
+        },
+        "2": {
+          "expected_cut": 10.810502707234953,
+          "angles": [
+            0.39277066933017024,
+            0.716972132932004,
+            0.4681816119956966,
+            0.2910381731812771
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999991,
+          "evaluations": 922,
+          "ratio": 0.9008752256029128,
+          "probability_optimum": 0.5033469778711007,
+          "probability_at_least_classical": 0.5033469778711007,
+          "seconds": 1.807950496673584
+        },
+        "3": {
+          "expected_cut": 11.279265176150142,
+          "angles": [
+            0.33564093697688463,
+            0.6473342802309927,
+            0.750562835630952,
+            0.5065627353420296,
+            0.39879135154283313,
+            0.21530614661896064
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 1141,
+          "ratio": 0.9399387646791785,
+          "probability_optimum": 0.7021916921822408,
+          "probability_at_least_classical": 0.7021916921822408,
+          "seconds": 1.677516222000122
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 1,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "edge_count": 13,
+      "optimum": 11.0,
+      "optimum_assignments": 4,
+      "classical_cut": 11,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "classical_seconds": 0.007305145263671875,
+      "qaoa": {
+        "1": {
+          "expected_cut": 8.464103943732132,
+          "angles": [
+            0.5428394805649912,
+            0.3501782327812653
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 245,
+          "ratio": 0.7694639948847393,
+          "probability_optimum": 0.1352175126884167,
+          "probability_at_least_classical": 0.1352175126884167,
+          "seconds": 0.1720869541168213
+        },
+        "2": {
+          "expected_cut": 9.49890812757133,
+          "angles": [
+            0.4666920211019307,
+            0.7935207650560352,
+            0.5275160135575698,
+            0.32914251387071425
+          ],
+          "state_norm": 0.9999999999999998,
+          "probability_sum": 0.9999999999999998,
+          "evaluations": 931,
+          "ratio": 0.8635371025064845,
+          "probability_optimum": 0.38061569083587027,
+          "probability_at_least_classical": 0.38061569083587027,
+          "seconds": 2.029334783554077
+        },
+        "3": {
+          "expected_cut": 10.208964339986505,
+          "angles": [
+            0.4151099673074215,
+            0.7266691067566179,
+            0.8018012461172697,
+            0.5546918378593089,
+            0.47600218354638874,
+            0.27207624013419834
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999994,
+          "evaluations": 1125,
+          "ratio": 0.9280876672715004,
+          "probability_optimum": 0.6319162796079055,
+          "probability_at_least_classical": 0.6319162796079055,
+          "seconds": 3.884727954864502
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 2,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "edge_count": 15,
+      "optimum": 11.0,
+      "optimum_assignments": 8,
+      "classical_cut": 11,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "classical_seconds": 0.020098209381103516,
+      "qaoa": {
+        "1": {
+          "expected_cut": 9.148342051463725,
+          "angles": [
+            0.4731983981573545,
+            0.30490694462503437
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999993,
+          "evaluations": 257,
+          "ratio": 0.831667459223975,
+          "probability_optimum": 0.1662144116992031,
+          "probability_at_least_classical": 0.1662144116992031,
+          "seconds": 0.30802083015441895
+        },
+        "2": {
+          "expected_cut": 9.885808038279722,
+          "angles": [
+            0.3874492049534028,
+            0.8159242054594419,
+            0.41726962114561933,
+            0.25936459598792794
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000007,
+          "evaluations": 739,
+          "ratio": 0.8987098216617929,
+          "probability_optimum": 0.391206452385394,
+          "probability_at_least_classical": 0.391206452385394,
+          "seconds": 2.061448097229004
+        },
+        "3": {
+          "expected_cut": 10.315944998060386,
+          "angles": [
+            0.328270047065207,
+            0.6772881969680529,
+            0.7879145037466055,
+            0.43455406557185006,
+            0.3117911418255346,
+            0.19881656040910167
+          ],
+          "state_norm": 0.9999999999999998,
+          "probability_sum": 1.0,
+          "evaluations": 1229,
+          "ratio": 0.9378131816418533,
+          "probability_optimum": 0.557359017576659,
+          "probability_at_least_classical": 0.557359017576659,
+          "seconds": 3.4206011295318604
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "edge_count": 17,
+      "optimum": 13.0,
+      "optimum_assignments": 4,
+      "classical_cut": 13,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.01106119155883789,
+      "qaoa": {
+        "1": {
+          "expected_cut": 10.327750790716774,
+          "angles": [
+            0.45320266309401025,
+            0.3102855712326228
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999998,
+          "evaluations": 260,
+          "ratio": 0.7944423685166749,
+          "probability_optimum": 0.10380621990079052,
+          "probability_at_least_classical": 0.10380621990079052,
+          "seconds": 0.4687199592590332
+        },
+        "2": {
+          "expected_cut": 11.338642457357308,
+          "angles": [
+            0.39562410964177314,
+            0.7013861121310249,
+            0.4681562023025377,
+            0.30748068231159803
+          ],
+          "state_norm": 0.9999999999999992,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 769,
+          "ratio": 0.8722032659505621,
+          "probability_optimum": 0.2922572907744911,
+          "probability_at_least_classical": 0.2922572907744911,
+          "seconds": 0.7199828624725342
+        },
+        "3": {
+          "expected_cut": 11.919501667639134,
+          "angles": [
+            0.33457037961373554,
+            0.6369538471168714,
+            0.728570988504212,
+            0.4858165829719544,
+            0.40847152563549355,
+            0.23050703553080532
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999997,
+          "evaluations": 1237,
+          "ratio": 0.9168847436645488,
+          "probability_optimum": 0.4810633651165389,
+          "probability_at_least_classical": 0.4810633651165389,
+          "seconds": 1.7016842365264893
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "edge_count": 16,
+      "optimum": 12.0,
+      "optimum_assignments": 8,
+      "classical_cut": 12,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "classical_seconds": 0.07271766662597656,
+      "qaoa": {
+        "1": {
+          "expected_cut": 9.831608597956025,
+          "angles": [
+            0.4745196212860125,
+            0.3186878459001238
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 248,
+          "ratio": 0.8193007164963354,
+          "probability_optimum": 0.18728744352418214,
+          "probability_at_least_classical": 0.18728744352418214,
+          "seconds": 0.32036733627319336
+        },
+        "2": {
+          "expected_cut": 10.811211497572296,
+          "angles": [
+            0.40270067784547486,
+            0.7342502167908967,
+            0.4580505335535012,
+            0.29902832112928673
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 743,
+          "ratio": 0.900934291464358,
+          "probability_optimum": 0.4452751634409393,
+          "probability_at_least_classical": 0.4452751634409393,
+          "seconds": 0.9878699779510498
+        },
+        "3": {
+          "expected_cut": 11.322221824766505,
+          "angles": [
+            0.3350282588631298,
+            0.6529071106004116,
+            0.7661636886318811,
+            0.4896553069325664,
+            0.3784011706784356,
+            0.2146702135098389
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 1292,
+          "ratio": 0.9435184853972087,
+          "probability_optimum": 0.6375663051683867,
+          "probability_at_least_classical": 0.6375663051683867,
+          "seconds": 1.8909568786621094
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 5,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "edge_count": 16,
+      "optimum": 13.0,
+      "optimum_assignments": 2,
+      "classical_cut": 13,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "classical_seconds": 0.01335000991821289,
+      "qaoa": {
+        "1": {
+          "expected_cut": 9.994613103656858,
+          "angles": [
+            0.4890260361984222,
+            0.3314054873057867
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999994,
+          "evaluations": 270,
+          "ratio": 0.7688163925889892,
+          "probability_optimum": 0.08081245966102793,
+          "probability_at_least_classical": 0.08081245966102793,
+          "seconds": 0.22699689865112305
+        },
+        "2": {
+          "expected_cut": 11.041347303823688,
+          "angles": [
+            0.3913045262422221,
+            0.7208722553655067,
+            0.47534339901222405,
+            0.3005988906478092
+          ],
+          "state_norm": 0.9999999999999999,
+          "probability_sum": 0.9999999999999998,
+          "evaluations": 781,
+          "ratio": 0.8493344079864376,
+          "probability_optimum": 0.21628274714897142,
+          "probability_at_least_classical": 0.21628274714897142,
+          "seconds": 1.5734057426452637
+        },
+        "3": {
+          "expected_cut": 11.660177307444577,
+          "angles": [
+            0.35777089968777365,
+            0.6446372818295766,
+            0.7968331771679963,
+            0.5181473567159249,
+            0.42000495314124536,
+            0.23652418225120914
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0,
+          "evaluations": 1123,
+          "ratio": 0.8969367159572752,
+          "probability_optimum": 0.38140334299199175,
+          "probability_at_least_classical": 0.38140334299199175,
+          "seconds": 3.2369987964630127
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 6,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "edge_count": 14,
+      "optimum": 10.0,
+      "optimum_assignments": 8,
+      "classical_cut": 10,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "classical_seconds": 0.09946608543395996,
+      "qaoa": {
+        "1": {
+          "expected_cut": 8.551244853205377,
+          "angles": [
+            0.4892103948782879,
+            0.29617779143241096
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 242,
+          "ratio": 0.8551244853205378,
+          "probability_optimum": 0.1498424915782916,
+          "probability_at_least_classical": 0.1498424915782916,
+          "seconds": 0.20567107200622559
+        },
+        "2": {
+          "expected_cut": 8.957753394125914,
+          "angles": [
+            0.2993347244894889,
+            0.8312359513889889,
+            0.3962612320490781,
+            0.19642877727331998
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 1152,
+          "ratio": 0.8957753394125915,
+          "probability_optimum": 0.2428420250856514,
+          "probability_at_least_classical": 0.2428420250856514,
+          "seconds": 1.1132402420043945
+        },
+        "3": {
+          "expected_cut": 9.223435262508039,
+          "angles": [
+            0.31242358147979993,
+            0.5461053574385862,
+            0.805035574601016,
+            0.42405929003724674,
+            0.24951004083621575,
+            0.1810511359002484
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 1344,
+          "ratio": 0.9223435262508038,
+          "probability_optimum": 0.3458841523448052,
+          "probability_at_least_classical": 0.3458841523448052,
+          "seconds": 3.3155198097229004
+        }
+      }
+    },
+    {
+      "n": 8,
+      "index": 7,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "edge_count": 13,
+      "optimum": 11.0,
+      "optimum_assignments": 2,
+      "classical_cut": 11,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.06602907180786133,
+      "qaoa": {
+        "1": {
+          "expected_cut": 8.337568204935566,
+          "angles": [
+            0.5343259261216369,
+            0.3440297561499966
+          ],
+          "state_norm": 0.9999999999999999,
+          "probability_sum": 0.9999999999999991,
+          "evaluations": 244,
+          "ratio": 0.7579607459032333,
+          "probability_optimum": 0.06881160878141797,
+          "probability_at_least_classical": 0.06881160878141797,
+          "seconds": 0.20464849472045898
+        },
+        "2": {
+          "expected_cut": 9.332529757090198,
+          "angles": [
+            0.4524991557133442,
+            0.7720397991032428,
+            0.47975621901381993,
+            0.30769236753247353
+          ],
+          "state_norm": 0.9999999999999996,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 934,
+          "ratio": 0.8484117960991089,
+          "probability_optimum": 0.2245630685101435,
+          "probability_at_least_classical": 0.2245630685101435,
+          "seconds": 2.223360061645508
+        },
+        "3": {
+          "expected_cut": 9.889153907000628,
+          "angles": [
+            0.38044439176678024,
+            0.710400131625223,
+            0.7942200154761743,
+            0.5111702454643289,
+            0.40833170958129555,
+            0.23136482018208587
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000007,
+          "evaluations": 994,
+          "ratio": 0.8990139915455116,
+          "probability_optimum": 0.40650887631836213,
+          "probability_at_least_classical": 0.40650887631836213,
+          "seconds": 5.985119342803955
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "edge_count": 22,
+      "optimum": 16.0,
+      "optimum_assignments": 12,
+      "classical_cut": 16,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "classical_seconds": 0.18612170219421387,
+      "qaoa": {
+        "1": {
+          "expected_cut": 13.343225426850685,
+          "angles": [
+            0.4529360220369857,
+            0.31737803780326457
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 1.0000000000000002,
+          "evaluations": 256,
+          "ratio": 0.8339515891781678,
+          "probability_optimum": 0.11666121485003082,
+          "probability_at_least_classical": 0.11666121485003082,
+          "seconds": 1.413081407546997
+        },
+        "2": {
+          "expected_cut": 14.401456928526095,
+          "angles": [
+            0.3488842686565188,
+            0.6979983247738467,
+            0.42937061724534387,
+            0.2639981233813411
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 925,
+          "ratio": 0.9000910580328809,
+          "probability_optimum": 0.296010779840719,
+          "probability_at_least_classical": 0.296010779840719,
+          "seconds": 3.8304738998413086
+        },
+        "3": {
+          "expected_cut": 14.945386933639483,
+          "angles": [
+            0.3006910805055093,
+            0.5895144638689734,
+            0.7361180698039643,
+            0.4687972508414493,
+            0.33266024927621357,
+            0.19011782497513754
+          ],
+          "state_norm": 0.9999999999999999,
+          "probability_sum": 1.0,
+          "evaluations": 1204,
+          "ratio": 0.9340866833524677,
+          "probability_optimum": 0.4410220269389614,
+          "probability_at_least_classical": 0.4410220269389614,
+          "seconds": 5.88742208480835
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 1,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "edge_count": 24,
+      "optimum": 17.0,
+      "optimum_assignments": 12,
+      "classical_cut": 17,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.05901908874511719,
+      "qaoa": {
+        "1": {
+          "expected_cut": 14.465604363230423,
+          "angles": [
+            0.43012294844277604,
+            0.310993269393483
+          ],
+          "state_norm": 0.9999999999999993,
+          "probability_sum": 0.9999999999999993,
+          "evaluations": 341,
+          "ratio": 0.8509179037194367,
+          "probability_optimum": 0.1032850453680699,
+          "probability_at_least_classical": 0.1032850453680699,
+          "seconds": 0.24238967895507812
+        },
+        "2": {
+          "expected_cut": 15.440517237510784,
+          "angles": [
+            0.3394418452893883,
+            0.7056707540502016,
+            0.4152259998800068,
+            0.24441253496574372
+          ],
+          "state_norm": 1.0000000000000007,
+          "probability_sum": 1.0000000000000018,
+          "evaluations": 674,
+          "ratio": 0.9082657198535755,
+          "probability_optimum": 0.2677054608490842,
+          "probability_at_least_classical": 0.2677054608490842,
+          "seconds": 1.271850824356079
+        },
+        "3": {
+          "expected_cut": 15.96021095661571,
+          "angles": [
+            0.2948195251022472,
+            0.6080128858973972,
+            0.757015183566914,
+            0.44962710358559876,
+            0.31328603045585374,
+            0.18304500088719383
+          ],
+          "state_norm": 0.9999999999999996,
+          "probability_sum": 0.9999999999999988,
+          "evaluations": 1206,
+          "ratio": 0.9388359386244535,
+          "probability_optimum": 0.4338041969508072,
+          "probability_at_least_classical": 0.4338041969508072,
+          "seconds": 7.406502723693848
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 2,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "edge_count": 21,
+      "optimum": 15.0,
+      "optimum_assignments": 12,
+      "classical_cut": 15,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.08044004440307617,
+      "qaoa": {
+        "1": {
+          "expected_cut": 12.617966144618434,
+          "angles": [
+            0.44721408333906937,
+            0.3041133876544659
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999997,
+          "evaluations": 256,
+          "ratio": 0.8411977429745623,
+          "probability_optimum": 0.09391242552550498,
+          "probability_at_least_classical": 0.09391242552550498,
+          "seconds": 0.6104061603546143
+        },
+        "2": {
+          "expected_cut": 13.55251397439588,
+          "angles": [
+            0.35546656426982964,
+            0.7645600223698301,
+            0.39714969997507565,
+            0.24585768360691046
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 942,
+          "ratio": 0.903500931626392,
+          "probability_optimum": 0.2604509298278067,
+          "probability_at_least_classical": 0.2604509298278067,
+          "seconds": 4.0894105434417725
+        },
+        "3": {
+          "expected_cut": 14.02158615453994,
+          "angles": [
+            0.2958071081651362,
+            0.6281042221481298,
+            0.7724983553262083,
+            0.4233593070642808,
+            0.2898789397865248,
+            0.1795019350803461
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 1400,
+          "ratio": 0.9347724103026626,
+          "probability_optimum": 0.4024714369249518,
+          "probability_at_least_classical": 0.4024714369249518,
+          "seconds": 6.429461717605591
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "edge_count": 21,
+      "optimum": 16.0,
+      "optimum_assignments": 6,
+      "classical_cut": 16,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "classical_seconds": 0.16304731369018555,
+      "qaoa": {
+        "1": {
+          "expected_cut": 12.816004582350672,
+          "angles": [
+            0.46187541245587327,
+            0.31381612030758804
+          ],
+          "state_norm": 0.9999999999999993,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 255,
+          "ratio": 0.801000286396917,
+          "probability_optimum": 0.06778531846302192,
+          "probability_at_least_classical": 0.06778531846302192,
+          "seconds": 0.22142815589904785
+        },
+        "2": {
+          "expected_cut": 13.678084284739192,
+          "angles": [
+            0.3399514497375419,
+            0.737232332652735,
+            0.44128981359399044,
+            0.2507762751528613
+          ],
+          "state_norm": 0.9999999999999998,
+          "probability_sum": 0.9999999999999998,
+          "evaluations": 945,
+          "ratio": 0.8548802677961995,
+          "probability_optimum": 0.19277483943033996,
+          "probability_at_least_classical": 0.19277483943033996,
+          "seconds": 1.304248571395874
+        },
+        "3": {
+          "expected_cut": 14.255941038603902,
+          "angles": [
+            0.30871550881144183,
+            0.5814585437481756,
+            0.7342354839777746,
+            0.46476159351925495,
+            0.3305571329228925,
+            0.20199619168771282
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 1189,
+          "ratio": 0.8909963149127439,
+          "probability_optimum": 0.33805312311874736,
+          "probability_at_least_classical": 0.33805312311874736,
+          "seconds": 4.881186246871948
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "edge_count": 24,
+      "optimum": 17.0,
+      "optimum_assignments": 6,
+      "classical_cut": 17,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.3004937171936035,
+      "qaoa": {
+        "1": {
+          "expected_cut": 14.277712442937498,
+          "angles": [
+            0.41802641210792113,
+            0.2956724234195169
+          ],
+          "state_norm": 1.000000000000001,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 269,
+          "ratio": 0.8398654378198528,
+          "probability_optimum": 0.04541271162643537,
+          "probability_at_least_classical": 0.04541271162643537,
+          "seconds": 0.9096455574035645
+        },
+        "2": {
+          "expected_cut": 14.99033107613354,
+          "angles": [
+            0.31904694347399637,
+            0.7526688774633774,
+            0.3882537562860472,
+            0.20771508371161682
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 771,
+          "ratio": 0.8817841809490318,
+          "probability_optimum": 0.12026897434296858,
+          "probability_at_least_classical": 0.12026897434296858,
+          "seconds": 3.501722574234009
+        },
+        "3": {
+          "expected_cut": 15.470401899369197,
+          "angles": [
+            0.2917388097414625,
+            0.6117040143821857,
+            0.7835835010310394,
+            0.4267568643337732,
+            0.2841063810146517,
+            0.18093158333071918
+          ],
+          "state_norm": 0.9999999999999998,
+          "probability_sum": 0.9999999999999986,
+          "evaluations": 1227,
+          "ratio": 0.9100236411393645,
+          "probability_optimum": 0.2348514177949482,
+          "probability_at_least_classical": 0.2348514177949482,
+          "seconds": 7.686550617218018
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "edge_count": 20,
+      "optimum": 15.0,
+      "optimum_assignments": 4,
+      "classical_cut": 15,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.1927497386932373,
+      "qaoa": {
+        "1": {
+          "expected_cut": 12.177687545225718,
+          "angles": [
+            0.4497297984860067,
+            1.8863502193007329
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999991,
+          "evaluations": 258,
+          "ratio": 0.8118458363483811,
+          "probability_optimum": 0.036407977973441016,
+          "probability_at_least_classical": 0.036407977973441016,
+          "seconds": 1.1018428802490234
+        },
+        "2": {
+          "expected_cut": 13.08204421139667,
+          "angles": [
+            0.35529358901132374,
+            0.7187455793911041,
+            0.42977515549368095,
+            0.25554248120994555
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 770,
+          "ratio": 0.872136280759778,
+          "probability_optimum": 0.11112078940439385,
+          "probability_at_least_classical": 0.11112078940439385,
+          "seconds": 2.5149126052856445
+        },
+        "3": {
+          "expected_cut": 13.593098217387368,
+          "angles": [
+            0.31369042938468006,
+            0.6233343670707073,
+            0.7698693030109703,
+            0.4558138256895163,
+            0.33038773862766746,
+            0.19211669650517282
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 1188,
+          "ratio": 0.9062065478258245,
+          "probability_optimum": 0.1920561098455179,
+          "probability_at_least_classical": 0.1920561098455179,
+          "seconds": 6.691291809082031
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "edge_count": 29,
+      "optimum": 20.0,
+      "optimum_assignments": 4,
+      "classical_cut": 20,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "classical_seconds": 0.10416960716247559,
+      "qaoa": {
+        "1": {
+          "expected_cut": 16.92997208130207,
+          "angles": [
+            0.37928890596668824,
+            0.28857262806786954
+          ],
+          "state_norm": 1.0000000000000007,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 265,
+          "ratio": 0.8464986040651035,
+          "probability_optimum": 0.035000789094567906,
+          "probability_at_least_classical": 0.035000789094567906,
+          "seconds": 0.4179706573486328
+        },
+        "2": {
+          "expected_cut": 17.975835753607154,
+          "angles": [
+            0.30583478372905687,
+            0.6517097162860434,
+            0.39959893952174563,
+            0.24504953930555815
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000007,
+          "evaluations": 918,
+          "ratio": 0.8987917876803577,
+          "probability_optimum": 0.11841823272088346,
+          "probability_at_least_classical": 0.11841823272088346,
+          "seconds": 2.5092546939849854
+        },
+        "3": {
+          "expected_cut": 18.514375600899374,
+          "angles": [
+            0.2575108050284119,
+            0.5483904280455629,
+            0.6896815626088104,
+            0.4254544749556306,
+            0.29924210300123494,
+            0.17432451442877495
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 1291,
+          "ratio": 0.9257187800449687,
+          "probability_optimum": 0.19506075494046654,
+          "probability_at_least_classical": 0.19506075494046654,
+          "seconds": 4.105574131011963
+        }
+      }
+    },
+    {
+      "n": 10,
+      "index": 7,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "edge_count": 26,
+      "optimum": 18.0,
+      "optimum_assignments": 4,
+      "classical_cut": 18,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.15189552307128906,
+      "qaoa": {
+        "1": {
+          "expected_cut": 15.266468860816259,
+          "angles": [
+            0.39714467958326266,
+            0.28900443753008953
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 259,
+          "ratio": 0.8481371589342366,
+          "probability_optimum": 0.03317267583896401,
+          "probability_at_least_classical": 0.03317267583896401,
+          "seconds": 0.40807127952575684
+        },
+        "2": {
+          "expected_cut": 16.119177412663902,
+          "angles": [
+            0.3175195777424681,
+            0.7227209761939435,
+            0.3832112011265486,
+            0.2245760795734715
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.999999999999999,
+          "evaluations": 662,
+          "ratio": 0.8955098562591056,
+          "probability_optimum": 0.10444322141521126,
+          "probability_at_least_classical": 0.10444322141521126,
+          "seconds": 1.202197551727295
+        },
+        "3": {
+          "expected_cut": 16.592099566473113,
+          "angles": [
+            0.2699258121329649,
+            0.596921846533746,
+            0.7465779908040816,
+            0.4080339009738208,
+            0.27255230726649216,
+            0.1715634778748596
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 1282,
+          "ratio": 0.9217833092485063,
+          "probability_optimum": 0.1834634789390409,
+          "probability_at_least_classical": 0.1834634789390409,
+          "seconds": 3.207488775253296
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "edge_count": 29,
+      "optimum": 21.0,
+      "optimum_assignments": 14,
+      "classical_cut": 21,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.015327215194702148,
+      "qaoa": {
+        "1": {
+          "expected_cut": 17.703906798983397,
+          "angles": [
+            0.44423774154502965,
+            0.33206139176725896
+          ],
+          "state_norm": 0.9999999999999994,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 245,
+          "ratio": 0.8430431809039712,
+          "probability_optimum": 0.05857713095384896,
+          "probability_at_least_classical": 0.05857713095384896,
+          "seconds": 0.47562289237976074
+        },
+        "2": {
+          "expected_cut": 19.084508424726703,
+          "angles": [
+            0.33105993860408384,
+            0.6395288606633212,
+            0.4337071967833573,
+            0.2618502862245208
+          ],
+          "state_norm": 1.0000000000000016,
+          "probability_sum": 1.0,
+          "evaluations": 936,
+          "ratio": 0.9087861154631763,
+          "probability_optimum": 0.19200114212238736,
+          "probability_at_least_classical": 0.19200114212238736,
+          "seconds": 3.308492660522461
+        },
+        "3": {
+          "expected_cut": 19.71388475148095,
+          "angles": [
+            0.28190959594805637,
+            0.5595526837819712,
+            0.7141923546942994,
+            0.46558368135979344,
+            0.32984644907819555,
+            0.17788474760387576
+          ],
+          "state_norm": 1.0000000000000007,
+          "probability_sum": 0.9999999999999998,
+          "evaluations": 1151,
+          "ratio": 0.9387564167371881,
+          "probability_optimum": 0.3209207292791048,
+          "probability_at_least_classical": 0.3209207292791048,
+          "seconds": 12.2691969871521
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 1,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "edge_count": 37,
+      "optimum": 25.0,
+      "optimum_assignments": 20,
+      "classical_cut": 25,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "classical_seconds": 0.10547423362731934,
+      "qaoa": {
+        "1": {
+          "expected_cut": 21.42568109837129,
+          "angles": [
+            0.36477813125911174,
+            0.2882117105634382
+          ],
+          "state_norm": 1.000000000000001,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 249,
+          "ratio": 0.8570272439348515,
+          "probability_optimum": 0.052807409448297996,
+          "probability_at_least_classical": 0.052807409448297996,
+          "seconds": 0.6048874855041504
+        },
+        "2": {
+          "expected_cut": 22.860989247460743,
+          "angles": [
+            0.2925869946392002,
+            0.604283147423937,
+            0.3963205916031339,
+            0.2571628982222783
+          ],
+          "state_norm": 1.0000000000000018,
+          "probability_sum": 1.0000000000000018,
+          "evaluations": 748,
+          "ratio": 0.9144395698984298,
+          "probability_optimum": 0.19027274761093274,
+          "probability_at_least_classical": 0.19027274761093274,
+          "seconds": 2.6899194717407227
+        },
+        "3": {
+          "expected_cut": 23.565880489642065,
+          "angles": [
+            0.24894655128522583,
+            0.5114779218940283,
+            0.6386671940586153,
+            0.426487034040713,
+            0.3092610600454641,
+            0.17944070124768616
+          ],
+          "state_norm": 0.9999999999999983,
+          "probability_sum": 0.9999999999999976,
+          "evaluations": 1118,
+          "ratio": 0.9426352195856826,
+          "probability_optimum": 0.32554809373068183,
+          "probability_at_least_classical": 0.32554809373068183,
+          "seconds": 6.710416555404663
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 2,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "edge_count": 33,
+      "optimum": 23.0,
+      "optimum_assignments": 12,
+      "classical_cut": 23,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "classical_seconds": 0.01751112937927246,
+      "qaoa": {
+        "1": {
+          "expected_cut": 19.45327084363273,
+          "angles": [
+            0.4025253585689709,
+            0.3035733109389881
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999991,
+          "evaluations": 261,
+          "ratio": 0.8457943845057708,
+          "probability_optimum": 0.03678417314579311,
+          "probability_at_least_classical": 0.03678417314579311,
+          "seconds": 0.5244355201721191
+        },
+        "2": {
+          "expected_cut": 20.777672876888808,
+          "angles": [
+            0.3006688287002741,
+            0.6150960596640683,
+            0.41265279263033294,
+            0.25525274063333114
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 692,
+          "ratio": 0.9033770816038612,
+          "probability_optimum": 0.11150935449279556,
+          "probability_at_least_classical": 0.11150935449279556,
+          "seconds": 2.7570228576660156
+        },
+        "3": {
+          "expected_cut": 21.375980377083494,
+          "angles": [
+            0.2595216832685012,
+            0.5309077673568038,
+            0.6806325392370908,
+            0.4432103476389838,
+            0.3125966027626018,
+            0.16902951865288388
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999999,
+          "evaluations": 1278,
+          "ratio": 0.9293904511775432,
+          "probability_optimum": 0.19505059417086548,
+          "probability_at_least_classical": 0.19505059417086548,
+          "seconds": 9.815237760543823
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "edge_count": 31,
+      "optimum": 24.0,
+      "optimum_assignments": 4,
+      "classical_cut": 24,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "classical_seconds": 0.10177278518676758,
+      "qaoa": {
+        "1": {
+          "expected_cut": 18.675432663151614,
+          "angles": [
+            0.421668383819623,
+            0.3236605897693239
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0,
+          "evaluations": 246,
+          "ratio": 0.7781430276313173,
+          "probability_optimum": 0.02342166898735904,
+          "probability_at_least_classical": 0.02342166898735904,
+          "seconds": 0.5610549449920654
+        },
+        "2": {
+          "expected_cut": 20.33595171643988,
+          "angles": [
+            0.3212509488341545,
+            0.5894889662256989,
+            0.4493279956845287,
+            0.28777958305176154
+          ],
+          "state_norm": 0.9999999999999993,
+          "probability_sum": 0.9999999999999984,
+          "evaluations": 936,
+          "ratio": 0.8473313215183284,
+          "probability_optimum": 0.13138953876518555,
+          "probability_at_least_classical": 0.13138953876518555,
+          "seconds": 3.754713773727417
+        },
+        "3": {
+          "expected_cut": 21.271262041209926,
+          "angles": [
+            0.2810666075922258,
+            0.5187415177525977,
+            0.6326029217678121,
+            0.4943777003224471,
+            0.38661246263685106,
+            0.21853922992423638
+          ],
+          "state_norm": 0.9999999999999992,
+          "probability_sum": 1.0000000000000002,
+          "evaluations": 1085,
+          "ratio": 0.8863025850504136,
+          "probability_optimum": 0.27664549804284266,
+          "probability_at_least_classical": 0.27664549804284266,
+          "seconds": 7.365442276000977
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "edge_count": 31,
+      "optimum": 22.0,
+      "optimum_assignments": 10,
+      "classical_cut": 22,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.015459060668945312,
+      "qaoa": {
+        "1": {
+          "expected_cut": 18.47711929317145,
+          "angles": [
+            0.4201041609741584,
+            0.30996747285755677
+          ],
+          "state_norm": 0.9999999999999984,
+          "probability_sum": 0.999999999999999,
+          "evaluations": 273,
+          "ratio": 0.8398690587805205,
+          "probability_optimum": 0.03688112118132345,
+          "probability_at_least_classical": 0.03688112118132345,
+          "seconds": 0.4830756187438965
+        },
+        "2": {
+          "expected_cut": 19.71504305646633,
+          "angles": [
+            0.31069566661095366,
+            0.6532832708432883,
+            0.406260382350373,
+            0.24479197999189792
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 1.0000000000000007,
+          "evaluations": 701,
+          "ratio": 0.8961383207484697,
+          "probability_optimum": 0.10824407027024098,
+          "probability_at_least_classical": 0.10824407027024098,
+          "seconds": 4.202599048614502
+        },
+        "3": {
+          "expected_cut": 20.277232851052467,
+          "angles": [
+            0.26639232165526006,
+            0.548276017926506,
+            0.7224347784590335,
+            0.43803937195406756,
+            0.3001743141203299,
+            0.16714618650700286
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 1344,
+          "ratio": 0.9216924023205667,
+          "probability_optimum": 0.18226617126695777,
+          "probability_at_least_classical": 0.18226617126695777,
+          "seconds": 8.192914724349976
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "edge_count": 30,
+      "optimum": 22.0,
+      "optimum_assignments": 8,
+      "classical_cut": 22,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "classical_seconds": 0.01443791389465332,
+      "qaoa": {
+        "1": {
+          "expected_cut": 18.177261239566143,
+          "angles": [
+            0.42890051170483146,
+            0.3249169063885579
+          ],
+          "state_norm": 0.999999999999999,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 257,
+          "ratio": 0.8262391472530065,
+          "probability_optimum": 0.034577872773356194,
+          "probability_at_least_classical": 0.034577872773356194,
+          "seconds": 0.4696235656738281
+        },
+        "2": {
+          "expected_cut": 19.505825503381253,
+          "angles": [
+            0.3255352041928148,
+            0.6391034830283641,
+            0.43469940271506424,
+            0.259319838677224
+          ],
+          "state_norm": 1.0,
+          "probability_sum": 0.9999999999999982,
+          "evaluations": 937,
+          "ratio": 0.8866284319718751,
+          "probability_optimum": 0.11812394528822226,
+          "probability_at_least_classical": 0.11812394528822226,
+          "seconds": 5.28215479850769
+        },
+        "3": {
+          "expected_cut": 20.218403913984428,
+          "angles": [
+            0.28231243659537303,
+            0.5529791320092645,
+            0.6870288201999277,
+            0.47025563082413363,
+            0.33906483534228843,
+            0.19320781382337354
+          ],
+          "state_norm": 0.9999999999999991,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 1096,
+          "ratio": 0.9190183597265649,
+          "probability_optimum": 0.2226788039301542,
+          "probability_at_least_classical": 0.2226788039301542,
+          "seconds": 10.337795495986938
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "edge_count": 34,
+      "optimum": 24.0,
+      "optimum_assignments": 6,
+      "classical_cut": 24,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "classical_seconds": 0.08435678482055664,
+      "qaoa": {
+        "1": {
+          "expected_cut": 20.03768346389959,
+          "angles": [
+            0.39287814479138355,
+            0.30321607778427406
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 285,
+          "ratio": 0.834903477662483,
+          "probability_optimum": 0.02274336407024772,
+          "probability_at_least_classical": 0.02274336407024772,
+          "seconds": 1.4201304912567139
+        },
+        "2": {
+          "expected_cut": 21.394285294091507,
+          "angles": [
+            0.3050090186299306,
+            0.6232166525805437,
+            0.41064712008195114,
+            0.2542862151751386
+          ],
+          "state_norm": 1.0000000000000007,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 937,
+          "ratio": 0.8914285539204795,
+          "probability_optimum": 0.08767892067614153,
+          "probability_at_least_classical": 0.08767892067614153,
+          "seconds": 7.774598121643066
+        },
+        "3": {
+          "expected_cut": 22.08021229403454,
+          "angles": [
+            0.2599283492635649,
+            0.527556358240902,
+            0.6618492665715928,
+            0.4416655837629578,
+            0.3174088187471867,
+            0.18440573032337837
+          ],
+          "state_norm": 1.000000000000001,
+          "probability_sum": 1.0000000000000024,
+          "evaluations": 1008,
+          "ratio": 0.9200088455847725,
+          "probability_optimum": 0.15396783483288706,
+          "probability_at_least_classical": 0.15396783483288706,
+          "seconds": 13.220826387405396
+        }
+      }
+    },
+    {
+      "n": 12,
+      "index": 7,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "edge_count": 32,
+      "optimum": 23.0,
+      "optimum_assignments": 16,
+      "classical_cut": 23,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.08687233924865723,
+      "qaoa": {
+        "1": {
+          "expected_cut": 19.126581033104078,
+          "angles": [
+            0.41043484010492143,
+            0.31698419694272045
+          ],
+          "state_norm": 0.9999999999999998,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 254,
+          "ratio": 0.8315904797001773,
+          "probability_optimum": 0.05056872569143076,
+          "probability_at_least_classical": 0.05056872569143076,
+          "seconds": 0.5285112857818604
+        },
+        "2": {
+          "expected_cut": 20.706022495911704,
+          "angles": [
+            0.3116808594747667,
+            0.592669986801749,
+            0.43679380400235257,
+            0.2792259900690399
+          ],
+          "state_norm": 0.9999999999999994,
+          "probability_sum": 0.9999999999999997,
+          "evaluations": 837,
+          "ratio": 0.900261847648335,
+          "probability_optimum": 0.1539686256779186,
+          "probability_at_least_classical": 0.1539686256779186,
+          "seconds": 3.5887651443481445
+        },
+        "3": {
+          "expected_cut": 21.41126208900236,
+          "angles": [
+            0.2640818486117555,
+            0.5067115280075736,
+            0.6321453930006407,
+            0.47856527827496204,
+            0.35683073257261183,
+            0.1911093898067464
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 960,
+          "ratio": 0.9309244386522765,
+          "probability_optimum": 0.26704583151181965,
+          "probability_at_least_classical": 0.26704583151181965,
+          "seconds": 8.706566333770752
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 43,
+      "optimum": 29.0,
+      "optimum_assignments": 26,
+      "classical_cut": 29,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "classical_seconds": 0.21735525131225586,
+      "qaoa": {
+        "1": {
+          "expected_cut": 25.16707588530041,
+          "angles": [
+            0.37647272770643153,
+            0.3014666117272276
+          ],
+          "state_norm": 0.9999999999999984,
+          "probability_sum": 0.999999999999999,
+          "evaluations": 241,
+          "ratio": 0.8678302029413935,
+          "probability_optimum": 0.02892007193722852,
+          "probability_at_least_classical": 0.02892007193722852,
+          "seconds": 2.540175199508667
+        },
+        "2": {
+          "expected_cut": 26.640543107163165,
+          "angles": [
+            0.2845834708769274,
+            0.605013616578403,
+            0.3989423437547155,
+            0.23852738668052595
+          ],
+          "state_norm": 0.999999999999999,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 946,
+          "ratio": 0.918639417488385,
+          "probability_optimum": 0.1048532350149398,
+          "probability_at_least_classical": 0.1048532350149398,
+          "seconds": 13.790063858032227
+        },
+        "3": {
+          "expected_cut": 27.35594404792038,
+          "angles": [
+            0.24324068231796778,
+            0.5102454088050974,
+            0.6618630237041534,
+            0.43162505993677375,
+            0.2969775896710815,
+            0.17035198882534303
+          ],
+          "state_norm": 1.0000000000000013,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 1201,
+          "ratio": 0.9433084154455303,
+          "probability_optimum": 0.20112246239993994,
+          "probability_at_least_classical": 0.20112246239993994,
+          "seconds": 29.993898391723633
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 1,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 57,
+      "optimum": 38.0,
+      "optimum_assignments": 4,
+      "classical_cut": 38,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "classical_seconds": 0.08279037475585938,
+      "qaoa": {
+        "1": {
+          "expected_cut": 32.04442122194409,
+          "angles": [
+            0.3134710149078839,
+            0.26608164124172745
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 547,
+          "ratio": 0.8432742426827392,
+          "probability_optimum": 0.004460306639975466,
+          "probability_at_least_classical": 0.004460306639975466,
+          "seconds": 6.106250762939453
+        },
+        "2": {
+          "expected_cut": 34.062385805573534,
+          "angles": [
+            0.2609729072017952,
+            0.5102820193879776,
+            0.39631487173502006,
+            0.26944829195056846
+          ],
+          "state_norm": 1.0000000000000004,
+          "probability_sum": 0.999999999999999,
+          "evaluations": 1163,
+          "ratio": 0.8963785738308825,
+          "probability_optimum": 0.030969387127824818,
+          "probability_at_least_classical": 0.030969387127824818,
+          "seconds": 25.7140953540802
+        },
+        "3": {
+          "expected_cut": 35.09906402883579,
+          "angles": [
+            0.22011635629415424,
+            0.4509632522573927,
+            0.5633648791337212,
+            0.4134153573403266,
+            0.3356374065470844,
+            0.19049018545422336
+          ],
+          "state_norm": 1.0000000000000022,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 1191,
+          "ratio": 0.923659579706205,
+          "probability_optimum": 0.06890846418532792,
+          "probability_at_least_classical": 0.06890846418532792,
+          "seconds": 27.089251041412354
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 2,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 47,
+      "optimum": 34.0,
+      "optimum_assignments": 2,
+      "classical_cut": 34,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "classical_seconds": 0.08283829689025879,
+      "qaoa": {
+        "1": {
+          "expected_cut": 27.267002951248614,
+          "angles": [
+            0.36202290791062963,
+            0.29674572751780426
+          ],
+          "state_norm": 1.0000000000000007,
+          "probability_sum": 1.0000000000000009,
+          "evaluations": 233,
+          "ratio": 0.8019706750367239,
+          "probability_optimum": 0.0046740835237592294,
+          "probability_at_least_classical": 0.0046740835237592294,
+          "seconds": 1.5358879566192627
+        },
+        "2": {
+          "expected_cut": 29.117994536662376,
+          "angles": [
+            0.27863533928693224,
+            0.5551268822024122,
+            0.4117347374702164,
+            0.2632348427495197
+          ],
+          "state_norm": 1.0000000000000016,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 788,
+          "ratio": 0.8564116040194817,
+          "probability_optimum": 0.029630355010384715,
+          "probability_at_least_classical": 0.029630355010384715,
+          "seconds": 11.676684617996216
+        },
+        "3": {
+          "expected_cut": 30.111605378153502,
+          "angles": [
+            0.23930242891674985,
+            0.4714353696561293,
+            0.6060309058328198,
+            0.44672976431251665,
+            0.3409573927771097,
+            0.19714201454521502
+          ],
+          "state_norm": 1.0000000000000013,
+          "probability_sum": 1.0000000000000004,
+          "evaluations": 1121,
+          "ratio": 0.8856354522986324,
+          "probability_optimum": 0.06942338766519524,
+          "probability_at_least_classical": 0.06942338766519524,
+          "seconds": 23.512601137161255
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 36,
+      "optimum": 27.0,
+      "optimum_assignments": 12,
+      "classical_cut": 27,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classical_seconds": 0.07983684539794922,
+      "qaoa": {
+        "1": {
+          "expected_cut": 21.895540204407265,
+          "angles": [
+            0.42859752682092106,
+            1.9059932339620183
+          ],
+          "state_norm": 0.9999999999999977,
+          "probability_sum": 0.9999999999999988,
+          "evaluations": 256,
+          "ratio": 0.8109459334965654,
+          "probability_optimum": 0.02131844290794774,
+          "probability_at_least_classical": 0.02131844290794774,
+          "seconds": 2.0127854347229004
+        },
+        "2": {
+          "expected_cut": 23.679856099098927,
+          "angles": [
+            0.3171889901152682,
+            0.5949301374581373,
+            0.45255881376174983,
+            0.27722310310422316
+          ],
+          "state_norm": 0.9999999999999989,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 697,
+          "ratio": 0.8770317073740344,
+          "probability_optimum": 0.08193485071239233,
+          "probability_at_least_classical": 0.08193485071239233,
+          "seconds": 9.499422788619995
+        },
+        "3": {
+          "expected_cut": 24.599089509409104,
+          "angles": [
+            0.2751620796697375,
+            0.512690297735952,
+            0.6397798833951205,
+            0.49298127862931357,
+            0.37415620551455675,
+            0.2075996013280667
+          ],
+          "state_norm": 0.9999999999999969,
+          "probability_sum": 0.999999999999997,
+          "evaluations": 1074,
+          "ratio": 0.9110773892373742,
+          "probability_optimum": 0.1706286809831622,
+          "probability_at_least_classical": 0.1706286809831622,
+          "seconds": 21.675679683685303
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "edge_count": 43,
+      "optimum": 30.0,
+      "optimum_assignments": 26,
+      "classical_cut": 30,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "classical_seconds": 0.032392024993896484,
+      "qaoa": {
+        "1": {
+          "expected_cut": 25.358648175211467,
+          "angles": [
+            0.38517628572186213,
+            0.3130733153969444
+          ],
+          "state_norm": 1.000000000000001,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 254,
+          "ratio": 0.8452882725070489,
+          "probability_optimum": 0.032726200624464234,
+          "probability_at_least_classical": 0.032726200624464234,
+          "seconds": 2.0081441402435303
+        },
+        "2": {
+          "expected_cut": 27.21558904392999,
+          "angles": [
+            0.28617975479654156,
+            0.5599087648573924,
+            0.4192863130055363,
+            0.2661618456046239
+          ],
+          "state_norm": 0.9999999999999986,
+          "probability_sum": 0.9999999999999974,
+          "evaluations": 789,
+          "ratio": 0.9071863014643331,
+          "probability_optimum": 0.12632356106780657,
+          "probability_at_least_classical": 0.12632356106780657,
+          "seconds": 12.05120301246643
+        },
+        "3": {
+          "expected_cut": 28.10317142991596,
+          "angles": [
+            0.2452856240469936,
+            0.47906131906370536,
+            0.6158128456951599,
+            0.45506072932753927,
+            0.33665474117760746,
+            0.18761158198717032
+          ],
+          "state_norm": 0.9999999999999994,
+          "probability_sum": 1.0,
+          "evaluations": 1071,
+          "ratio": 0.9367723809971987,
+          "probability_optimum": 0.23862450278548222,
+          "probability_at_least_classical": 0.23862450278548222,
+          "seconds": 22.915514707565308
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 46,
+      "optimum": 33.0,
+      "optimum_assignments": 2,
+      "classical_cut": 33,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "classical_seconds": 0.21889591217041016,
+      "qaoa": {
+        "1": {
+          "expected_cut": 26.615620226656812,
+          "angles": [
+            0.3612478510197932,
+            0.29498773977605813
+          ],
+          "state_norm": 0.9999999999999993,
+          "probability_sum": 0.9999999999999987,
+          "evaluations": 243,
+          "ratio": 0.8065339462623277,
+          "probability_optimum": 0.00374655209776425,
+          "probability_at_least_classical": 0.00374655209776425,
+          "seconds": 1.6862242221832275
+        },
+        "2": {
+          "expected_cut": 28.62018033203155,
+          "angles": [
+            0.2815109284354061,
+            0.5468517666776871,
+            0.40657528975170076,
+            0.27561065454436046
+          ],
+          "state_norm": 1.0000000000000022,
+          "probability_sum": 1.0000000000000013,
+          "evaluations": 543,
+          "ratio": 0.8672781918797439,
+          "probability_optimum": 0.027950208484844027,
+          "probability_at_least_classical": 0.027950208484844027,
+          "seconds": 7.794570684432983
+        },
+        "3": {
+          "expected_cut": 29.55682260672757,
+          "angles": [
+            0.23769889222753746,
+            0.4728588252024918,
+            0.593866219294298,
+            0.438584943464494,
+            0.3379569401035325,
+            0.19073393014428142
+          ],
+          "state_norm": 1.0000000000000002,
+          "probability_sum": 0.9999999999999979,
+          "evaluations": 1189,
+          "ratio": 0.8956612911129567,
+          "probability_optimum": 0.05904769121080714,
+          "probability_at_least_classical": 0.05904769121080714,
+          "seconds": 24.10190987586975
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 6,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "edge_count": 37,
+      "optimum": 27.0,
+      "optimum_assignments": 4,
+      "classical_cut": 27,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "classical_seconds": 0.08404970169067383,
+      "qaoa": {
+        "1": {
+          "expected_cut": 22.230048762680813,
+          "angles": [
+            0.42118832322953925,
+            1.8920278189009554
+          ],
+          "state_norm": 0.9999999999999994,
+          "probability_sum": 1.0,
+          "evaluations": 237,
+          "ratio": 0.8233351393585486,
+          "probability_optimum": 0.008031046982132669,
+          "probability_at_least_classical": 0.008031046982132669,
+          "seconds": 1.716503381729126
+        },
+        "2": {
+          "expected_cut": 23.748760177553994,
+          "angles": [
+            0.3155038629096059,
+            0.6402343218319098,
+            0.4189314004358943,
+            0.250222928269784
+          ],
+          "state_norm": 0.9999999999999988,
+          "probability_sum": 0.9999999999999993,
+          "evaluations": 948,
+          "ratio": 0.8795837102797776,
+          "probability_optimum": 0.0329498256942943,
+          "probability_at_least_classical": 0.0329498256942943,
+          "seconds": 13.811450004577637
+        },
+        "3": {
+          "expected_cut": 24.479984531979582,
+          "angles": [
+            0.26476420928564626,
+            0.5343802929566864,
+            0.6806541519765831,
+            0.4561454334237468,
+            0.31615376717391497,
+            0.18149977020757746
+          ],
+          "state_norm": 0.9999999999999997,
+          "probability_sum": 0.9999999999999982,
+          "evaluations": 1126,
+          "ratio": 0.9066660937770216,
+          "probability_optimum": 0.06364317702873232,
+          "probability_at_least_classical": 0.06364317702873232,
+          "seconds": 23.90187358856201
+        }
+      }
+    },
+    {
+      "n": 14,
+      "index": 7,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 50,
+      "optimum": 36.0,
+      "optimum_assignments": 2,
+      "classical_cut": 36,
+      "classical_ratio": 1.0,
+      "classical_assignment": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "classical_seconds": 0.028285741806030273,
+      "qaoa": {
+        "1": {
+          "expected_cut": 28.901528671025947,
+          "angles": [
+            0.35156362527603324,
+            0.2975786039328851
+          ],
+          "state_norm": 0.9999999999999989,
+          "probability_sum": 0.9999999999999991,
+          "evaluations": 249,
+          "ratio": 0.8028202408618319,
+          "probability_optimum": 0.004493603820393605,
+          "probability_at_least_classical": 0.004493603820393605,
+          "seconds": 1.6852970123291016
+        },
+        "2": {
+          "expected_cut": 31.20459127814008,
+          "angles": [
+            0.2708843473632401,
+            0.5041454123527664,
+            0.4237168208279178,
+            0.28861967551642936
+          ],
+          "state_norm": 1.0000000000000009,
+          "probability_sum": 1.0000000000000007,
+          "evaluations": 921,
+          "ratio": 0.8667942021705577,
+          "probability_optimum": 0.02669760627831661,
+          "probability_at_least_classical": 0.02669760627831661,
+          "seconds": 12.487409353256226
+        },
+        "3": {
+          "expected_cut": 32.36745022027486,
+          "angles": [
+            0.23231046421232002,
+            0.4331933068319475,
+            0.5457959026701389,
+            0.4635488335311569,
+            0.378606905407792,
+            0.21383908995723122
+          ],
+          "state_norm": 0.999999999999999,
+          "probability_sum": 0.9999999999999996,
+          "evaluations": 1061,
+          "ratio": 0.8990958394520795,
+          "probability_optimum": 0.05715801256053579,
+          "probability_at_least_classical": 0.05715801256053579,
+          "seconds": 21.33696985244751
+        }
+      }
+    }
+  ]
+}

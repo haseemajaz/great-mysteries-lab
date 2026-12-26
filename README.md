@@ -80,3 +80,10 @@ folder records exactly what existed on 26 December 2026:
   solved 6 of 6 hard random n=150 against baseline 3 of 6, but timed
   out on pigeonhole where baseline needed 322 conflicts. Structure
   matters. P versus NP unsolved, shelf only. No claim.
+- 26 Dec 2026: Quantum physics first attack, exact QAOA on 32 MaxCut
+  graphs. Classical greedy found the optimum on 32 of 32, QAOA depth 3
+  ratio 0.9199, beat classical on 0 of 32. No quantum advantage.
+- 26 Dec 2026: Mathematics round two, cubic n=54 to 62, zero 4 and 8
+  cycles everywhere, best 16-cycles 37 at n=58 against baseline mean
+  1,305.7. No counterexample. OEIS A352178 no 45 found in 10.44
+  million proposals, best 44, a(22)=44 not proved. No claim.
