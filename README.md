@@ -70,3 +70,8 @@ folder records exactly what existed on 26 December 2026:
   CO2, 825 months, 315.71 to 429.18 ppm. Persistence plus growth
   forecast MAE 0.55 ppm at 1 and 12 months. Trivial baseline wins,
   long-window linear trend fails by about 10 ppm. No claim.
+- 26 Dec 2026: Astronomy first attack on real Pantheon+SH0ES data,
+  1,701 rows. Ladder route H0 73.31 plus or minus 1.38, reproducing
+  the distance ladder, not independent. Reconciling with Planck
+  67.36 needs a 0.176 mag shift. Transit BLS on labelled synthetic
+  curves recovered 59 of 60. No claim.

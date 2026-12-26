@@ -1,0 +1,48 @@
+{
+  "data": "SYNTHETIC light curves generated in transit_bls.py, seed 20261226, no discovery claim",
+  "setup": {
+    "baseline_days": 27.4,
+    "cadence_min": 30,
+    "noise_ppm": 300.0,
+    "duration_hours": 2.5,
+    "period_range_days": [
+      1.5,
+      9.0
+    ],
+    "depth_range_ppm": [
+      400,
+      3000
+    ]
+  },
+  "null_curves": 60,
+  "null_sde_median": 4.822138823960427,
+  "null_sde_max": 7.447228277122417,
+  "sde_threshold_1pct_from_nulls": 7.312328388061156,
+  "false_positives_at_sde7": 3,
+  "false_positive_rate_at_sde7": 0.05,
+  "injected": 60,
+  "recovered_period_1pct_any_sde": 59,
+  "recovered_at_sde7": 59,
+  "recovery_rate_at_sde7": 0.9833333333333333,
+  "detections_at_sde7_including_wrong_period": 60,
+  "alias_half_or_double": 0,
+  "median_depth_frac_err_recovered": 0.026505643456150238,
+  "by_depth": {
+    "400-800ppm": {
+      "n": 12,
+      "recovered_at_sde7": 12,
+      "rate": 1.0
+    },
+    "800-1500ppm": {
+      "n": 16,
+      "recovered_at_sde7": 16,
+      "rate": 1.0
+    },
+    "1500-3000ppm": {
+      "n": 32,
+      "recovered_at_sde7": 31,
+      "rate": 0.96875
+    }
+  },
+  "literature": "Hippke and Heller 2019: SDE 7 gives 1 percent false positive rate, BLS recovery about 76 percent, TLS about 93 percent, Earth-size injections, 110 ppm noise, 80 day K2-like curves. Our setup differs: 27.4 days, 300 ppm, larger depths."
+}

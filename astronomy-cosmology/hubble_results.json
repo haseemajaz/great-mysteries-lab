@@ -1,0 +1,41 @@
+{
+  "data": "Pantheon+SH0ES.dat via GitHub connector, blob SHA cce857db0c15e9ce7a0e0ce77452b6ff62af969a, raw table not redistributed, no licence stated upstream",
+  "rows_total": 1701,
+  "calibrator_rows": 77,
+  "hubble_flow_rows": 496,
+  "z_range_hf": [
+    0.02303,
+    0.1494
+  ],
+  "route1_calibrated_moduli": {
+    "intercept_a": 43.05977094658773,
+    "a_err_diag_only": 0.008706813718236011,
+    "H0": 73.25993240393562,
+    "H0_err_diag_only": 0.29374565463335833,
+    "chi2": 220.92350447360207,
+    "dof": 495,
+    "chi2_per_dof": 0.44631011004768095,
+    "note": "MU_SH0ES carries SH0ES calibration, reproduction not independent measurement. Diagonal errors only, full covariance not used, error understated."
+  },
+  "route2_ladder": {
+    "M": -19.251725476237265,
+    "M_err": 0.039994605646471906,
+    "H0": 73.3073753623579,
+    "H0_err_with_M": 1.3810717295434194,
+    "chi2_per_dof": 0.45524294626529155
+  },
+  "delta_mu_to_reconcile_73.04_to_67.36_mag": 0.17579343017324753,
+  "synthetic_check_labelled_synthetic": {
+    "H0_input": 67.36,
+    "H0_recovered_no_bias": 67.36000000000045,
+    "H0_recovered_with_minus_delta_mu_bias": 73.04000000000059,
+    "bias_mag": -0.17579343017324753
+  },
+  "literature": {
+    "planck_2018": "67.36 +- 0.54",
+    "shoes_2022": "73.04 +- 1.04",
+    "shoes_2025_jwst": "73.49 +- 0.93",
+    "cchp_trgb_2025": "70.39 +- 1.22 stat +- 1.33 sys",
+    "h0dn_2026": "73.50 +- 0.81"
+  }
+}
