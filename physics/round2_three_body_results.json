@@ -1,0 +1,896 @@
+{
+  "equal_mass_refinement": {
+    "params_a_b_c_d_period": [
+      0.9700040530988389,
+      -0.2430908733502618,
+      -0.9324099969232741,
+      -0.864728145723709,
+      6.325918896909427
+    ],
+    "period": 6.325918896909427,
+    "closure_error_state_norm": 9.112218536959985e-11,
+    "energy": -1.2871413290561278
+  },
+  "unequal_mass_continuation_m3_equals_1_plus_delta": [
+    {
+      "delta_m3": 0.001,
+      "masses": [
+        1.0,
+        1.0,
+        1.001
+      ],
+      "initial_state": [
+        0.9604009177292366,
+        -0.21978857134302876,
+        -0.9750180850271509,
+        0.2622258058842749,
+        0.014602564733181146,
+        -0.042394839701544576,
+        0.49176743476171847,
+        0.46703162998632197,
+        0.44579197164968015,
+        0.3972802797582592,
+        -0.9366227836277708,
+        -0.863448461283298
+      ],
+      "period": 6.325918896909427,
+      "closure_error_state_norm": 1.455157723221242e-10,
+      "energy": -1.2878591049230026,
+      "newton_iterations": 30,
+      "diagnostics": {
+        "max_radius": 1.0818272185877218,
+        "min_pair_distance": 0.6154553801939722,
+        "angular_momentum": -1.968016027920072e-12
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.005,
+      "masses": [
+        1.0,
+        1.0,
+        1.005
+      ],
+      "initial_state": [
+        0.9465938276681704,
+        -0.20521619012218215,
+        -0.9768204112122434,
+        0.2970646558499241,
+        0.03007620253141589,
+        -0.09139150818680787,
+        0.5211924706416224,
+        0.5066161343093691,
+        0.4229303948908957,
+        0.3568958915084009,
+        -0.9394257368482767,
+        -0.8592159460873333
+      ],
+      "period": 6.325918896909427,
+      "closure_error_state_norm": 1.6550418722012338e-10,
+      "energy": -1.2907289423292625,
+      "newton_iterations": 28,
+      "diagnostics": {
+        "max_radius": 1.0846511782944324,
+        "min_pair_distance": 0.5400190157989113,
+        "angular_momentum": -1.6102397193407114e-12
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.01,
+      "masses": [
+        1.0,
+        1.0,
+        1.01
+      ],
+      "initial_state": [
+        0.9357889603713838,
+        -0.1852486511033067,
+        -0.9794359451598812,
+        0.3147750037738621,
+        0.04321483642425481,
+        -0.12824391353520334,
+        0.5389422917308856,
+        0.5445876165046538,
+        0.40101732591430445,
+        0.3316369802664057,
+        -0.9306530867774158,
+        -0.86754910571392
+      ],
+      "period": 6.325918896909428,
+      "closure_error_state_norm": 1.343898729491709e-10,
+      "energy": -1.2943146420927167,
+      "newton_iterations": 20,
+      "diagnostics": {
+        "max_radius": 1.088107461390007,
+        "min_pair_distance": 0.48374138339674944,
+        "angular_momentum": -1.8064438833675922e-12
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.02,
+      "masses": [
+        1.0,
+        1.0,
+        1.02
+      ],
+      "initial_state": [
+        0.9184073199531033,
+        -0.13975073662757423,
+        -0.9883286383759586,
+        0.32065180773018304,
+        0.0685503121792699,
+        -0.17735399127706747,
+        0.5538114489569055,
+        0.6154688393275354,
+        0.3614085084579647,
+        0.30490895862263223,
+        -0.8972744680537936,
+        -0.9023311744609477
+      ],
+      "period": 6.325918896909428,
+      "closure_error_state_norm": 1.7015954299755443e-10,
+      "energy": -1.3014807041616048,
+      "newton_iterations": 26,
+      "diagnostics": {
+        "max_radius": 1.0947930705228353,
+        "min_pair_distance": 0.40572194578352544,
+        "angular_momentum": -6.001865671123596e-13
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.03,
+      "masses": [
+        1.0,
+        1.0,
+        1.03
+      ],
+      "initial_state": [
+        0.9005773911740766,
+        -0.0962937254290681,
+        -0.9979710931643736,
+        0.31428101675218534,
+        0.09455699222358925,
+        -0.2116381469156478,
+        0.5572407207508897,
+        0.683256103917911,
+        0.32657154939878275,
+        0.2880415771203071,
+        -0.8580701651938558,
+        -0.9430074573186561
+      ],
+      "period": 6.325918896909428,
+      "closure_error_state_norm": 2.8425415484766665e-10,
+      "energy": -1.3086396273344858,
+      "newton_iterations": 22,
+      "diagnostics": {
+        "max_radius": 1.1012239269006392,
+        "min_pair_distance": 0.3472598936919954,
+        "angular_momentum": 5.999645225074346e-13
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.04,
+      "masses": [
+        1.0,
+        1.0,
+        1.04
+      ],
+      "initial_state": [
+        0.8809979809373788,
+        -0.0548582174471147,
+        -1.0077575925874773,
+        0.3016119369968923,
+        0.12188424197124871,
+        -0.23726319187478617,
+        0.5528103729318906,
+        0.7511276857566949,
+        0.2946118821049622,
+        0.2749517223936952,
+        -0.8148290913815881,
+        -0.9866148155292184
+      ],
+      "period": 6.325918896909428,
+      "closure_error_state_norm": 2.7817532810979815e-10,
+      "energy": -1.3157913883261854,
+      "newton_iterations": 25,
+      "diagnostics": {
+        "max_radius": 1.1074301319742128,
+        "min_pair_distance": 0.2991808774137613,
+        "angular_momentum": 1.4140910664650619e-12
+      },
+      "converged": true
+    },
+    {
+      "delta_m3": 0.05,
+      "masses": [
+        1.0,
+        1.0,
+        1.05
+      ],
+      "initial_state": [
+        0.8592822937700572,
+        -0.015439932953992905,
+        -1.0173263019350793,
+        0.2849289303974621,
+        0.1505181030143072,
+        -0.25665618804139984,
+        0.5413198282071692,
+        0.8203673808390094,
+        0.2648003369649821,
+        0.2632713380964688,
+        -0.7677334906401424,
+        -1.032036875176643
+      ],
+      "period": 6.32591889673455,
+      "closure_error_state_norm": 2.3240706772127554e-10,
+      "energy": -1.3229359675966412,
+      "newton_iterations": 6,
+      "diagnostics": {
+        "max_radius": 1.1134366307635952,
+        "min_pair_distance": 0.2574696667553519,
+        "angular_momentum": 7.538969448717125e-13
+      },
+      "converged": true
+    }
+  ],
+  "fine_stability_scan": {
+    "perturbation": "antisymmetric velocity kick, 8 directions, 5 periods, same classification as round one",
+    "summary_by_magnitude": [
+      {
+        "kick_magnitude": 0.075,
+        "counts": {
+          "bounded_near_periodic": 6,
+          "bounded_wide": 2
+        },
+        "median_max_radius": 1.4245827983245745
+      },
+      {
+        "kick_magnitude": 0.09,
+        "counts": {
+          "bounded_near_periodic": 6,
+          "bounded_wide": 2
+        },
+        "median_max_radius": 1.459522034424758
+      },
+      {
+        "kick_magnitude": 0.1,
+        "counts": {
+          "bounded_near_periodic": 5,
+          "close_encounter": 1,
+          "bounded_wide": 2
+        },
+        "median_max_radius": 1.4488483751210515
+      },
+      {
+        "kick_magnitude": 0.11,
+        "counts": {
+          "bounded_near_periodic": 5,
+          "bounded_wide": 2,
+          "escaped": 1
+        },
+        "median_max_radius": 1.4433393427815913
+      },
+      {
+        "kick_magnitude": 0.12,
+        "counts": {
+          "bounded_near_periodic": 5,
+          "bounded_wide": 2,
+          "close_encounter": 1
+        },
+        "median_max_radius": 1.513866648770381
+      },
+      {
+        "kick_magnitude": 0.13,
+        "counts": {
+          "bounded_near_periodic": 5,
+          "escaped": 2,
+          "bounded_wide": 1
+        },
+        "median_max_radius": 1.5156636920735491
+      },
+      {
+        "kick_magnitude": 0.14,
+        "counts": {
+          "bounded_near_periodic": 3,
+          "bounded_wide": 1,
+          "escaped": 3,
+          "close_encounter": 1
+        },
+        "median_max_radius": 4.4659770898864455
+      },
+      {
+        "kick_magnitude": 0.15,
+        "counts": {
+          "bounded_near_periodic": 4,
+          "bounded_wide": 1,
+          "escaped": 3
+        },
+        "median_max_radius": 2.15529481960036
+      },
+      {
+        "kick_magnitude": 0.165,
+        "counts": {
+          "bounded_near_periodic": 2,
+          "bounded_wide": 3,
+          "escaped": 3
+        },
+        "median_max_radius": 2.675983755351628
+      },
+      {
+        "kick_magnitude": 0.19,
+        "counts": {
+          "bounded_near_periodic": 2,
+          "bounded_wide": 2,
+          "escaped": 4
+        },
+        "median_max_radius": 4.843959469869885
+      }
+    ],
+    "rows": [
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.1490085911425665,
+        "min_pair_distance_5_periods": 0.444727697842344,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.2706484398919702,
+        "min_pair_distance_5_periods": 0.16226415257421853,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 1.2905912058479008,
+        "min_pair_distance_5_periods": 0.1343783520122654,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.673999386775391,
+        "min_pair_distance_5_periods": 0.08266604084995245,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.1568920395842828,
+        "min_pair_distance_5_periods": 0.4688198400234544,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 3.6632263605194577,
+        "min_pair_distance_5_periods": 0.022725259768886858,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 1.5585743908012484,
+        "min_pair_distance_5_periods": 0.07745098998657277,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.075,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 2.226746591074617,
+        "min_pair_distance_5_periods": 0.05432614105832515,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.1678670736343362,
+        "min_pair_distance_5_periods": 0.3973791736905095,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.2689517621751671,
+        "min_pair_distance_5_periods": 0.12800774289318015,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 1.3488262097652575,
+        "min_pair_distance_5_periods": 0.08846756179148593,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 2.006659130582868,
+        "min_pair_distance_5_periods": 0.12354063850413358,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.1749851965136804,
+        "min_pair_distance_5_periods": 0.4407355594579796,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 3.0314268571279057,
+        "min_pair_distance_5_periods": 0.04712169081262555,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 1.5702178590842584,
+        "min_pair_distance_5_periods": 0.06763270744663691,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.09,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 1.828035235520666,
+        "min_pair_distance_5_periods": 0.029403499871661933,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.181944973317116,
+        "min_pair_distance_5_periods": 0.3680172180756158,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.297924890320446,
+        "min_pair_distance_5_periods": 0.1324351976066057,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 1.443502017118356,
+        "min_pair_distance_5_periods": 0.09184345116125568,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.454194733123747,
+        "min_pair_distance_5_periods": 0.11125736026608152,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.1875782051390407,
+        "min_pair_distance_5_periods": 0.41584999318967847,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 4.184994515325665,
+        "min_pair_distance_5_periods": 0.008032865655356373,
+        "classification": "close_encounter"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 2.881106243519814,
+        "min_pair_distance_5_periods": 0.05451216475689876,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.1,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 2.4830690186163746,
+        "min_pair_distance_5_periods": 0.08270608669767808,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.1973060985609238,
+        "min_pair_distance_5_periods": 0.3302422067257513,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.326289418465079,
+        "min_pair_distance_5_periods": 0.12490566505384904,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 1.5359716160812678,
+        "min_pair_distance_5_periods": 0.09304948499692413,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.3507070694819148,
+        "min_pair_distance_5_periods": 0.11418305253472492,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.2006106729132475,
+        "min_pair_distance_5_periods": 0.3675045704058896,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 3.774415001579636,
+        "min_pair_distance_5_periods": 0.03148610576655564,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 3.5140427713964235,
+        "min_pair_distance_5_periods": 0.032232131792168515,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.11,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 5.564532976448745,
+        "min_pair_distance_5_periods": 0.0699909015563351,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.214321371355522,
+        "min_pair_distance_5_periods": 0.3011817386077127,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.3770649696855228,
+        "min_pair_distance_5_periods": 0.058094872409299614,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 1.650668327855239,
+        "min_pair_distance_5_periods": 0.0725371923552848,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.3148404626394177,
+        "min_pair_distance_5_periods": 0.12161653582304968,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.2189891638442896,
+        "min_pair_distance_5_periods": 0.318146473439323,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 4.820368482872237,
+        "min_pair_distance_5_periods": 0.023814618440926454,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 3.5061437443222068,
+        "min_pair_distance_5_periods": 0.0057425857756864054,
+        "classification": "close_encounter"
+      },
+      {
+        "kick_magnitude": 0.12,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 4.242447128283051,
+        "min_pair_distance_5_periods": 0.02211264185600887,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.2334177988024317,
+        "min_pair_distance_5_periods": 0.27654125457232154,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.4479781090544384,
+        "min_pair_distance_5_periods": 0.11471618870175403,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 14.95822795392263,
+        "min_pair_distance_5_periods": 0.028040434190670933,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.3432769694288134,
+        "min_pair_distance_5_periods": 0.12836260322868767,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.2466204817376114,
+        "min_pair_distance_5_periods": 0.27203685725052973,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 1.58334927509266,
+        "min_pair_distance_5_periods": 0.04314567425163387,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 2.525061809279587,
+        "min_pair_distance_5_periods": 0.02676281256962627,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.13,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 12.804752021927897,
+        "min_pair_distance_5_periods": 0.013865762052250537,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.2550636974227691,
+        "min_pair_distance_5_periods": 0.2539434943734846,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 4.058541851497157,
+        "min_pair_distance_5_periods": 0.02733196453606498,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 6.723572076223106,
+        "min_pair_distance_5_periods": 0.01164887661521913,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.3723331972715471,
+        "min_pair_distance_5_periods": 0.13577299817071767,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.2822741319162692,
+        "min_pair_distance_5_periods": 0.23331286823927166,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 9.261435253701183,
+        "min_pair_distance_5_periods": 0.03106387765436563,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 4.873412328275735,
+        "min_pair_distance_5_periods": 0.01889535171274224,
+        "classification": "close_encounter"
+      },
+      {
+        "kick_magnitude": 0.14,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 15.536989183602925,
+        "min_pair_distance_5_periods": 0.02155779500634663,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.2797003536341045,
+        "min_pair_distance_5_periods": 0.2342717623509636,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 1.9626619355267128,
+        "min_pair_distance_5_periods": 0.0681292736355414,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 2.3479277036740074,
+        "min_pair_distance_5_periods": 0.056418309537731956,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.4019311803184777,
+        "min_pair_distance_5_periods": 0.14714166538030002,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.3277938099567854,
+        "min_pair_distance_5_periods": 0.27984732036760185,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 7.384671581599163,
+        "min_pair_distance_5_periods": 0.022440827694773072,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 19.158101463731228,
+        "min_pair_distance_5_periods": 0.01918425079281944,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.15,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 11.481812853604266,
+        "min_pair_distance_5_periods": 0.06072509206358727,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.3477227668409508,
+        "min_pair_distance_5_periods": 0.15814468339020266,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 2.4389487826616842,
+        "min_pair_distance_5_periods": 0.0224449114278027,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 8.177854626222608,
+        "min_pair_distance_5_periods": 0.09349391414976621,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 2.22284989614086,
+        "min_pair_distance_5_periods": 0.05124442302884796,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 1.5776841504735661,
+        "min_pair_distance_5_periods": 0.1257066021958308,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 2.913018728041571,
+        "min_pair_distance_5_periods": 0.05453209184120571,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 10.219179198230862,
+        "min_pair_distance_5_periods": 0.03652450565621963,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.165,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 13.811894589563545,
+        "min_pair_distance_5_periods": 0.01497302174631303,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 0.0,
+        "max_radius_5_periods": 1.5565487056764358,
+        "min_pair_distance_5_periods": 0.10541668470477455,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 45.0,
+        "max_radius_5_periods": 4.041473500800189,
+        "min_pair_distance_5_periods": 0.022004614216326872,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 90.0,
+        "max_radius_5_periods": 13.368532781794409,
+        "min_pair_distance_5_periods": 0.042578512104284365,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 135.0,
+        "max_radius_5_periods": 1.9282472034511395,
+        "min_pair_distance_5_periods": 0.059479857066963834,
+        "classification": "bounded_near_periodic"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 180.0,
+        "max_radius_5_periods": 3.0147364469774263,
+        "min_pair_distance_5_periods": 0.031184742099790417,
+        "classification": "bounded_wide"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 225.0,
+        "max_radius_5_periods": 9.781175328046476,
+        "min_pair_distance_5_periods": 0.036874609875144675,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 270.0,
+        "max_radius_5_periods": 8.014586673748473,
+        "min_pair_distance_5_periods": 0.05276191467378046,
+        "classification": "escaped"
+      },
+      {
+        "kick_magnitude": 0.19,
+        "direction_deg": 315.0,
+        "max_radius_5_periods": 5.646445438939582,
+        "min_pair_distance_5_periods": 0.06988228426747205,
+        "classification": "escaped"
+      }
+    ]
+  }
+}

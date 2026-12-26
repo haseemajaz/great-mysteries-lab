@@ -87,3 +87,10 @@ folder records exactly what existed on 26 December 2026:
   cycles everywhere, best 16-cycles 37 at n=58 against baseline mean
   1,305.7. No counterexample. OEIS A352178 no 45 found in 10.44
   million proposals, best 44, a(22)=44 not proved. No claim.
+- 26 Dec 2026: Physics round two. Figure-eight stability boundary:
+  first escape at kick 0.11, majority not near-periodic at 0.14.
+  Round one overstated kick 0.075, corrected publicly. Unequal-mass
+  continuation converged to delta 0.05, known family, no novelty.
+  Noisy QEC curves cross near p=0.03, matching the literature
+  threshold near 3.3 percent. Exact matching beat greedy 31x at
+  d7 p=0.02. No claim.
