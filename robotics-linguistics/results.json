@@ -1,0 +1,407 @@
+{
+  "robotics": {
+    "grid": 60,
+    "by_density": [
+      {
+        "density": 0.0,
+        "maps": 10,
+        "solvable": 10,
+        "astar_eq_dijkstra": 10,
+        "astar_expanded_med": 60,
+        "dijkstra_expanded_med": 3600,
+        "astar_time_ms_med": 0.85,
+        "rrt_success_of_solvable": [
+          10,
+          10
+        ],
+        "rrt_ratio_med": 1.1507,
+        "rrt_time_ms_med": 3.85,
+        "rrtstar_success_of_solvable": [
+          10,
+          10
+        ],
+        "rrtstar_ratio_med": 1.0677,
+        "rrtstar_time_ms_med": 13.26
+      },
+      {
+        "density": 0.1,
+        "maps": 10,
+        "solvable": 10,
+        "astar_eq_dijkstra": 10,
+        "astar_expanded_med": 600,
+        "dijkstra_expanded_med": 3256,
+        "astar_time_ms_med": 10.78,
+        "rrt_success_of_solvable": [
+          10,
+          10
+        ],
+        "rrt_ratio_med": 1.1138,
+        "rrt_time_ms_med": 86.52,
+        "rrtstar_success_of_solvable": [
+          10,
+          10
+        ],
+        "rrtstar_ratio_med": 1.0481,
+        "rrtstar_time_ms_med": 115.41
+      },
+      {
+        "density": 0.2,
+        "maps": 10,
+        "solvable": 9,
+        "astar_eq_dijkstra": 9,
+        "astar_expanded_med": 1054,
+        "dijkstra_expanded_med": 2936,
+        "astar_time_ms_med": 98.24,
+        "rrt_success_of_solvable": [
+          6,
+          9
+        ],
+        "rrt_ratio_med": 1.1331,
+        "rrt_time_ms_med": 1000.12,
+        "rrtstar_success_of_solvable": [
+          6,
+          9
+        ],
+        "rrtstar_ratio_med": 1.0156,
+        "rrtstar_time_ms_med": 2093.39
+      },
+      {
+        "density": 0.3,
+        "maps": 10,
+        "solvable": 7,
+        "astar_eq_dijkstra": 7,
+        "astar_expanded_med": 1134,
+        "dijkstra_expanded_med": 2627,
+        "astar_time_ms_med": 102.63,
+        "rrt_success_of_solvable": [
+          4,
+          7
+        ],
+        "rrt_ratio_med": 1.1089,
+        "rrt_time_ms_med": 2171.41,
+        "rrtstar_success_of_solvable": [
+          4,
+          7
+        ],
+        "rrtstar_ratio_med": 1.0234,
+        "rrtstar_time_ms_med": 4499.38
+      }
+    ],
+    "narrow_passage": {
+      "astar_opt": 84.02438661763944,
+      "dijkstra_opt": 84.02438661763944,
+      "astar_expanded": 140,
+      "rrt_success": 10,
+      "rrtstar_success": 10,
+      "trials": 10
+    }
+  },
+  "linguistics": [
+    {
+      "file": "pride_and_prejudice.txt",
+      "language": "English",
+      "title": "Pride and Prejudice, Austen",
+      "tokens": 122834,
+      "types": 6263,
+      "hapax_fraction": 0.3776,
+      "top10": [
+        [
+          "the",
+          4332
+        ],
+        [
+          "to",
+          4163
+        ],
+        [
+          "of",
+          3613
+        ],
+        [
+          "and",
+          3586
+        ],
+        [
+          "her",
+          2225
+        ],
+        [
+          "i",
+          2070
+        ],
+        [
+          "a",
+          1954
+        ],
+        [
+          "in",
+          1880
+        ],
+        [
+          "was",
+          1846
+        ],
+        [
+          "she",
+          1710
+        ]
+      ],
+      "zipf_s_ranks_1_1000": 1.0932,
+      "zipf_r2_ranks_1_1000": 0.992,
+      "zipf_s_ranks_10_1000": 1.1333,
+      "zipf_r2_ranks_10_1000": 0.9982,
+      "zipf_s_ranks_10_6263": 1.3776,
+      "zipf_r2_ranks_10_6263": 0.9797,
+      "heaps_beta": 0.6184,
+      "heaps_K": 5.43,
+      "heaps_r2": 0.996,
+      "heaps_points": [
+        [
+          1000,
+          364
+        ],
+        [
+          1500,
+          469
+        ],
+        [
+          2250,
+          649
+        ],
+        [
+          3375,
+          844
+        ],
+        [
+          5062,
+          1096
+        ],
+        [
+          7593,
+          1420
+        ],
+        [
+          11390,
+          1843
+        ],
+        [
+          17085,
+          2365
+        ],
+        [
+          25628,
+          3096
+        ],
+        [
+          38443,
+          3795
+        ],
+        [
+          57665,
+          4505
+        ],
+        [
+          86497,
+          5524
+        ]
+      ],
+      "one_over_zipf_s_10_1000": 0.8824
+    },
+    {
+      "file": "alice.txt",
+      "language": "English",
+      "title": "Alice's Adventures in Wonderland, Carroll",
+      "tokens": 27354,
+      "types": 2574,
+      "hapax_fraction": 0.4336,
+      "top10": [
+        [
+          "the",
+          1644
+        ],
+        [
+          "and",
+          872
+        ],
+        [
+          "to",
+          729
+        ],
+        [
+          "a",
+          632
+        ],
+        [
+          "it",
+          595
+        ],
+        [
+          "she",
+          553
+        ],
+        [
+          "i",
+          545
+        ],
+        [
+          "of",
+          515
+        ],
+        [
+          "said",
+          462
+        ],
+        [
+          "you",
+          411
+        ]
+      ],
+      "zipf_s_ranks_1_1000": 1.1143,
+      "zipf_r2_ranks_1_1000": 0.9861,
+      "zipf_s_ranks_10_1000": 1.1555,
+      "zipf_r2_ranks_10_1000": 0.9911,
+      "zipf_s_ranks_10_2574": 1.2517,
+      "zipf_r2_ranks_10_2574": 0.9775,
+      "heaps_beta": 0.5913,
+      "heaps_K": 6.36,
+      "heaps_r2": 0.9984,
+      "heaps_points": [
+        [
+          1000,
+          364
+        ],
+        [
+          1500,
+          474
+        ],
+        [
+          2250,
+          622
+        ],
+        [
+          3375,
+          782
+        ],
+        [
+          5062,
+          1027
+        ],
+        [
+          7593,
+          1278
+        ],
+        [
+          11390,
+          1608
+        ],
+        [
+          17085,
+          2001
+        ],
+        [
+          25628,
+          2479
+        ]
+      ],
+      "one_over_zipf_s_10_1000": 0.8654
+    },
+    {
+      "file": "candide_fr.txt",
+      "language": "French",
+      "title": "Candide, Voltaire",
+      "tokens": 38112,
+      "types": 5702,
+      "hapax_fraction": 0.5621,
+      "top10": [
+        [
+          "de",
+          1505
+        ],
+        [
+          "et",
+          1043
+        ],
+        [
+          "le",
+          825
+        ],
+        [
+          "la",
+          786
+        ],
+        [
+          "il",
+          745
+        ],
+        [
+          "\u00e0",
+          718
+        ],
+        [
+          "les",
+          615
+        ],
+        [
+          "un",
+          578
+        ],
+        [
+          "que",
+          529
+        ],
+        [
+          "l",
+          498
+        ]
+      ],
+      "zipf_s_ranks_1_1000": 1.0813,
+      "zipf_r2_ranks_1_1000": 0.9903,
+      "zipf_s_ranks_10_1000": 1.1177,
+      "zipf_r2_ranks_10_1000": 0.9952,
+      "zipf_s_ranks_10_5702": 0.9976,
+      "zipf_r2_ranks_10_5702": 0.9603,
+      "heaps_beta": 0.7217,
+      "heaps_K": 3.12,
+      "heaps_r2": 0.999,
+      "heaps_points": [
+        [
+          1000,
+          442
+        ],
+        [
+          1500,
+          606
+        ],
+        [
+          2250,
+          819
+        ],
+        [
+          3375,
+          1116
+        ],
+        [
+          5062,
+          1509
+        ],
+        [
+          7593,
+          2030
+        ],
+        [
+          11390,
+          2679
+        ],
+        [
+          17085,
+          3522
+        ],
+        [
+          25628,
+          4529
+        ]
+      ],
+      "one_over_zipf_s_10_1000": 0.8947
+    }
+  ]
+}

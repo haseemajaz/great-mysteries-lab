@@ -1,0 +1,17 @@
+expand to n=66 split v=31 counts=(0, 1, 26)
+expand to n=68 split v=12 counts=(0, 3, 49)
+expand to n=70 split v=14 counts=(0, 1, 121)
+expand to n=72 split v=20 counts=(0, 4, 118)
+expand to n=74 split v=37 counts=(0, 7, 118)
+expand to n=76 split v=38 counts=(0, 10, 118)
+expand to n=78 split v=4 counts=(0, 13, 120)
+seed n=64 counts={'4': 0, '8': 0, '16': 29, '32': 269507}
+seed n=72 counts={'4': 0, '8': 4, '16': 118, '32': 358136}
+seed n=74 counts={'4': 0, '8': 7, '16': 118, '32': 384117}
+seed n=76 counts={'4': 0, '8': 10, '16': 118, '32': 422634}
+seed n=78 counts={'4': 0, '8': 13, '16': 120, '32': 457830}
+baseline n=64 {'4': {'mean': 2.2, 'min': 0, 'max': 5}, '8': {'mean': 15.7, 'min': 8, 'max': 21}, '16': {'mean': 1293.8, 'min': 947, 'max': 1564}, '32': {'mean': 3367060.5, 'min': 1844715, 'max': 4344359}}
+baseline n=72 {'4': {'mean': 1.9, 'min': 0, 'max': 5}, '8': {'mean': 16.7, 'min': 9, 'max': 27}, '16': {'mean': 1381.9, 'min': 975, 'max': 1657}, '32': {'mean': 5198656.5, 'min': 2974726, 'max': 7066799}}
+baseline n=74 {'4': {'mean': 2.2, 'min': 0, 'max': 5}, '8': {'mean': 16.6, 'min': 10, 'max': 25}, '16': {'mean': 1422.7, 'min': 1113, 'max': 1745}, '32': {'mean': 5991656.2, 'min': 3722625, 'max': 8231530}}
+baseline n=76 {'4': {'mean': 1.6, 'min': 0, 'max': 4}, '8': {'mean': 16.8, 'min': 10, 'max': 23}, '16': {'mean': 1408.7, 'min': 1169, 'max': 1628}, '32': {'mean': 6425655.2, 'min': 4576632, 'max': 8180730}}
+baseline n=78 {'4': {'mean': 2.3, 'min': 0, 'max': 6}, '8': {'mean': 16.9, 'min': 9, 'max': 26}, '16': {'mean': 1436, 'min': 1217, 'max': 1832}, '32': {'mean': 6870423.5, 'min': 4956155, 'max': 9421239}}
