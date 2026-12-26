@@ -1,0 +1,179 @@
+{
+  "data": "Pantheon+SH0ES.dat via GitHub connector blob cce857db, raw not redistributed, no licence upstream. Full covariance 33,284,960 bytes too large for connector route, not used.",
+  "base_ladder": {
+    "n_hf": 496,
+    "n_cal": 77,
+    "M_ceph": -19.251725476237265,
+    "M_err_diag": 0.039994605646471906,
+    "cal_chi2_per_dof": 0.16710418710637032,
+    "H0": 73.3073753623579,
+    "H0_err_diag_with_M": 1.3810717295434194,
+    "chi2_per_dof": 0.45524294626529155
+  },
+  "bootstrap": {
+    "n": 2000,
+    "mean": 73.31294565225654,
+    "sd": 0.6030442356107834,
+    "p16": 72.68036570059036,
+    "p84": 73.92813806889404
+  },
+  "jackknife_by_survey": {
+    "1": {
+      "n_removed": 68,
+      "H0_without": 73.26213816204891
+    },
+    "5": {
+      "n_removed": 50,
+      "H0_without": 73.47638668846929
+    },
+    "10": {
+      "n_removed": 6,
+      "H0_without": 73.2937128908248
+    },
+    "15": {
+      "n_removed": 34,
+      "H0_without": 73.36715659616458
+    },
+    "18": {
+      "n_removed": 5,
+      "H0_without": 73.30736632585003
+    },
+    "50": {
+      "n_removed": 19,
+      "H0_without": 73.30358439000469
+    },
+    "51": {
+      "n_removed": 23,
+      "H0_without": 73.32226112721912
+    },
+    "56": {
+      "n_removed": 14,
+      "H0_without": 73.25381204148164
+    },
+    "57": {
+      "n_removed": 41,
+      "H0_without": 73.30648244254208
+    },
+    "61": {
+      "n_removed": 5,
+      "H0_without": 73.26455908984714
+    },
+    "62": {
+      "n_removed": 7,
+      "H0_without": 73.3189777674249
+    },
+    "63": {
+      "n_removed": 17,
+      "H0_without": 73.3139709388816
+    },
+    "64": {
+      "n_removed": 39,
+      "H0_without": 73.246103532475
+    },
+    "65": {
+      "n_removed": 25,
+      "H0_without": 73.2663835495244
+    },
+    "66": {
+      "n_removed": 3,
+      "H0_without": 73.31500420076276
+    },
+    "150": {
+      "n_removed": 140,
+      "H0_without": 73.31311472546153
+    }
+  },
+  "jackknife_H0_range": [
+    73.246103532475,
+    73.47638668846929
+  ],
+  "redshift_cuts": {
+    "0.01-0.15": {
+      "n": 705,
+      "H0": 73.17281102811158,
+      "err_diag_with_M": 1.3725343897657463,
+      "chi2_per_dof": 0.451245654876988
+    },
+    "0.023-0.1": {
+      "n": 411,
+      "H0": 73.27315966047921,
+      "err_diag_with_M": 1.3880272011015617,
+      "chi2_per_dof": 0.4804117939737002
+    },
+    "0.023-0.15": {
+      "n": 496,
+      "H0": 73.3073753623579,
+      "err_diag_with_M": 1.3810717295434194,
+      "chi2_per_dof": 0.45524294626529155
+    },
+    "0.05-0.15": {
+      "n": 181,
+      "H0": 73.36147632221338,
+      "err_diag_with_M": 1.426051093142794,
+      "chi2_per_dof": 0.4067995631814016
+    },
+    "0.023-0.5": {
+      "n": 1161,
+      "H0": 74.39860796987136,
+      "err_diag_with_M": 1.3835997974412912,
+      "chi2_per_dof": 0.48706253675707856
+    },
+    "0.023-2.3": {
+      "n": 1371,
+      "H0": 75.07293064924909,
+      "err_diag_with_M": 1.394770205680375,
+      "chi2_per_dof": 0.5665021440475699
+    }
+  },
+  "q0_sensitivity_H0": {
+    "-0.8": 73.81640860661057,
+    "-0.55": 73.3073753623579,
+    "-0.3": 72.797018387399,
+    "0.0": 72.18278547688607
+  },
+  "sigma_int_mag_for_chi2dof1": 2.168404344971009e-19,
+  "residual_slopes": {
+    "resid_vs_log10z_mag_per_dex": [
+      -0.0002475645875045286,
+      0.03419852458260806
+    ],
+    "resid_vs_mb_mag_per_mag": [
+      0.009436792261422754,
+      0.006500775492544195
+    ],
+    "resid_vs_host_logmass": [
+      -0.005889710097255604,
+      0.008457797059869697
+    ],
+    "n_host_mass_ok": 496
+  },
+  "implied_M_by_camp": {
+    "planck_2018_67.36": {
+      "H0": 67.36,
+      "M_implied": -19.43545343706951,
+      "delta_M_vs_ceph": -0.1837279608322433
+    },
+    "cchp_trgb_jwst_only_68.81": {
+      "H0": 68.81,
+      "M_implied": -19.389206040295512,
+      "delta_M_vs_ceph": -0.13748056405824727
+    },
+    "cchp_trgb_2025_70.39": {
+      "H0": 70.39,
+      "M_implied": -19.339909003511234,
+      "delta_M_vs_ceph": -0.08818352727396928
+    },
+    "shoes_2022_73.04": {
+      "H0": 73.04,
+      "M_implied": -19.25966000689626,
+      "delta_M_vs_ceph": -0.007934530658996408
+    },
+    "h0dn_2026_73.50": {
+      "H0": 73.5,
+      "M_implied": -19.2460271341065,
+      "delta_M_vs_ceph": 0.0056983421307634785
+    }
+  },
+  "tension_sigma_bootstrap_vs_planck": 7.347130296853185,
+  "note": "Reproduction of ladder arithmetic with fuller error checks. Not independent, calibration inherited. Diagonal errors throughout."
+}

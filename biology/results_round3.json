@@ -1,0 +1,1890 @@
+{
+  "split": "homology cluster, identical to round two",
+  "train": 154,
+  "test": 63,
+  "labels": [
+    "ATPase",
+    "dehydrogenase",
+    "kinase",
+    "membrane",
+    "mitochondrial",
+    "nuclear",
+    "phosphatase",
+    "ribosomal",
+    "synthase",
+    "transcription",
+    "transferase",
+    "transporter"
+  ],
+  "round2_reference": {
+    "micro_f1_at_0.30": 0.2167,
+    "fmax_test_sweep": 0.2449
+  },
+  "models": {
+    "base_knn_k5": {
+      "feature_dim": 420,
+      "test_at_0.30": {
+        "micro_precision": 0.25,
+        "micro_recall": 0.1912,
+        "micro_f1": 0.2167,
+        "macro_f1": 0.1428,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 9,
+            "fn": 4,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.5,
+            "recall": 0.1765,
+            "f1": 0.2609,
+            "tp": 3,
+            "fp": 3,
+            "fn": 14,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857,
+            "tp": 2,
+            "fp": 2,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.3333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "tp": 6,
+            "fp": 12,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.2449,
+        "micro_precision": 0.1875,
+        "micro_recall": 0.3529
+      },
+      "train_cv_micro_f1": 0.3256,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.2,
+        "dehydrogenase": 0.2,
+        "kinase": 0.45,
+        "membrane": 0.2,
+        "mitochondrial": 0.05,
+        "nuclear": 0.25,
+        "phosphatase": 0.05,
+        "ribosomal": 0.2,
+        "synthase": 0.4,
+        "transcription": 0.2,
+        "transferase": 0.2,
+        "transporter": 0.8
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2366,
+        "micro_recall": 0.3235,
+        "micro_f1": 0.2733,
+        "macro_f1": 0.2075,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 2,
+            "threshold": 0.2
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "threshold": 0.2
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 4,
+            "threshold": 0.45
+          },
+          "membrane": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 10,
+            "fn": 3,
+            "threshold": 0.2
+          },
+          "mitochondrial": {
+            "precision": 0.3333,
+            "recall": 0.4706,
+            "f1": 0.3902,
+            "tp": 8,
+            "fp": 16,
+            "fn": 9,
+            "threshold": 0.05
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 8,
+            "threshold": 0.25
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 19,
+            "fn": 3,
+            "threshold": 0.05
+          },
+          "ribosomal": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444,
+            "tp": 2,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.2
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "threshold": 0.4
+          },
+          "transcription": {
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "tp": 6,
+            "fp": 4,
+            "fn": 4,
+            "threshold": 0.2
+          },
+          "transferase": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222,
+            "tp": 1,
+            "fp": 0,
+            "fn": 7,
+            "threshold": 0.2
+          },
+          "transporter": {
+            "precision": 0.8333,
+            "recall": 0.8333,
+            "f1": 0.8333,
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "threshold": 0.8
+          }
+        }
+      }
+    },
+    "rich_knn_k5": {
+      "feature_dim": 524,
+      "test_at_0.30": {
+        "micro_precision": 0.4,
+        "micro_recall": 0.4706,
+        "micro_f1": 0.4324,
+        "macro_f1": 0.3941,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4,
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0909,
+            "recall": 0.25,
+            "f1": 0.1333,
+            "tp": 1,
+            "fp": 10,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.5,
+            "recall": 0.3333,
+            "f1": 0.4,
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.5,
+            "recall": 0.6471,
+            "f1": 0.5641,
+            "tp": 11,
+            "fp": 11,
+            "fn": 6,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.5,
+            "recall": 0.125,
+            "f1": 0.2,
+            "tp": 1,
+            "fp": 1,
+            "fn": 7,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.5,
+            "recall": 0.3,
+            "f1": 0.375,
+            "tp": 3,
+            "fp": 3,
+            "fn": 7,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.25,
+            "recall": 0.375,
+            "f1": 0.3,
+            "tp": 3,
+            "fp": 9,
+            "fn": 5,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.4324,
+        "micro_precision": 0.4,
+        "micro_recall": 0.4706
+      },
+      "train_cv_micro_f1": 0.292,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.2,
+        "dehydrogenase": 0.05,
+        "kinase": 0.25,
+        "membrane": 0.2,
+        "mitochondrial": 0.05,
+        "nuclear": 0.05,
+        "phosphatase": 0.05,
+        "ribosomal": 0.4,
+        "synthase": 0.05,
+        "transcription": 0.05,
+        "transferase": 0.05,
+        "transporter": 0.2
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2275,
+        "micro_recall": 0.7059,
+        "micro_f1": 0.3441,
+        "macro_f1": 0.3388,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "threshold": 0.2
+          },
+          "dehydrogenase": {
+            "precision": 0.0625,
+            "recall": 1.0,
+            "f1": 0.1176,
+            "tp": 1,
+            "fp": 15,
+            "fn": 0,
+            "threshold": 0.05
+          },
+          "kinase": {
+            "precision": 0.0909,
+            "recall": 0.25,
+            "f1": 0.1333,
+            "tp": 1,
+            "fp": 10,
+            "fn": 3,
+            "threshold": 0.25
+          },
+          "membrane": {
+            "precision": 0.1111,
+            "recall": 0.3333,
+            "f1": 0.1667,
+            "tp": 1,
+            "fp": 8,
+            "fn": 2,
+            "threshold": 0.2
+          },
+          "mitochondrial": {
+            "precision": 0.3784,
+            "recall": 0.8235,
+            "f1": 0.5185,
+            "tp": 14,
+            "fp": 23,
+            "fn": 3,
+            "threshold": 0.05
+          },
+          "nuclear": {
+            "precision": 0.3571,
+            "recall": 0.625,
+            "f1": 0.4545,
+            "tp": 5,
+            "fp": 9,
+            "fn": 3,
+            "threshold": 0.05
+          },
+          "phosphatase": {
+            "precision": 0.037,
+            "recall": 0.3333,
+            "f1": 0.0667,
+            "tp": 1,
+            "fp": 26,
+            "fn": 2,
+            "threshold": 0.05
+          },
+          "ribosomal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "threshold": 0.4
+          },
+          "synthase": {
+            "precision": 0.0476,
+            "recall": 0.5,
+            "f1": 0.087,
+            "tp": 1,
+            "fp": 20,
+            "fn": 1,
+            "threshold": 0.05
+          },
+          "transcription": {
+            "precision": 0.381,
+            "recall": 0.8,
+            "f1": 0.5161,
+            "tp": 8,
+            "fp": 13,
+            "fn": 2,
+            "threshold": 0.05
+          },
+          "transferase": {
+            "precision": 0.1538,
+            "recall": 0.75,
+            "f1": 0.2553,
+            "tp": 6,
+            "fp": 33,
+            "fn": 2,
+            "threshold": 0.05
+          },
+          "transporter": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "tp": 6,
+            "fp": 4,
+            "fn": 0,
+            "threshold": 0.2
+          }
+        }
+      }
+    },
+    "rich_knn_k5_standardised": {
+      "feature_dim": 524,
+      "test_at_0.30": {
+        "micro_precision": 0.3333,
+        "micro_recall": 0.3971,
+        "micro_f1": 0.3624,
+        "macro_f1": 0.2658,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 8,
+            "fn": 4,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.25,
+            "recall": 0.3333,
+            "f1": 0.2857,
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.6667,
+            "recall": 0.4706,
+            "f1": 0.5517,
+            "tp": 8,
+            "fp": 4,
+            "fn": 9,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.25,
+            "recall": 0.3333,
+            "f1": 0.2857,
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "tp": 4,
+            "fp": 4,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.3333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 5,
+            "fp": 10,
+            "fn": 5,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.25,
+            "recall": 0.25,
+            "f1": 0.25,
+            "tp": 2,
+            "fp": 6,
+            "fn": 6,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "tp": 6,
+            "fp": 4,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.396,
+        "micro_precision": 0.6061,
+        "micro_recall": 0.2941
+      },
+      "train_cv_micro_f1": 0.3567,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.3,
+        "dehydrogenase": 0.15,
+        "kinase": 0.4,
+        "membrane": 0.25,
+        "mitochondrial": 0.25,
+        "nuclear": 0.4,
+        "phosphatase": 0.15,
+        "ribosomal": 0.45,
+        "synthase": 0.2,
+        "transcription": 0.25,
+        "transferase": 0.15,
+        "transporter": 0.6
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2566,
+        "micro_recall": 0.4265,
+        "micro_f1": 0.3204,
+        "macro_f1": 0.2765,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 10,
+            "fn": 1,
+            "threshold": 0.15
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 4,
+            "threshold": 0.4
+          },
+          "membrane": {
+            "precision": 0.25,
+            "recall": 0.3333,
+            "f1": 0.2857,
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.25
+          },
+          "mitochondrial": {
+            "precision": 0.6667,
+            "recall": 0.5882,
+            "f1": 0.625,
+            "tp": 10,
+            "fp": 5,
+            "fn": 7,
+            "threshold": 0.25
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 8,
+            "threshold": 0.4
+          },
+          "phosphatase": {
+            "precision": 0.0625,
+            "recall": 0.3333,
+            "f1": 0.1053,
+            "tp": 1,
+            "fp": 15,
+            "fn": 2,
+            "threshold": 0.15
+          },
+          "ribosomal": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "threshold": 0.45
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 2,
+            "threshold": 0.2
+          },
+          "transcription": {
+            "precision": 0.3333,
+            "recall": 0.5,
+            "f1": 0.4,
+            "tp": 5,
+            "fp": 10,
+            "fn": 5,
+            "threshold": 0.25
+          },
+          "transferase": {
+            "precision": 0.1538,
+            "recall": 0.5,
+            "f1": 0.2353,
+            "tp": 4,
+            "fp": 22,
+            "fn": 4,
+            "threshold": 0.15
+          },
+          "transporter": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "threshold": 0.6
+          }
+        }
+      }
+    },
+    "rich_knn_k10": {
+      "feature_dim": 524,
+      "test_at_0.30": {
+        "micro_precision": 0.3571,
+        "micro_recall": 0.3676,
+        "micro_f1": 0.3623,
+        "macro_f1": 0.2892,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0833,
+            "recall": 0.25,
+            "f1": 0.125,
+            "tp": 1,
+            "fp": 11,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.5238,
+            "recall": 0.6471,
+            "f1": 0.5789,
+            "tp": 11,
+            "fp": 10,
+            "fn": 6,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857,
+            "tp": 2,
+            "fp": 2,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.0833,
+            "recall": 0.125,
+            "f1": 0.1,
+            "tp": 1,
+            "fp": 11,
+            "fn": 7,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.3959,
+        "micro_precision": 0.3023,
+        "micro_recall": 0.5735
+      },
+      "train_cv_micro_f1": 0.2929,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.1,
+        "dehydrogenase": 0.1,
+        "kinase": 0.2,
+        "membrane": 0.15,
+        "mitochondrial": 0.2,
+        "nuclear": 0.2,
+        "phosphatase": 0.05,
+        "ribosomal": 0.15,
+        "synthase": 0.1,
+        "transcription": 0.15,
+        "transferase": 0.15,
+        "transporter": 0.4
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2035,
+        "micro_recall": 0.6765,
+        "micro_f1": 0.3129,
+        "macro_f1": 0.3241,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.1429,
+            "recall": 0.5,
+            "f1": 0.2222,
+            "tp": 1,
+            "fp": 6,
+            "fn": 1,
+            "threshold": 0.1
+          },
+          "dehydrogenase": {
+            "precision": 0.0556,
+            "recall": 1.0,
+            "f1": 0.1053,
+            "tp": 1,
+            "fp": 17,
+            "fn": 0,
+            "threshold": 0.1
+          },
+          "kinase": {
+            "precision": 0.0625,
+            "recall": 0.25,
+            "f1": 0.1,
+            "tp": 1,
+            "fp": 15,
+            "fn": 3,
+            "threshold": 0.2
+          },
+          "membrane": {
+            "precision": 0.125,
+            "recall": 0.3333,
+            "f1": 0.1818,
+            "tp": 1,
+            "fp": 7,
+            "fn": 2,
+            "threshold": 0.15
+          },
+          "mitochondrial": {
+            "precision": 0.3611,
+            "recall": 0.7647,
+            "f1": 0.4906,
+            "tp": 13,
+            "fp": 23,
+            "fn": 4,
+            "threshold": 0.2
+          },
+          "nuclear": {
+            "precision": 0.4,
+            "recall": 0.25,
+            "f1": 0.3077,
+            "tp": 2,
+            "fp": 3,
+            "fn": 6,
+            "threshold": 0.2
+          },
+          "phosphatase": {
+            "precision": 0.075,
+            "recall": 1.0,
+            "f1": 0.1395,
+            "tp": 3,
+            "fp": 37,
+            "fn": 0,
+            "threshold": 0.05
+          },
+          "ribosomal": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "tp": 4,
+            "fp": 4,
+            "fn": 0,
+            "threshold": 0.15
+          },
+          "synthase": {
+            "precision": 0.05,
+            "recall": 0.5,
+            "f1": 0.0909,
+            "tp": 1,
+            "fp": 19,
+            "fn": 1,
+            "threshold": 0.1
+          },
+          "transcription": {
+            "precision": 0.3684,
+            "recall": 0.7,
+            "f1": 0.4828,
+            "tp": 7,
+            "fp": 12,
+            "fn": 3,
+            "threshold": 0.15
+          },
+          "transferase": {
+            "precision": 0.1463,
+            "recall": 0.75,
+            "f1": 0.2449,
+            "tp": 6,
+            "fp": 35,
+            "fn": 2,
+            "threshold": 0.15
+          },
+          "transporter": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "threshold": 0.4
+          }
+        }
+      }
+    },
+    "logistic_base": {
+      "feature_dim": 420,
+      "test_at_0.30": {
+        "micro_precision": 0.2911,
+        "micro_recall": 0.3382,
+        "micro_f1": 0.3129,
+        "macro_f1": 0.2497,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 13,
+            "fn": 4,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.3333,
+            "recall": 0.3333,
+            "f1": 0.3333,
+            "tp": 1,
+            "fp": 2,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.4545,
+            "recall": 0.2941,
+            "f1": 0.3571,
+            "tp": 5,
+            "fp": 6,
+            "fn": 12,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6667,
+            "tp": 3,
+            "fp": 2,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.4,
+            "recall": 0.4,
+            "f1": 0.4,
+            "tp": 4,
+            "fp": 6,
+            "fn": 6,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.5714,
+            "recall": 0.5,
+            "f1": 0.5333,
+            "tp": 4,
+            "fp": 3,
+            "fn": 4,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.5455,
+            "recall": 1.0,
+            "f1": 0.7059,
+            "tp": 6,
+            "fp": 5,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.3284,
+        "micro_precision": 0.2481,
+        "micro_recall": 0.4853
+      },
+      "train_cv_micro_f1": 0.41,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.35,
+        "dehydrogenase": 0.1,
+        "kinase": 0.35,
+        "membrane": 0.05,
+        "mitochondrial": 0.1,
+        "nuclear": 0.2,
+        "phosphatase": 0.3,
+        "ribosomal": 0.45,
+        "synthase": 0.35,
+        "transcription": 0.25,
+        "transferase": 0.1,
+        "transporter": 0.65
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2566,
+        "micro_recall": 0.4265,
+        "micro_f1": 0.3204,
+        "macro_f1": 0.224,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.35
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 13,
+            "fn": 1,
+            "threshold": 0.1
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 10,
+            "fn": 4,
+            "threshold": 0.35
+          },
+          "membrane": {
+            "precision": 0.0769,
+            "recall": 0.3333,
+            "f1": 0.125,
+            "tp": 1,
+            "fp": 12,
+            "fn": 2,
+            "threshold": 0.05
+          },
+          "mitochondrial": {
+            "precision": 0.4615,
+            "recall": 0.7059,
+            "f1": 0.5581,
+            "tp": 12,
+            "fp": 14,
+            "fn": 5,
+            "threshold": 0.1
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 6,
+            "fn": 8,
+            "threshold": 0.2
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 2,
+            "fp": 2,
+            "fn": 2,
+            "threshold": 0.45
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.35
+          },
+          "transcription": {
+            "precision": 0.4167,
+            "recall": 0.5,
+            "f1": 0.4545,
+            "tp": 5,
+            "fp": 7,
+            "fn": 5,
+            "threshold": 0.25
+          },
+          "transferase": {
+            "precision": 0.3333,
+            "recall": 0.625,
+            "f1": 0.4348,
+            "tp": 5,
+            "fp": 10,
+            "fn": 3,
+            "threshold": 0.1
+          },
+          "transporter": {
+            "precision": 0.5714,
+            "recall": 0.6667,
+            "f1": 0.6154,
+            "tp": 4,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.65
+          }
+        }
+      }
+    },
+    "logistic_rich": {
+      "feature_dim": 524,
+      "test_at_0.30": {
+        "micro_precision": 0.3462,
+        "micro_recall": 0.3971,
+        "micro_f1": 0.3699,
+        "macro_f1": 0.2914,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 7,
+            "fn": 1,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 12,
+            "fn": 4,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.6923,
+            "recall": 0.5294,
+            "f1": 0.6,
+            "tp": 9,
+            "fp": 4,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 8,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 4,
+            "fp": 2,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444,
+            "tp": 4,
+            "fp": 4,
+            "fn": 6,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.3333,
+            "recall": 0.375,
+            "f1": 0.3529,
+            "tp": 3,
+            "fp": 6,
+            "fn": 5,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.6667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "tp": 6,
+            "fp": 3,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.3743,
+        "micro_precision": 0.3107,
+        "micro_recall": 0.4706
+      },
+      "train_cv_micro_f1": 0.4338,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.35,
+        "dehydrogenase": 0.1,
+        "kinase": 0.15,
+        "membrane": 0.05,
+        "mitochondrial": 0.1,
+        "nuclear": 0.4,
+        "phosphatase": 0.15,
+        "ribosomal": 0.15,
+        "synthase": 0.25,
+        "transcription": 0.25,
+        "transferase": 0.1,
+        "transporter": 0.7
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.2756,
+        "micro_recall": 0.5147,
+        "micro_f1": 0.359,
+        "macro_f1": 0.27,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "threshold": 0.35
+          },
+          "dehydrogenase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 11,
+            "fn": 1,
+            "threshold": 0.1
+          },
+          "kinase": {
+            "precision": 0.0526,
+            "recall": 0.25,
+            "f1": 0.087,
+            "tp": 1,
+            "fp": 18,
+            "fn": 3,
+            "threshold": 0.15
+          },
+          "membrane": {
+            "precision": 0.0667,
+            "recall": 0.3333,
+            "f1": 0.1111,
+            "tp": 1,
+            "fp": 14,
+            "fn": 2,
+            "threshold": 0.05
+          },
+          "mitochondrial": {
+            "precision": 0.5185,
+            "recall": 0.8235,
+            "f1": 0.6364,
+            "tp": 14,
+            "fp": 13,
+            "fn": 3,
+            "threshold": 0.1
+          },
+          "nuclear": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 8,
+            "threshold": 0.4
+          },
+          "phosphatase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 7,
+            "fn": 3,
+            "threshold": 0.15
+          },
+          "ribosomal": {
+            "precision": 0.5714,
+            "recall": 1.0,
+            "f1": 0.7273,
+            "tp": 4,
+            "fp": 3,
+            "fn": 0,
+            "threshold": 0.15
+          },
+          "synthase": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2,
+            "threshold": 0.25
+          },
+          "transcription": {
+            "precision": 0.4444,
+            "recall": 0.4,
+            "f1": 0.4211,
+            "tp": 4,
+            "fp": 5,
+            "fn": 6,
+            "threshold": 0.25
+          },
+          "transferase": {
+            "precision": 0.2941,
+            "recall": 0.625,
+            "f1": 0.4,
+            "tp": 5,
+            "fp": 12,
+            "fn": 3,
+            "threshold": 0.1
+          },
+          "transporter": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571,
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "threshold": 0.7
+          }
+        }
+      }
+    },
+    "centroid_rich": {
+      "feature_dim": 524,
+      "test_at_0.30": {
+        "micro_precision": 0.0899,
+        "micro_recall": 1.0,
+        "micro_f1": 0.165,
+        "macro_f1": 0.1582,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0317,
+            "recall": 1.0,
+            "f1": 0.0615,
+            "tp": 2,
+            "fp": 61,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "dehydrogenase": {
+            "precision": 0.0159,
+            "recall": 1.0,
+            "f1": 0.0312,
+            "tp": 1,
+            "fp": 62,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "kinase": {
+            "precision": 0.0635,
+            "recall": 1.0,
+            "f1": 0.1194,
+            "tp": 4,
+            "fp": 59,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "membrane": {
+            "precision": 0.0476,
+            "recall": 1.0,
+            "f1": 0.0909,
+            "tp": 3,
+            "fp": 60,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "mitochondrial": {
+            "precision": 0.2698,
+            "recall": 1.0,
+            "f1": 0.425,
+            "tp": 17,
+            "fp": 46,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "nuclear": {
+            "precision": 0.127,
+            "recall": 1.0,
+            "f1": 0.2254,
+            "tp": 8,
+            "fp": 55,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "phosphatase": {
+            "precision": 0.0476,
+            "recall": 1.0,
+            "f1": 0.0909,
+            "tp": 3,
+            "fp": 60,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "ribosomal": {
+            "precision": 0.0635,
+            "recall": 1.0,
+            "f1": 0.1194,
+            "tp": 4,
+            "fp": 59,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "synthase": {
+            "precision": 0.0317,
+            "recall": 1.0,
+            "f1": 0.0615,
+            "tp": 2,
+            "fp": 61,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "transcription": {
+            "precision": 0.1587,
+            "recall": 1.0,
+            "f1": 0.274,
+            "tp": 10,
+            "fp": 53,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "transferase": {
+            "precision": 0.127,
+            "recall": 1.0,
+            "f1": 0.2254,
+            "tp": 8,
+            "fp": 55,
+            "fn": 0,
+            "threshold": 0.3
+          },
+          "transporter": {
+            "precision": 0.0952,
+            "recall": 1.0,
+            "f1": 0.1739,
+            "tp": 6,
+            "fp": 57,
+            "fn": 0,
+            "threshold": 0.3
+          }
+        }
+      },
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.1659,
+        "micro_precision": 0.0904,
+        "micro_recall": 1.0
+      },
+      "train_cv_micro_f1": 0.1737,
+      "cv_tuned_thresholds": {
+        "ATPase": 0.9,
+        "dehydrogenase": 0.9,
+        "kinase": 0.85,
+        "membrane": 0.05,
+        "mitochondrial": 0.85,
+        "nuclear": 0.9,
+        "phosphatase": 0.9,
+        "ribosomal": 0.9,
+        "synthase": 0.9,
+        "transcription": 0.85,
+        "transferase": 0.9,
+        "transporter": 0.9
+      },
+      "test_cv_tuned_honest": {
+        "micro_precision": 0.0902,
+        "micro_recall": 1.0,
+        "micro_f1": 0.1655,
+        "macro_f1": 0.1586,
+        "per_label": {
+          "ATPase": {
+            "precision": 0.0317,
+            "recall": 1.0,
+            "f1": 0.0615,
+            "tp": 2,
+            "fp": 61,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "dehydrogenase": {
+            "precision": 0.0159,
+            "recall": 1.0,
+            "f1": 0.0312,
+            "tp": 1,
+            "fp": 62,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "kinase": {
+            "precision": 0.0635,
+            "recall": 1.0,
+            "f1": 0.1194,
+            "tp": 4,
+            "fp": 59,
+            "fn": 0,
+            "threshold": 0.85
+          },
+          "membrane": {
+            "precision": 0.0476,
+            "recall": 1.0,
+            "f1": 0.0909,
+            "tp": 3,
+            "fp": 60,
+            "fn": 0,
+            "threshold": 0.05
+          },
+          "mitochondrial": {
+            "precision": 0.2698,
+            "recall": 1.0,
+            "f1": 0.425,
+            "tp": 17,
+            "fp": 46,
+            "fn": 0,
+            "threshold": 0.85
+          },
+          "nuclear": {
+            "precision": 0.129,
+            "recall": 1.0,
+            "f1": 0.2286,
+            "tp": 8,
+            "fp": 54,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "phosphatase": {
+            "precision": 0.0476,
+            "recall": 1.0,
+            "f1": 0.0909,
+            "tp": 3,
+            "fp": 60,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "ribosomal": {
+            "precision": 0.0645,
+            "recall": 1.0,
+            "f1": 0.1212,
+            "tp": 4,
+            "fp": 58,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "synthase": {
+            "precision": 0.0317,
+            "recall": 1.0,
+            "f1": 0.0615,
+            "tp": 2,
+            "fp": 61,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "transcription": {
+            "precision": 0.1587,
+            "recall": 1.0,
+            "f1": 0.274,
+            "tp": 10,
+            "fp": 53,
+            "fn": 0,
+            "threshold": 0.85
+          },
+          "transferase": {
+            "precision": 0.127,
+            "recall": 1.0,
+            "f1": 0.2254,
+            "tp": 8,
+            "fp": 55,
+            "fn": 0,
+            "threshold": 0.9
+          },
+          "transporter": {
+            "precision": 0.0952,
+            "recall": 1.0,
+            "f1": 0.1739,
+            "tp": 6,
+            "fp": 57,
+            "fn": 0,
+            "threshold": 0.9
+          }
+        }
+      }
+    },
+    "ensemble_rank_logistic_knn": {
+      "test_fmax_sweep_optimistic": {
+        "micro_f1": 0.3553,
+        "micro_precision": 0.3214,
+        "micro_recall": 0.3971
+      },
+      "note": "rank ensemble, no honest threshold, sweep only, optimistic"
+    }
+  },
+  "ablation_test_at_0.30": {
+    "rich_no_scalars_knn5": {
+      "micro_f1": 0.2794,
+      "macro_f1": 0.167
+    },
+    "rich_no_scalars_logistic": {
+      "micro_f1": 0.3497,
+      "macro_f1": 0.2311
+    },
+    "scalars_only_knn5": {
+      "micro_f1": 0.3946,
+      "macro_f1": 0.337
+    },
+    "scalars_only_logistic": {
+      "micro_f1": 0.2782,
+      "macro_f1": 0.2731
+    },
+    "aac_dipep_freq_knn5": {
+      "micro_f1": 0.2256,
+      "macro_f1": 0.1475
+    },
+    "aac_dipep_freq_logistic": {
+      "micro_f1": 0.2987,
+      "macro_f1": 0.2496
+    },
+    "aac_only_knn5": {
+      "micro_f1": 0.2714,
+      "macro_f1": 0.1814
+    },
+    "aac_only_logistic": {
+      "micro_f1": 0.2436,
+      "macro_f1": 0.2291
+    },
+    "group_dipep_only_knn5": {
+      "micro_f1": 0.2302,
+      "macro_f1": 0.1764
+    },
+    "group_dipep_only_logistic": {
+      "micro_f1": 0.2887,
+      "macro_f1": 0.2507
+    },
+    "termini_only_knn5": {
+      "micro_f1": 0.2411,
+      "macro_f1": 0.1198
+    },
+    "termini_only_logistic": {
+      "micro_f1": 0.2129,
+      "macro_f1": 0.1666
+    }
+  },
+  "four_fold_cluster_oof": {
+    "base_knn_k5": {
+      "micro_f1_at_0.30": 0.2713,
+      "macro_f1_at_0.30": 0.1964,
+      "sweep_micro_f1": 0.2726
+    },
+    "rich_knn_k5": {
+      "micro_f1_at_0.30": 0.332,
+      "macro_f1_at_0.30": 0.3008,
+      "sweep_micro_f1": 0.332
+    },
+    "rich_knn_k5_standardised": {
+      "micro_f1_at_0.30": 0.3748,
+      "macro_f1_at_0.30": 0.3026,
+      "sweep_micro_f1": 0.3933
+    },
+    "logistic_rich": {
+      "micro_f1_at_0.30": 0.4082,
+      "macro_f1_at_0.30": 0.3101,
+      "sweep_micro_f1": 0.4158
+    }
+  }
+}

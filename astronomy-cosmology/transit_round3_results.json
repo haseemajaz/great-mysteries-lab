@@ -1,0 +1,54 @@
+{
+  "data": "SYNTHETIC harder curves in transit_round3.py, seed 20261227, red noise plus variability plus gaps, no discovery claim. Real Kepler FITS at MAST not obtainable via connector route.",
+  "round1_white_only_recovery_sde7": "59/60, false positives 3/60",
+  "raw": {
+    "pipeline": "raw_no_detrend",
+    "null_n": 60,
+    "null_sde_median": 15.44241143122852,
+    "null_sde_max": 22.752284456818046,
+    "false_positives_sde7": 60,
+    "sde_thr_1pct_nulls": 21.430244089611637,
+    "injected_n": 60,
+    "recovered_sde7": 15,
+    "recovery_rate_sde7": 0.25,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered_sde7": 0
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered_sde7": 1
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered_sde7": 14
+      }
+    }
+  },
+  "detrended": {
+    "pipeline": "rolling_median_1day_detrend",
+    "null_n": 60,
+    "null_sde_median": 5.838423101019188,
+    "null_sde_max": 12.425785044637461,
+    "false_positives_sde7": 12,
+    "sde_thr_1pct_nulls": 10.884731502885165,
+    "injected_n": 60,
+    "recovered_sde7": 42,
+    "recovery_rate_sde7": 0.7,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered_sde7": 5
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered_sde7": 9
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered_sde7": 28
+      }
+    }
+  }
+}

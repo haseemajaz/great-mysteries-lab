@@ -21,6 +21,53 @@ class SolverTimeout(Exception):
     pass
 
 
+def classify_instance(clauses, n_vars):
+    """Structure detector for the round three hybrid.
+
+    Round one finding: VSIDS alone won on random 3-SAT and lost badly
+    on pigeonhole, static order the reverse. The encodings differ in a
+    measurable way. Random 3-SAT clauses mix signs, so the fraction of
+    pure-sign clauses (all positive or all negative) is 2/8 = 0.25 in
+    expectation. Pigeonhole and graph colouring encodings are built
+    from pure-sign clauses only, fraction 1.0. Threshold 0.6 sits
+    between the two regimes and was fixed from that theory before the
+    round three benchmark, not fitted to its instances.
+
+    Returns feature dict plus chosen strategy: "static" for structured
+    encodings, "vsids" otherwise.
+    """
+    total = len(clauses)
+    pure = 0
+    binary = 0
+    length_sum = 0
+    occ = [0] * (n_vars + 1)
+    for clause in clauses:
+        length_sum += len(clause)
+        if len(clause) == 2:
+            binary += 1
+        if clause and (all(lit > 0 for lit in clause)
+                       or all(lit < 0 for lit in clause)):
+            pure += 1
+        for lit in clause:
+            occ[abs(lit)] += 1
+    pure_fraction = pure / total if total else 0.0
+    binary_fraction = binary / total if total else 0.0
+    mean_occ = sum(occ[1:]) / n_vars if n_vars else 0.0
+    if mean_occ > 0:
+        var_occ = sum((o - mean_occ) ** 2 for o in occ[1:]) / n_vars
+        occ_cv = var_occ ** 0.5 / mean_occ
+    else:
+        occ_cv = 0.0
+    structured = pure_fraction >= 0.6
+    return {
+        "pure_sign_fraction": pure_fraction,
+        "binary_fraction": binary_fraction,
+        "mean_clause_length": length_sum / total if total else 0.0,
+        "occurrence_cv": occ_cv,
+        "strategy": "static" if structured else "vsids",
+    }
+
+
 def luby(i):
     """Luby restart sequence: 1,1,2,1,1,2,4,..."""
     k = 1
@@ -33,12 +80,25 @@ def luby(i):
 
 class CDCL:
     def __init__(self, clauses, n_vars, improved=True, timeout=30.0,
-                 use_vsids=None, use_phase=None, use_restarts=None):
+                 use_vsids=None, use_phase=None, use_restarts=None,
+                 hybrid=False):
         self.n = n_vars
         self.improved = improved
-        self.use_vsids = improved if use_vsids is None else use_vsids
-        self.use_phase = improved if use_phase is None else use_phase
-        self.use_restarts = improved if use_restarts is None else use_restarts
+        self.hybrid_info = None
+        if hybrid:
+            # Round three hybrid: detector picks between the two round
+            # one parents exactly as ablated, static order or VSIDS
+            # alone. Phase saving and restarts stay off, they added
+            # nothing in round one.
+            self.hybrid_info = classify_instance(clauses, n_vars)
+            self.use_vsids = self.hybrid_info["strategy"] == "vsids"
+            self.use_phase = False
+            self.use_restarts = False
+        else:
+            self.use_vsids = improved if use_vsids is None else use_vsids
+            self.use_phase = improved if use_phase is None else use_phase
+            self.use_restarts = (improved if use_restarts is None
+                                 else use_restarts)
         self.timeout = timeout
         self.start = time.time()
 
@@ -337,6 +397,7 @@ class CDCL:
             "conflicts": self.conflicts,
             "learnt": self.learnt_count,
             "restarts": self.restarts,
+            "hybrid": self.hybrid_info,
             "time_s": time.time() - self.start,
         }
 

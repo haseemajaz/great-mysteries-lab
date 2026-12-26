@@ -1,0 +1,1006 @@
+{
+  "timeout_s": 5.0,
+  "seed_base": 20261227,
+  "criterion": "hybrid solves at least as many as the better single strategy on each family",
+  "groups": {
+    "random_3sat_n150": {
+      "features": [
+        {
+          "pure_sign_fraction": 0.25039123630672927,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.25617186209588316,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.24726134585289514,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2815263535889666,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2112676056338028,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27743702788092184,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.22848200312989045,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28239493351997297,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.24569640062597808,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27283807607695426,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.23630672926447574,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2502069614039477,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2644757433489828,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27373422597480207,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.27699530516431925,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2808004846349535,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2378716744913928,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28050961112531375,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.23943661971830985,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2637091364190345,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 10,
+          "solved": 7,
+          "sat": 6,
+          "unsat": 1,
+          "timeout": 3,
+          "total_time_s": 23.869442462921143,
+          "median_time_s": 0.4321417808532715,
+          "median_conflicts": 334,
+          "total_conflicts_solved": 6770
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 3.497509002685547,
+            "decisions": 5872,
+            "propagations": 152958,
+            "conflicts": 5005,
+            "restarts": 0,
+            "verified": null,
+            "hybrid": null,
+            "seed": 20411227
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.018682479858398438,
+            "decisions": 54,
+            "propagations": 615,
+            "conflicts": 14,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.5052251815795898,
+            "decisions": 847,
+            "propagations": 22837,
+            "conflicts": 704,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411229
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.602328300476074,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.4321417808532715,
+            "decisions": 428,
+            "propagations": 11643,
+            "conflicts": 334,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411231
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.10683751106262207,
+            "decisions": 96,
+            "propagations": 1667,
+            "conflicts": 39,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411232
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.08646249771118164,
+            "decisions": 120,
+            "propagations": 2453,
+            "conflicts": 59,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411233
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.327118396759033,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411234
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.6912009716033936,
+            "decisions": 803,
+            "propagations": 22649,
+            "conflicts": 615,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411235
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.601936340332031,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411236
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 10,
+          "solved": 8,
+          "sat": 6,
+          "unsat": 2,
+          "timeout": 2,
+          "total_time_s": 16.514119148254395,
+          "median_time_s": 0.40271520614624023,
+          "median_conflicts": 561.0,
+          "total_conflicts_solved": 6082
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.9285948276519775,
+            "decisions": 2673,
+            "propagations": 69548,
+            "conflicts": 2213,
+            "restarts": 0,
+            "verified": null,
+            "hybrid": null,
+            "seed": 20411227
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.007495880126953125,
+            "decisions": 54,
+            "propagations": 767,
+            "conflicts": 17,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.5072007179260254,
+            "decisions": 1002,
+            "propagations": 26783,
+            "conflicts": 829,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411229
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.070099115371704,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.2982296943664551,
+            "decisions": 389,
+            "propagations": 9433,
+            "conflicts": 293,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411231
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.16208338737487793,
+            "decisions": 95,
+            "propagations": 1828,
+            "conflicts": 49,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411232
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.01691436767578125,
+            "decisions": 92,
+            "propagations": 1504,
+            "conflicts": 39,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411233
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.8429486751556396,
+            "decisions": 1945,
+            "propagations": 51703,
+            "conflicts": 1646,
+            "restarts": 0,
+            "verified": null,
+            "hybrid": null,
+            "seed": 20411234
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.8796412944793701,
+            "decisions": 1290,
+            "propagations": 32633,
+            "conflicts": 996,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20411235
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.80091118812561,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411236
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 10,
+          "solved": 9,
+          "sat": 7,
+          "unsat": 2,
+          "timeout": 1,
+          "total_time_s": 14.931096076965332,
+          "median_time_s": 0.5145699977874756,
+          "median_conflicts": 829,
+          "total_conflicts_solved": 8630
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 1.170778751373291,
+            "decisions": 2673,
+            "propagations": 69548,
+            "conflicts": 2213,
+            "restarts": 0,
+            "verified": null,
+            "hybrid": {
+              "pure_sign_fraction": 0.25039123630672927,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.25617186209588316,
+              "strategy": "vsids"
+            },
+            "seed": 20411227
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.006191730499267578,
+            "decisions": 54,
+            "propagations": 767,
+            "conflicts": 17,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.24726134585289514,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.2815263535889666,
+              "strategy": "vsids"
+            },
+            "seed": 20411228
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.3952326774597168,
+            "decisions": 1002,
+            "propagations": 26783,
+            "conflicts": 829,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.2112676056338028,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.27743702788092184,
+              "strategy": "vsids"
+            },
+            "seed": 20411229
+          },
+          {
+            "status": "SAT",
+            "time_s": 4.314205169677734,
+            "decisions": 3247,
+            "propagations": 78461,
+            "conflicts": 2548,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.22848200312989045,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.28239493351997297,
+              "strategy": "vsids"
+            },
+            "seed": 20411230
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.5145699977874756,
+            "decisions": 389,
+            "propagations": 9433,
+            "conflicts": 293,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.24569640062597808,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.27283807607695426,
+              "strategy": "vsids"
+            },
+            "seed": 20411231
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.12253093719482422,
+            "decisions": 95,
+            "propagations": 1828,
+            "conflicts": 49,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.23630672926447574,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.2502069614039477,
+              "strategy": "vsids"
+            },
+            "seed": 20411232
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.025460243225097656,
+            "decisions": 92,
+            "propagations": 1504,
+            "conflicts": 39,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.2644757433489828,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.27373422597480207,
+              "strategy": "vsids"
+            },
+            "seed": 20411233
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 1.5955111980438232,
+            "decisions": 1945,
+            "propagations": 51703,
+            "conflicts": 1646,
+            "restarts": 0,
+            "verified": null,
+            "hybrid": {
+              "pure_sign_fraction": 0.27699530516431925,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.2808004846349535,
+              "strategy": "vsids"
+            },
+            "seed": 20411234
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.8973174095153809,
+            "decisions": 1290,
+            "propagations": 32633,
+            "conflicts": 996,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.2378716744913928,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.28050961112531375,
+              "strategy": "vsids"
+            },
+            "seed": 20411235
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.889297962188721,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20411236
+          }
+        ]
+      }
+    },
+    "random_3sat_n200": {
+      "features": [
+        {
+          "pure_sign_fraction": 0.2511737089201878,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28740933811356145,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.21948356807511737,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27365965890250704,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.25704225352112675,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27488742903328695,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2511737089201878,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2924773357215497,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2793427230046948,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2714131207753436,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.24530516431924881,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.27588790421521153,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.26291079812206575,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.26994284528572865,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2711267605633803,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28974317437113734,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 8,
+          "solved": 1,
+          "sat": 1,
+          "unsat": 0,
+          "timeout": 7,
+          "total_time_s": 41.609062910079956,
+          "median_time_s": 0.7953574657440186,
+          "median_conflicts": 455,
+          "total_conflicts_solved": 455
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.900586843490601,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.01066255569458,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461228
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.202334642410278,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.7953574657440186,
+            "decisions": 639,
+            "propagations": 18300,
+            "conflicts": 455,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20461230
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.817303657531738,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461231
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.91039252281189,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461232
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.197098970413208,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461233
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.775326251983643,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461234
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 8,
+          "solved": 1,
+          "sat": 1,
+          "unsat": 0,
+          "timeout": 7,
+          "total_time_s": 44.8388888835907,
+          "median_time_s": 0.6197106838226318,
+          "median_conflicts": 260,
+          "total_conflicts_solved": 260
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.884057998657227,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.411818265914917,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461228
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.198887348175049,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.6197106838226318,
+            "decisions": 320,
+            "propagations": 11433,
+            "conflicts": 260,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": null,
+            "seed": 20461230
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.722874641418457,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461231
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.9002110958099365,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461232
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 7.194540739059448,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461233
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 7.906788110733032,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461234
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 8,
+          "solved": 1,
+          "sat": 1,
+          "unsat": 0,
+          "timeout": 7,
+          "total_time_s": 41.839422941207886,
+          "median_time_s": 0.520622968673706,
+          "median_conflicts": 260,
+          "total_conflicts_solved": 260
+        },
+        "rows": [
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.408519506454468,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461227
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.391124725341797,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461228
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.5043840408325195,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461229
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.520622968673706,
+            "decisions": 320,
+            "propagations": 11433,
+            "conflicts": 260,
+            "restarts": 0,
+            "verified": true,
+            "hybrid": {
+              "pure_sign_fraction": 0.2511737089201878,
+              "binary_fraction": 0.0,
+              "mean_clause_length": 3.0,
+              "occurrence_cv": 0.2924773357215497,
+              "strategy": "vsids"
+            },
+            "seed": 20461230
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.133244752883911,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461231
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 5.382140636444092,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461232
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 6.379581928253174,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461233
+          },
+          {
+            "status": "TIMEOUT",
+            "time_s": 7.119804382324219,
+            "decisions": null,
+            "propagations": null,
+            "conflicts": null,
+            "verified": null,
+            "seed": 20461234
+          }
+        ]
+      }
+    }
+  },
+  "brute_force_verification": {
+    "random_n18_instances": 20,
+    "sat": 15,
+    "unsat": 5,
+    "pigeonhole_5_brute_force": "UNSAT",
+    "all_configurations_agree": true
+  },
+  "structured": [
+    {
+      "kind": "pigeonhole",
+      "pigeons": 6,
+      "vars": 30,
+      "clauses": 81,
+      "expected": "UNSAT",
+      "features": {
+        "pure_sign_fraction": 1.0,
+        "binary_fraction": 0.9259259259259259,
+        "mean_clause_length": 2.2222222222222223,
+        "occurrence_cv": 0.0,
+        "strategy": "static"
+      },
+      "static": {
+        "status": "UNSAT",
+        "time_s": 0.009057760238647461,
+        "decisions": 80,
+        "propagations": 669,
+        "conflicts": 50,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": null
+      },
+      "vsids": {
+        "status": "UNSAT",
+        "time_s": 0.11900138854980469,
+        "decisions": 171,
+        "propagations": 1664,
+        "conflicts": 140,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": null
+      },
+      "hybrid": {
+        "status": "UNSAT",
+        "time_s": 0.06437253952026367,
+        "decisions": 80,
+        "propagations": 669,
+        "conflicts": 50,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": {
+          "pure_sign_fraction": 1.0,
+          "binary_fraction": 0.9259259259259259,
+          "mean_clause_length": 2.2222222222222223,
+          "occurrence_cv": 0.0,
+          "strategy": "static"
+        }
+      }
+    },
+    {
+      "kind": "pigeonhole",
+      "pigeons": 8,
+      "vars": 56,
+      "clauses": 204,
+      "expected": "UNSAT",
+      "features": {
+        "pure_sign_fraction": 1.0,
+        "binary_fraction": 0.9607843137254902,
+        "mean_clause_length": 2.196078431372549,
+        "occurrence_cv": 0.0,
+        "strategy": "static"
+      },
+      "static": {
+        "status": "UNSAT",
+        "time_s": 0.6905789375305176,
+        "decisions": 672,
+        "propagations": 6775,
+        "conflicts": 322,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": null
+      },
+      "vsids": {
+        "status": "TIMEOUT",
+        "time_s": 7.007910490036011,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      },
+      "hybrid": {
+        "status": "UNSAT",
+        "time_s": 0.3893465995788574,
+        "decisions": 672,
+        "propagations": 6775,
+        "conflicts": 322,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": {
+          "pure_sign_fraction": 1.0,
+          "binary_fraction": 0.9607843137254902,
+          "mean_clause_length": 2.196078431372549,
+          "occurrence_cv": 0.0,
+          "strategy": "static"
+        }
+      }
+    },
+    {
+      "kind": "pigeonhole",
+      "pigeons": 10,
+      "vars": 90,
+      "clauses": 415,
+      "expected": "UNSAT",
+      "features": {
+        "pure_sign_fraction": 1.0,
+        "binary_fraction": 0.9759036144578314,
+        "mean_clause_length": 2.1686746987951806,
+        "occurrence_cv": 0.0,
+        "strategy": "static"
+      },
+      "static": {
+        "status": "UNSAT",
+        "time_s": 6.0216286182403564,
+        "decisions": 4608,
+        "propagations": 55385,
+        "conflicts": 1794,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": null
+      },
+      "vsids": {
+        "status": "TIMEOUT",
+        "time_s": 5.18549656867981,
+        "decisions": null,
+        "propagations": null,
+        "conflicts": null,
+        "verified": null
+      },
+      "hybrid": {
+        "status": "UNSAT",
+        "time_s": 6.079754114151001,
+        "decisions": 4608,
+        "propagations": 55385,
+        "conflicts": 1794,
+        "restarts": 0,
+        "verified": null,
+        "hybrid": {
+          "pure_sign_fraction": 1.0,
+          "binary_fraction": 0.9759036144578314,
+          "mean_clause_length": 2.1686746987951806,
+          "occurrence_cv": 0.0,
+          "strategy": "static"
+        }
+      }
+    }
+  ],
+  "verdict": {
+    "random_3sat_n150": {
+      "static_solved": 7,
+      "vsids_solved": 8,
+      "hybrid_solved": 9,
+      "criterion_met": true
+    },
+    "random_3sat_n200": {
+      "static_solved": 1,
+      "vsids_solved": 1,
+      "hybrid_solved": 1,
+      "criterion_met": true
+    },
+    "pigeonhole": {
+      "static_solved": 3,
+      "vsids_solved": 1,
+      "hybrid_solved": 3,
+      "criterion_met": true
+    }
+  }
+}

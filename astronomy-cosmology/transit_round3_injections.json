@@ -1,0 +1,966 @@
+{
+  "raw": [
+    {
+      "period_true": 8.056744854192846,
+      "depth_true_ppm": 1069.3213955829638,
+      "period_found": 7.395720343161391,
+      "depth_found_ppm": 2071.918150757933,
+      "sde": 16.370216378103567,
+      "recovered": false
+    },
+    {
+      "period_true": 1.8498716264530222,
+      "depth_true_ppm": 2947.32751930627,
+      "period_found": 1.846199291059463,
+      "depth_found_ppm": 2936.3127897150534,
+      "sde": 12.491334914674788,
+      "recovered": true
+    },
+    {
+      "period_true": 2.9195299120963476,
+      "depth_true_ppm": 1717.937670316267,
+      "period_found": 2.9197648616031477,
+      "depth_found_ppm": 1695.894210205564,
+      "sde": 14.244909541521254,
+      "recovered": true
+    },
+    {
+      "period_true": 3.897708478709376,
+      "depth_true_ppm": 1690.4636246411012,
+      "period_found": 11.965539246968731,
+      "depth_found_ppm": 1661.7492762912589,
+      "sde": 13.669136324689825,
+      "recovered": false
+    },
+    {
+      "period_true": 4.297499604741898,
+      "depth_true_ppm": 2910.2753353902144,
+      "period_found": 4.298979708815765,
+      "depth_found_ppm": 2981.4504754371314,
+      "sde": 14.380155195919667,
+      "recovered": true
+    },
+    {
+      "period_true": 5.605839791779362,
+      "depth_true_ppm": 721.1266887414004,
+      "period_found": 11.994242763473533,
+      "depth_found_ppm": 1452.3466795062936,
+      "sde": 14.762940678179875,
+      "recovered": false
+    },
+    {
+      "period_true": 4.969575767942338,
+      "depth_true_ppm": 2873.454633518296,
+      "period_found": 10.958503798947993,
+      "depth_found_ppm": 2531.9437189541136,
+      "sde": 13.705461726135521,
+      "recovered": false
+    },
+    {
+      "period_true": 2.018862067607161,
+      "depth_true_ppm": 2211.793761451584,
+      "period_found": 2.018516524921953,
+      "depth_found_ppm": 2125.2255304360892,
+      "sde": 18.64976132490894,
+      "recovered": true
+    },
+    {
+      "period_true": 6.066539383759515,
+      "depth_true_ppm": 1071.029470929206,
+      "period_found": 11.80173092053502,
+      "depth_found_ppm": 1169.7435151542454,
+      "sde": 17.045993210022477,
+      "recovered": false
+    },
+    {
+      "period_true": 3.426839257713837,
+      "depth_true_ppm": 564.9669521479449,
+      "period_found": 11.48193508879364,
+      "depth_found_ppm": 801.1956974200106,
+      "sde": 12.316326450067026,
+      "recovered": false
+    },
+    {
+      "period_true": 2.0274599804116047,
+      "depth_true_ppm": 1344.9268126135244,
+      "period_found": 2.025713050993952,
+      "depth_found_ppm": 1269.6408398003975,
+      "sde": 12.356503908567843,
+      "recovered": true
+    },
+    {
+      "period_true": 7.785220660082674,
+      "depth_true_ppm": 2541.687084384574,
+      "period_found": 11.7905989624273,
+      "depth_found_ppm": 1545.5205100634714,
+      "sde": 9.420317336068708,
+      "recovered": false
+    },
+    {
+      "period_true": 2.2992908551398896,
+      "depth_true_ppm": 2836.974210089777,
+      "period_found": 2.3006840700635003,
+      "depth_found_ppm": 2907.3898095057093,
+      "sde": 21.790871852464527,
+      "recovered": true
+    },
+    {
+      "period_true": 1.6971962444184097,
+      "depth_true_ppm": 1978.3620133631534,
+      "period_found": 1.697985057731486,
+      "depth_found_ppm": 2063.9047734486353,
+      "sde": 13.82001487829581,
+      "recovered": true
+    },
+    {
+      "period_true": 8.89477893856624,
+      "depth_true_ppm": 2945.1851058535717,
+      "period_found": 11.846469752013906,
+      "depth_found_ppm": 1520.2419048010775,
+      "sde": 11.947764315023296,
+      "recovered": false
+    },
+    {
+      "period_true": 5.736187645487529,
+      "depth_true_ppm": 470.614148637478,
+      "period_found": 11.274804570054126,
+      "depth_found_ppm": 1233.455638084315,
+      "sde": 14.48973478057476,
+      "recovered": false
+    },
+    {
+      "period_true": 4.149200269962579,
+      "depth_true_ppm": 1651.828887586357,
+      "period_found": 11.5615847078773,
+      "depth_found_ppm": 2091.096597744608,
+      "sde": 14.316749274338962,
+      "recovered": false
+    },
+    {
+      "period_true": 4.118769888940924,
+      "depth_true_ppm": 908.7102697132307,
+      "period_found": 11.471397981033965,
+      "depth_found_ppm": 1713.1968912698692,
+      "sde": 14.51604618671279,
+      "recovered": false
+    },
+    {
+      "period_true": 3.248458467644099,
+      "depth_true_ppm": 803.9126001392726,
+      "period_found": 4.597842079450696,
+      "depth_found_ppm": 1376.447987816357,
+      "sde": 14.07499527375576,
+      "recovered": false
+    },
+    {
+      "period_true": 2.2847380847636924,
+      "depth_true_ppm": 2751.7893440171656,
+      "period_found": 2.2849134779429714,
+      "depth_found_ppm": 2689.7011221370385,
+      "sde": 20.964383748540087,
+      "recovered": true
+    },
+    {
+      "period_true": 8.526145199169175,
+      "depth_true_ppm": 1828.3023896825143,
+      "period_found": 11.852085967130222,
+      "depth_found_ppm": 2096.5331281298977,
+      "sde": 15.255054964154745,
+      "recovered": false
+    },
+    {
+      "period_true": 7.156816331149245,
+      "depth_true_ppm": 732.2570419008381,
+      "period_found": 8.51982278768602,
+      "depth_found_ppm": 715.0388694901303,
+      "sde": 13.220791669039828,
+      "recovered": false
+    },
+    {
+      "period_true": 8.742712779338468,
+      "depth_true_ppm": 732.3011902292681,
+      "period_found": 11.796162315193467,
+      "depth_found_ppm": 1082.3611002664986,
+      "sde": 14.450366314268745,
+      "recovered": false
+    },
+    {
+      "period_true": 7.480883411245019,
+      "depth_true_ppm": 2815.1427104681206,
+      "period_found": 11.403375399118152,
+      "depth_found_ppm": 1217.648586188651,
+      "sde": 9.684281150362633,
+      "recovered": false
+    },
+    {
+      "period_true": 8.49117082773949,
+      "depth_true_ppm": 686.8115437647434,
+      "period_found": 7.083490744238731,
+      "depth_found_ppm": 1647.3275355007872,
+      "sde": 17.943063723822117,
+      "recovered": false
+    },
+    {
+      "period_true": 7.744935785925435,
+      "depth_true_ppm": 441.79032948100075,
+      "period_found": 6.552507426175064,
+      "depth_found_ppm": 2219.6492219085453,
+      "sde": 18.169120523621782,
+      "recovered": false
+    },
+    {
+      "period_true": 5.287984509468906,
+      "depth_true_ppm": 2899.088978977711,
+      "period_found": 5.287275290800124,
+      "depth_found_ppm": 3864.560837793427,
+      "sde": 16.455041547497004,
+      "recovered": true
+    },
+    {
+      "period_true": 8.061928396053784,
+      "depth_true_ppm": 690.9641077236984,
+      "period_found": 12.0,
+      "depth_found_ppm": 1709.58395627397,
+      "sde": 13.211371637134054,
+      "recovered": false
+    },
+    {
+      "period_true": 4.1451214291850285,
+      "depth_true_ppm": 426.58239879391914,
+      "period_found": 10.148849797023017,
+      "depth_found_ppm": 768.9023181747863,
+      "sde": 12.878370507879788,
+      "recovered": false
+    },
+    {
+      "period_true": 5.543157708223902,
+      "depth_true_ppm": 2671.0824914133514,
+      "period_found": 9.666194097177478,
+      "depth_found_ppm": 1423.9622954480128,
+      "sde": 10.219643641314422,
+      "recovered": false
+    },
+    {
+      "period_true": 3.998067044114189,
+      "depth_true_ppm": 2032.6106812141456,
+      "period_found": 10.083355740790543,
+      "depth_found_ppm": 2373.5798358597935,
+      "sde": 16.11111365921918,
+      "recovered": false
+    },
+    {
+      "period_true": 8.697351835794326,
+      "depth_true_ppm": 1040.6520649937902,
+      "period_found": 9.482867619168044,
+      "depth_found_ppm": 1664.5499880853624,
+      "sde": 15.400908093907454,
+      "recovered": false
+    },
+    {
+      "period_true": 6.926322117108155,
+      "depth_true_ppm": 2023.3893535685374,
+      "period_found": 6.875057292144069,
+      "depth_found_ppm": 2378.786443554857,
+      "sde": 16.95500652741263,
+      "recovered": true
+    },
+    {
+      "period_true": 3.937887847884669,
+      "depth_true_ppm": 2439.468769558008,
+      "period_found": 11.7518019429646,
+      "depth_found_ppm": 1757.6385023350033,
+      "sde": 11.508373111764307,
+      "recovered": false
+    },
+    {
+      "period_true": 8.822371503099554,
+      "depth_true_ppm": 422.56589774056226,
+      "period_found": 11.57228822712545,
+      "depth_found_ppm": 1633.8359950501276,
+      "sde": 17.182099851449703,
+      "recovered": false
+    },
+    {
+      "period_true": 3.8957817585273338,
+      "depth_true_ppm": 562.7253602613063,
+      "period_found": 8.978810008380227,
+      "depth_found_ppm": 1959.2753203431103,
+      "sde": 14.153251315565834,
+      "recovered": false
+    },
+    {
+      "period_true": 4.688482631416184,
+      "depth_true_ppm": 658.6460907390028,
+      "period_found": 8.416563797553595,
+      "depth_found_ppm": 1606.9172785457813,
+      "sde": 14.397708869007255,
+      "recovered": false
+    },
+    {
+      "period_true": 8.641770706338484,
+      "depth_true_ppm": 1081.392539374623,
+      "period_found": 11.56158470787731,
+      "depth_found_ppm": 2061.6012444184607,
+      "sde": 19.47011687195515,
+      "recovered": false
+    },
+    {
+      "period_true": 2.3263154775921473,
+      "depth_true_ppm": 1641.9960352235842,
+      "period_found": 2.326374887558551,
+      "depth_found_ppm": 1625.9466278609143,
+      "sde": 15.70033800111836,
+      "recovered": true
+    },
+    {
+      "period_true": 8.270897601188636,
+      "depth_true_ppm": 784.3516570928288,
+      "period_found": 8.801783828189187,
+      "depth_found_ppm": 1748.7526380740944,
+      "sde": 15.602277277421353,
+      "recovered": false
+    },
+    {
+      "period_true": 2.570804009690133,
+      "depth_true_ppm": 2375.5502369959813,
+      "period_found": 2.571134727459721,
+      "depth_found_ppm": 2408.5795872989897,
+      "sde": 15.442112708235198,
+      "recovered": true
+    },
+    {
+      "period_true": 5.835282879554841,
+      "depth_true_ppm": 1547.480549913093,
+      "period_found": 8.102852203975802,
+      "depth_found_ppm": 1295.335444804141,
+      "sde": 9.219608168798628,
+      "recovered": false
+    },
+    {
+      "period_true": 8.119948612585748,
+      "depth_true_ppm": 872.7313442331476,
+      "period_found": 7.376081825334344,
+      "depth_found_ppm": 1095.8784329716602,
+      "sde": 12.835019657955065,
+      "recovered": false
+    },
+    {
+      "period_true": 8.954940337515586,
+      "depth_true_ppm": 2468.0969846191806,
+      "period_found": 11.269722013523674,
+      "depth_found_ppm": 1615.2562971077293,
+      "sde": 15.308025912726423,
+      "recovered": false
+    },
+    {
+      "period_true": 3.6080705728939124,
+      "depth_true_ppm": 1293.752145397961,
+      "period_found": 7.266737719213216,
+      "depth_found_ppm": 1212.6318007418747,
+      "sde": 12.969900724459425,
+      "recovered": false
+    },
+    {
+      "period_true": 2.531067957127461,
+      "depth_true_ppm": 1854.035867028519,
+      "period_found": 5.056293399851661,
+      "depth_found_ppm": 2506.613295146431,
+      "sde": 12.888953829082944,
+      "recovered": false
+    },
+    {
+      "period_true": 6.236381644139214,
+      "depth_true_ppm": 1473.2619672635415,
+      "period_found": 10.103731644887526,
+      "depth_found_ppm": 1987.8329760574834,
+      "sde": 14.392250751765983,
+      "recovered": false
+    },
+    {
+      "period_true": 3.5622691522753174,
+      "depth_true_ppm": 2638.8647184740794,
+      "period_found": 3.562606878206351,
+      "depth_found_ppm": 2341.926293797995,
+      "sde": 12.049205527282593,
+      "recovered": true
+    },
+    {
+      "period_true": 8.483940471508603,
+      "depth_true_ppm": 2663.939237666133,
+      "period_found": 7.134024541044376,
+      "depth_found_ppm": 1061.893648870327,
+      "sde": 9.42751297256493,
+      "recovered": false
+    },
+    {
+      "period_true": 4.241982184304893,
+      "depth_true_ppm": 1254.5756053766854,
+      "period_found": 9.730150492994296,
+      "depth_found_ppm": 1817.351282992371,
+      "sde": 14.679668027133765,
+      "recovered": false
+    },
+    {
+      "period_true": 2.4099195072756348,
+      "depth_true_ppm": 1459.0241689394531,
+      "period_found": 5.961844197138287,
+      "depth_found_ppm": 1658.8858519651776,
+      "sde": 12.199487831018706,
+      "recovered": false
+    },
+    {
+      "period_true": 1.6644498651610924,
+      "depth_true_ppm": 521.2785569496323,
+      "period_found": 11.524277811923794,
+      "depth_found_ppm": 1348.5099781161773,
+      "sde": 14.145143754358834,
+      "recovered": false
+    },
+    {
+      "period_true": 6.866205660752795,
+      "depth_true_ppm": 476.4094025916552,
+      "period_found": 8.282716731087797,
+      "depth_found_ppm": 1482.4855868819216,
+      "sde": 16.069573150168704,
+      "recovered": false
+    },
+    {
+      "period_true": 4.777012316930648,
+      "depth_true_ppm": 2592.373584713309,
+      "period_found": 11.065210976689304,
+      "depth_found_ppm": 1775.5699708783977,
+      "sde": 11.358847682071934,
+      "recovered": false
+    },
+    {
+      "period_true": 2.696998946142467,
+      "depth_true_ppm": 1893.7626920312628,
+      "period_found": 10.691375623663587,
+      "depth_found_ppm": 2217.1069257767067,
+      "sde": 13.414836459756906,
+      "recovered": false
+    },
+    {
+      "period_true": 6.9290968932909935,
+      "depth_true_ppm": 1763.868579785329,
+      "period_found": 7.540719887391893,
+      "depth_found_ppm": 931.4615391104542,
+      "sde": 9.148184164453768,
+      "recovered": false
+    },
+    {
+      "period_true": 1.7538717741126264,
+      "depth_true_ppm": 488.8070551991678,
+      "period_found": 11.7518019429646,
+      "depth_found_ppm": 651.0559909114368,
+      "sde": 7.9933336950048925,
+      "recovered": false
+    },
+    {
+      "period_true": 2.5834238259708195,
+      "depth_true_ppm": 1812.4878672410373,
+      "period_found": 2.5836232732784485,
+      "depth_found_ppm": 1869.5910871800895,
+      "sde": 15.722310992824008,
+      "recovered": true
+    },
+    {
+      "period_true": 3.4882867027435602,
+      "depth_true_ppm": 2917.652097067558,
+      "period_found": 3.4914575671523704,
+      "depth_found_ppm": 3010.0468523005234,
+      "sde": 16.47557809112859,
+      "recovered": true
+    },
+    {
+      "period_true": 8.91798474517309,
+      "depth_true_ppm": 2985.5317118886555,
+      "period_found": 7.775243624300166,
+      "depth_found_ppm": 1481.8880502229395,
+      "sde": 11.345152760327661,
+      "recovered": false
+    }
+  ],
+  "detrended": [
+    {
+      "period_true": 8.056744854192846,
+      "depth_true_ppm": 1069.3213955829638,
+      "period_found": 8.061049011177992,
+      "depth_found_ppm": 880.4702710813908,
+      "sde": 11.767469494506376,
+      "recovered": true
+    },
+    {
+      "period_true": 1.8498716264530222,
+      "depth_true_ppm": 2947.32751930627,
+      "period_found": 1.8505724437425926,
+      "depth_found_ppm": 2746.1165357748964,
+      "sde": 22.72580407331503,
+      "recovered": true
+    },
+    {
+      "period_true": 2.9195299120963476,
+      "depth_true_ppm": 1717.937670316267,
+      "period_found": 2.919423900350333,
+      "depth_found_ppm": 1729.840073956587,
+      "sde": 21.833678215212483,
+      "recovered": true
+    },
+    {
+      "period_true": 3.897708478709376,
+      "depth_true_ppm": 1690.4636246411012,
+      "period_found": 3.8987368092738,
+      "depth_found_ppm": 1512.9096284589311,
+      "sde": 16.193554567555353,
+      "recovered": true
+    },
+    {
+      "period_true": 4.297499604741898,
+      "depth_true_ppm": 2910.2753353902144,
+      "period_found": 4.298979708815765,
+      "depth_found_ppm": 2758.256609982302,
+      "sde": 15.851086949205628,
+      "recovered": true
+    },
+    {
+      "period_true": 5.605839791779362,
+      "depth_true_ppm": 721.1266887414004,
+      "period_found": 2.8032143524574873,
+      "depth_found_ppm": 412.8034134739106,
+      "sde": 9.124752048999124,
+      "recovered": false
+    },
+    {
+      "period_true": 4.969575767942338,
+      "depth_true_ppm": 2873.454633518296,
+      "period_found": 4.966887417218541,
+      "depth_found_ppm": 2747.6737097235373,
+      "sde": 15.379837286718887,
+      "recovered": true
+    },
+    {
+      "period_true": 2.018862067607161,
+      "depth_true_ppm": 2211.793761451584,
+      "period_found": 2.018516524921953,
+      "depth_found_ppm": 2103.2662619736584,
+      "sde": 20.7390430763671,
+      "recovered": true
+    },
+    {
+      "period_true": 6.066539383759515,
+      "depth_true_ppm": 1071.029470929206,
+      "period_found": 3.031650430494368,
+      "depth_found_ppm": 738.3631508892834,
+      "sde": 10.758912209421664,
+      "recovered": false
+    },
+    {
+      "period_true": 3.426839257713837,
+      "depth_true_ppm": 564.9669521479449,
+      "period_found": 3.4287281704306567,
+      "depth_found_ppm": 626.8988718175904,
+      "sde": 8.847303445043815,
+      "recovered": true
+    },
+    {
+      "period_true": 2.0274599804116047,
+      "depth_true_ppm": 1344.9268126135244,
+      "period_found": 2.0278491280248763,
+      "depth_found_ppm": 1356.716740194626,
+      "sde": 20.353384089057734,
+      "recovered": true
+    },
+    {
+      "period_true": 7.785220660082674,
+      "depth_true_ppm": 2541.687084384574,
+      "period_found": 2.5948863439781373,
+      "depth_found_ppm": 1113.2091207879469,
+      "sde": 9.013841463408129,
+      "recovered": false
+    },
+    {
+      "period_true": 2.2992908551398896,
+      "depth_true_ppm": 2836.974210089777,
+      "period_found": 2.2985687578534457,
+      "depth_found_ppm": 2794.181994524235,
+      "sde": 23.199972700604732,
+      "recovered": true
+    },
+    {
+      "period_true": 1.6971962444184097,
+      "depth_true_ppm": 1978.3620133631534,
+      "period_found": 1.6981003916951511,
+      "depth_found_ppm": 1977.5326296720548,
+      "sde": 21.830107855129643,
+      "recovered": true
+    },
+    {
+      "period_true": 8.89477893856624,
+      "depth_true_ppm": 2945.1851058535717,
+      "period_found": 2.96477843222517,
+      "depth_found_ppm": 1041.3608485594805,
+      "sde": 7.74085076957473,
+      "recovered": false
+    },
+    {
+      "period_true": 5.736187645487529,
+      "depth_true_ppm": 470.614148637478,
+      "period_found": 4.527891813571589,
+      "depth_found_ppm": 420.9006910490952,
+      "sde": 5.309485005273815,
+      "recovered": false
+    },
+    {
+      "period_true": 4.149200269962579,
+      "depth_true_ppm": 1651.828887586357,
+      "period_found": 4.149148041602113,
+      "depth_found_ppm": 1655.5360591590957,
+      "sde": 17.921886347366534,
+      "recovered": true
+    },
+    {
+      "period_true": 4.118769888940924,
+      "depth_true_ppm": 908.7102697132307,
+      "period_found": 8.24175824175824,
+      "depth_found_ppm": 1182.7294977531203,
+      "sde": 6.370986247045405,
+      "recovered": false
+    },
+    {
+      "period_true": 3.248458467644099,
+      "depth_true_ppm": 803.9126001392726,
+      "period_found": 3.2461911357340814,
+      "depth_found_ppm": 713.5605091086264,
+      "sde": 13.910617061857723,
+      "recovered": true
+    },
+    {
+      "period_true": 2.2847380847636924,
+      "depth_true_ppm": 2751.7893440171656,
+      "period_found": 2.2849134779429714,
+      "depth_found_ppm": 2640.7511820626114,
+      "sde": 24.112039205354183,
+      "recovered": true
+    },
+    {
+      "period_true": 8.526145199169175,
+      "depth_true_ppm": 1828.3023896825143,
+      "period_found": 8.522727272727272,
+      "depth_found_ppm": 1938.135836952571,
+      "sde": 13.271120921899618,
+      "recovered": true
+    },
+    {
+      "period_true": 7.156816331149245,
+      "depth_true_ppm": 732.2570419008381,
+      "period_found": 7.1646923958731,
+      "depth_found_ppm": 666.6810084666496,
+      "sde": 7.313539679296532,
+      "recovered": true
+    },
+    {
+      "period_true": 8.742712779338468,
+      "depth_true_ppm": 732.3011902292681,
+      "period_found": 7.324218749999946,
+      "depth_found_ppm": 373.36180830754614,
+      "sde": 4.794127734142862,
+      "recovered": false
+    },
+    {
+      "period_true": 7.480883411245019,
+      "depth_true_ppm": 2815.1427104681206,
+      "period_found": 7.479804527774966,
+      "depth_found_ppm": 2665.056012606466,
+      "sde": 14.326991507189607,
+      "recovered": true
+    },
+    {
+      "period_true": 8.49117082773949,
+      "depth_true_ppm": 686.8115437647434,
+      "period_found": 4.249291784702548,
+      "depth_found_ppm": 485.9500079698582,
+      "sde": 6.957885833560409,
+      "recovered": false
+    },
+    {
+      "period_true": 7.744935785925435,
+      "depth_true_ppm": 441.79032948100075,
+      "period_found": 6.533670180329272,
+      "depth_found_ppm": 385.14917425919526,
+      "sde": 6.74302387720335,
+      "recovered": false
+    },
+    {
+      "period_true": 5.287984509468906,
+      "depth_true_ppm": 2899.088978977711,
+      "period_found": 5.287275290800124,
+      "depth_found_ppm": 2966.5689515882686,
+      "sde": 17.485299043130787,
+      "recovered": true
+    },
+    {
+      "period_true": 8.061928396053784,
+      "depth_true_ppm": 690.9641077236984,
+      "period_found": 2.748360145113421,
+      "depth_found_ppm": 292.9485303212033,
+      "sde": 4.835331135462716,
+      "recovered": false
+    },
+    {
+      "period_true": 4.1451214291850285,
+      "depth_true_ppm": 426.58239879391914,
+      "period_found": 5.333522969705568,
+      "depth_found_ppm": 306.3771084883604,
+      "sde": 6.673239154679349,
+      "recovered": false
+    },
+    {
+      "period_true": 5.543157708223902,
+      "depth_true_ppm": 2671.0824914133514,
+      "period_found": 5.547747614468496,
+      "depth_found_ppm": 2532.3382282881757,
+      "sde": 16.738621511051022,
+      "recovered": true
+    },
+    {
+      "period_true": 3.998067044114189,
+      "depth_true_ppm": 2032.6106812141456,
+      "period_found": 4.002348044185909,
+      "depth_found_ppm": 1923.6576317758525,
+      "sde": 18.853738822616737,
+      "recovered": true
+    },
+    {
+      "period_true": 8.697351835794326,
+      "depth_true_ppm": 1040.6520649937902,
+      "period_found": 8.728034446642619,
+      "depth_found_ppm": 1066.211796926844,
+      "sde": 5.7426230591985865,
+      "recovered": true
+    },
+    {
+      "period_true": 6.926322117108155,
+      "depth_true_ppm": 2023.3893535685374,
+      "period_found": 9.316770186335402,
+      "depth_found_ppm": 1200.9809277137115,
+      "sde": 6.8146590164377425,
+      "recovered": false
+    },
+    {
+      "period_true": 3.937887847884669,
+      "depth_true_ppm": 2439.468769558008,
+      "period_found": 3.939903341038046,
+      "depth_found_ppm": 2552.6724885700064,
+      "sde": 19.3393686785632,
+      "recovered": true
+    },
+    {
+      "period_true": 8.822371503099554,
+      "depth_true_ppm": 422.56589774056226,
+      "period_found": 6.119451697127912,
+      "depth_found_ppm": 281.2637084103157,
+      "sde": 4.996985103125156,
+      "recovered": false
+    },
+    {
+      "period_true": 3.8957817585273338,
+      "depth_true_ppm": 562.7253602613063,
+      "period_found": 4.452095452926489,
+      "depth_found_ppm": 371.12719292076434,
+      "sde": 7.54203237867038,
+      "recovered": false
+    },
+    {
+      "period_true": 4.688482631416184,
+      "depth_true_ppm": 658.6460907390028,
+      "period_found": 4.693660429313461,
+      "depth_found_ppm": 607.1948458605674,
+      "sde": 8.3501886738974,
+      "recovered": true
+    },
+    {
+      "period_true": 8.641770706338484,
+      "depth_true_ppm": 1081.392539374623,
+      "period_found": 8.643540394145447,
+      "depth_found_ppm": 1269.6051730689314,
+      "sde": 14.790184812299614,
+      "recovered": true
+    },
+    {
+      "period_true": 2.3263154775921473,
+      "depth_true_ppm": 1641.9960352235842,
+      "period_found": 2.326374887558551,
+      "depth_found_ppm": 1583.5744808636912,
+      "sde": 23.67597884856849,
+      "recovered": true
+    },
+    {
+      "period_true": 8.270897601188636,
+      "depth_true_ppm": 784.3516570928288,
+      "period_found": 4.135421261579164,
+      "depth_found_ppm": 407.90757894994744,
+      "sde": 6.775003665106571,
+      "recovered": false
+    },
+    {
+      "period_true": 2.570804009690133,
+      "depth_true_ppm": 2375.5502369959813,
+      "period_found": 2.571134727459721,
+      "depth_found_ppm": 2130.409918935503,
+      "sde": 20.3821676873159,
+      "recovered": true
+    },
+    {
+      "period_true": 5.835282879554841,
+      "depth_true_ppm": 1547.480549913093,
+      "period_found": 5.847497271167921,
+      "depth_found_ppm": 1368.5452350413318,
+      "sde": 14.447926853829971,
+      "recovered": true
+    },
+    {
+      "period_true": 8.119948612585748,
+      "depth_true_ppm": 872.7313442331476,
+      "period_found": 8.113370835136307,
+      "depth_found_ppm": 752.9506092549587,
+      "sde": 10.613838700297013,
+      "recovered": true
+    },
+    {
+      "period_true": 8.954940337515586,
+      "depth_true_ppm": 2468.0969846191806,
+      "period_found": 8.959503046231042,
+      "depth_found_ppm": 2545.604978425625,
+      "sde": 14.725707011514576,
+      "recovered": true
+    },
+    {
+      "period_true": 3.6080705728939124,
+      "depth_true_ppm": 1293.752145397961,
+      "period_found": 3.608892310653457,
+      "depth_found_ppm": 1243.0110856466144,
+      "sde": 18.549221633052966,
+      "recovered": true
+    },
+    {
+      "period_true": 2.531067957127461,
+      "depth_true_ppm": 1854.035867028519,
+      "period_found": 2.5315601161142265,
+      "depth_found_ppm": 1690.8434684007852,
+      "sde": 21.72515728697865,
+      "recovered": true
+    },
+    {
+      "period_true": 6.236381644139214,
+      "depth_true_ppm": 1473.2619672635415,
+      "period_found": 6.232341698520819,
+      "depth_found_ppm": 1362.733581151252,
+      "sde": 13.216316721416867,
+      "recovered": true
+    },
+    {
+      "period_true": 3.5622691522753174,
+      "depth_true_ppm": 2638.8647184740794,
+      "period_found": 3.562606878206351,
+      "depth_found_ppm": 2391.355563252552,
+      "sde": 19.45703406848828,
+      "recovered": true
+    },
+    {
+      "period_true": 8.483940471508603,
+      "depth_true_ppm": 2663.939237666133,
+      "period_found": 5.649291955408237,
+      "depth_found_ppm": 1083.4003912121968,
+      "sde": 6.8590173325883494,
+      "recovered": false
+    },
+    {
+      "period_true": 4.241982184304893,
+      "depth_true_ppm": 1254.5756053766854,
+      "period_found": 4.2399231160608135,
+      "depth_found_ppm": 1108.2209593860734,
+      "sde": 17.0467891400251,
+      "recovered": true
+    },
+    {
+      "period_true": 2.4099195072756348,
+      "depth_true_ppm": 1459.0241689394531,
+      "period_found": 2.409793400379143,
+      "depth_found_ppm": 1357.0348770527362,
+      "sde": 21.495486850327886,
+      "recovered": true
+    },
+    {
+      "period_true": 1.6644498651610924,
+      "depth_true_ppm": 521.2785569496323,
+      "period_found": 1.6650755944319824,
+      "depth_found_ppm": 539.9167182102525,
+      "sde": 12.413822190936324,
+      "recovered": true
+    },
+    {
+      "period_true": 6.866205660752795,
+      "depth_true_ppm": 476.4094025916552,
+      "period_found": 4.108238387379479,
+      "depth_found_ppm": 298.49102321050225,
+      "sde": 5.083767562001475,
+      "recovered": false
+    },
+    {
+      "period_true": 4.777012316930648,
+      "depth_true_ppm": 2592.373584713309,
+      "period_found": 4.778896393526173,
+      "depth_found_ppm": 2409.8963985203036,
+      "sde": 19.415897646288997,
+      "recovered": true
+    },
+    {
+      "period_true": 2.696998946142467,
+      "depth_true_ppm": 1893.7626920312628,
+      "period_found": 2.6970655926352154,
+      "depth_found_ppm": 1723.6552643113482,
+      "sde": 20.185982124726518,
+      "recovered": true
+    },
+    {
+      "period_true": 6.9290968932909935,
+      "depth_true_ppm": 1763.868579785329,
+      "period_found": 6.938020351526322,
+      "depth_found_ppm": 1660.8026176520445,
+      "sde": 15.36872241984264,
+      "recovered": true
+    },
+    {
+      "period_true": 1.7538717741126264,
+      "depth_true_ppm": 488.8070551991678,
+      "period_found": 1.7526230925618624,
+      "depth_found_ppm": 486.51331594212974,
+      "sde": 10.578274204541948,
+      "recovered": true
+    },
+    {
+      "period_true": 2.5834238259708195,
+      "depth_true_ppm": 1812.4878672410373,
+      "period_found": 2.584424534803586,
+      "depth_found_ppm": 1822.8569990399176,
+      "sde": 20.464981558197664,
+      "recovered": true
+    },
+    {
+      "period_true": 3.4882867027435602,
+      "depth_true_ppm": 2917.652097067558,
+      "period_found": 3.4914575671523704,
+      "depth_found_ppm": 3025.64877451945,
+      "sde": 19.05360128029149,
+      "recovered": true
+    },
+    {
+      "period_true": 8.91798474517309,
+      "depth_true_ppm": 2985.5317118886555,
+      "period_found": 8.917954815695609,
+      "depth_found_ppm": 3031.1855659182374,
+      "sde": 12.182494060374268,
+      "recovered": true
+    }
+  ]
+}

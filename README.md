@@ -97,3 +97,10 @@ folder records exactly what existed on 26 December 2026:
 - 26 Dec 2026: Earth round three, real NOAA ONI 922 seasons.
   Persistence skill horizon 5 months by ACC 0.5, lead 6 ACC 0.3685.
   ENSO memory from its own index alone is about five months. No claim.
+- 26 Dec 2026: Computer science round three, structure-aware hybrid
+  SAT routing met its criterion on each family, margin partly timing
+  luck, stated plainly. Biology round three, real yeast out-of-fold
+  F1 0.2713 to 0.4082 with per-label logistic, still weak. GLTP
+  candidate downgraded. Astronomy round three, Hubble jackknife
+  stable 73.25 to 73.48, transit recovery falls to 42 of 60 under
+  stellar variability. No claims.

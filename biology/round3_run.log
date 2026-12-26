@@ -1,0 +1,28 @@
+labelled=217 train=154 test=63 labels=['ATPase', 'dehydrogenase', 'kinase', 'membrane', 'mitochondrial', 'nuclear', 'phosphatase', 'ribosomal', 'synthase', 'transcription', 'transferase', 'transporter']
+train label counts {'ATPase': 8, 'dehydrogenase': 10, 'kinase': 17, 'membrane': 11, 'mitochondrial': 31, 'nuclear': 7, 'phosphatase': 12, 'ribosomal': 11, 'synthase': 11, 'transcription': 14, 'transferase': 27, 'transporter': 15}
+test label counts {'ATPase': 2, 'dehydrogenase': 1, 'kinase': 4, 'membrane': 3, 'mitochondrial': 17, 'nuclear': 8, 'phosphatase': 3, 'ribosomal': 4, 'synthase': 2, 'transcription': 10, 'transferase': 8, 'transporter': 6}
+base_knn_k5: dim=420 test@0.30 F1=0.2167 macro=0.1428 | test sweep F1=0.2449 | trainCV F1=0.3256 | honest CV-tuned test F1=0.2733 P=0.2366 R=0.3235 macro=0.2075
+rich_knn_k5: dim=524 test@0.30 F1=0.4324 macro=0.3941 | test sweep F1=0.4324 | trainCV F1=0.292 | honest CV-tuned test F1=0.3441 P=0.2275 R=0.7059 macro=0.3388
+rich_knn_k5_standardised: dim=524 test@0.30 F1=0.3624 macro=0.2658 | test sweep F1=0.396 | trainCV F1=0.3567 | honest CV-tuned test F1=0.3204 P=0.2566 R=0.4265 macro=0.2765
+rich_knn_k10: dim=524 test@0.30 F1=0.3623 macro=0.2892 | test sweep F1=0.3959 | trainCV F1=0.2929 | honest CV-tuned test F1=0.3129 P=0.2035 R=0.6765 macro=0.3241
+logistic_base: dim=420 test@0.30 F1=0.3129 macro=0.2497 | test sweep F1=0.3284 | trainCV F1=0.41 | honest CV-tuned test F1=0.3204 P=0.2566 R=0.4265 macro=0.224
+logistic_rich: dim=524 test@0.30 F1=0.3699 macro=0.2914 | test sweep F1=0.3743 | trainCV F1=0.4338 | honest CV-tuned test F1=0.359 P=0.2756 R=0.5147 macro=0.27
+centroid_rich: dim=524 test@0.30 F1=0.165 macro=0.1582 | test sweep F1=0.1659 | trainCV F1=0.1737 | honest CV-tuned test F1=0.1655 P=0.0902 R=1.0 macro=0.1586
+ensemble sweep F1=0.3553
+ablation rich_no_scalars knn5 F1@0.30=0.2794 macro=0.167
+ablation rich_no_scalars logistic F1@0.30=0.3497 macro=0.2311
+ablation scalars_only knn5 F1@0.30=0.3946 macro=0.337
+ablation scalars_only logistic F1@0.30=0.2782 macro=0.2731
+ablation aac_dipep_freq knn5 F1@0.30=0.2256 macro=0.1475
+ablation aac_dipep_freq logistic F1@0.30=0.2987 macro=0.2496
+ablation aac_only knn5 F1@0.30=0.2714 macro=0.1814
+ablation aac_only logistic F1@0.30=0.2436 macro=0.2291
+ablation group_dipep_only knn5 F1@0.30=0.2302 macro=0.1764
+ablation group_dipep_only logistic F1@0.30=0.2887 macro=0.2507
+ablation termini_only knn5 F1@0.30=0.2411 macro=0.1198
+ablation termini_only logistic F1@0.30=0.2129 macro=0.1666
+4fold base_knn_k5 F1@0.30=0.2713 macro=0.1964 sweep=0.2726
+4fold rich_knn_k5 F1@0.30=0.332 macro=0.3008 sweep=0.332
+4fold rich_knn_k5_standardised F1@0.30=0.3748 macro=0.3026 sweep=0.3933
+4fold logistic_rich F1@0.30=0.4082 macro=0.3101 sweep=0.4158
+wrote results_round3.json
