@@ -66,3 +66,7 @@ folder records exactly what existed on 26 December 2026:
 - 26 Dec 2026: Four subjects added at Haseem direction, quantum
   physics, computer science, astronomy and cosmology, earth and
   climate. Eight active lanes. Shelf subjects listed in SUBJECTS.md.
+- 26 Dec 2026: Earth and climate first attack on real NOAA Mauna Loa
+  CO2, 825 months, 315.71 to 429.18 ppm. Persistence plus growth
+  forecast MAE 0.55 ppm at 1 and 12 months. Trivial baseline wins,
+  long-window linear trend fails by about 10 ppm. No claim.

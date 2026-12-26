@@ -1,0 +1,84 @@
+{
+  "data": {
+    "source": "NOAA Global Monitoring Laboratory Mauna Loa monthly CO2, via github.com/datasets/co2-ppm data/co2-mm-mlo.csv",
+    "rows": 825,
+    "first": "1958-03",
+    "last": "2026-11",
+    "first_ppm": 315.71,
+    "last_ppm": 429.18,
+    "annual_mean_1959": 315.9816666666667,
+    "annual_mean_latest_full_year": 427.34916666666663,
+    "latest_full_year": 2025
+  },
+  "decade_trends_ppm_per_year": {
+    "1960s": 0.8087,
+    "1970s": 1.2361,
+    "1980s": 1.606,
+    "1990s": 1.5757,
+    "2000s": 2.0393,
+    "2010s": 2.4286,
+    "2016_to_latest_full_year": 2.5213
+  },
+  "forecast_test": {
+    "horizon_1_months": {
+      "origins": 130,
+      "models": {
+        "seasonal_persistence": {
+          "mae_ppm": 2.5725,
+          "rmse_ppm": 2.6636,
+          "bias_ppm": -2.5725
+        },
+        "persistence_plus_growth": {
+          "mae_ppm": 0.5546,
+          "rmse_ppm": 0.7095,
+          "bias_ppm": -0.152
+        },
+        "linear_only": {
+          "mae_ppm": 9.7445,
+          "rmse_ppm": 10.0419,
+          "bias_ppm": -9.7445
+        },
+        "linear_seasonal": {
+          "mae_ppm": 9.7507,
+          "rmse_ppm": 9.8157,
+          "bias_ppm": -9.7507
+        },
+        "quad_seasonal": {
+          "mae_ppm": 1.0261,
+          "rmse_ppm": 1.1475,
+          "bias_ppm": -1.0135
+        }
+      }
+    },
+    "horizon_12_months": {
+      "origins": 119,
+      "models": {
+        "seasonal_persistence": {
+          "mae_ppm": 2.4888,
+          "rmse_ppm": 2.5722,
+          "bias_ppm": -2.4888
+        },
+        "persistence_plus_growth": {
+          "mae_ppm": 0.5433,
+          "rmse_ppm": 0.69,
+          "bias_ppm": -0.0743
+        },
+        "linear_only": {
+          "mae_ppm": 10.4348,
+          "rmse_ppm": 10.7041,
+          "bias_ppm": -10.4348
+        },
+        "linear_seasonal": {
+          "mae_ppm": 10.3887,
+          "rmse_ppm": 10.4485,
+          "bias_ppm": -10.3887
+        },
+        "quad_seasonal": {
+          "mae_ppm": 1.115,
+          "rmse_ppm": 1.233,
+          "bias_ppm": -1.1068
+        }
+      }
+    }
+  }
+}
