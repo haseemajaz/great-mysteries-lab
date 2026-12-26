@@ -116,3 +116,8 @@ folder records exactly what existed on 26 December 2026:
   least 5 graphs, depth 3 ratio 0.9052 and 0.9160, beat classical
   on 0 of 24. Structure helps about 1 point, not enough. Noise
   degrades gracefully, algorithm gap is binding. No advantage.
+- 26 Dec 2026: Mathematics round three, n=64 cubic graph with zero
+  4 and 8 cycles and only 29 sixteen-cycles, baseline mean 1,352.5.
+  No counterexample. OEIS odd 22-set proved k-swap locally optimal
+  for k=1 to 4 over all integers, a(22)=44 not proved. A counter
+  overflow bug was caught, discarded and rerun, recorded plainly.

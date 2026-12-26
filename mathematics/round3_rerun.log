@@ -1,0 +1,37 @@
+expand to n=60 split v=48 counts=(0, 3, 27)
+expand to n=62 split v=42 counts=(0, 6, 37)
+expand to n=64 split v=56 counts=(0, 9, 51)
+expand to n=66 split v=55 counts=(0, 12, 67)
+expand to n=68 split v=4 counts=(0, 15, 96)
+expand to n=70 split v=16 counts=(0, 18, 125)
+seed n=66 counts={'4': 0, '8': 12, '16': 67, '32': 338019}
+seed n=68 counts={'4': 0, '8': 15, '16': 96, '32': 340386}
+seed n=70 counts={'4': 0, '8': 18, '16': 125, '32': 352368}
+baseline n=66 {'4': {'mean': 2.4, 'min': 0, 'max': 4}, '8': {'mean': 14.5, 'min': 6, 'max': 21}, '16': {'mean': 1384.4, 'min': 1025, 'max': 1715}, '32': {'mean': 3933018.8, 'min': 2577067, 'max': 5395441}}
+baseline n=68 {'4': {'mean': 1.8, 'min': 0, 'max': 4}, '8': {'mean': 16.8, 'min': 11, 'max': 26}, '16': {'mean': 1378.4, 'min': 1144, 'max': 1655}, '32': {'mean': 4436154.4, 'min': 2675950, 'max': 5837978}}
+baseline n=70 {'4': {'mean': 1.9, 'min': 0, 'max': 5}, '8': {'mean': 16.1, 'min': 10, 'max': 21}, '16': {'mean': 1365.2, 'min': 945, 'max': 1600}, '32': {'mean': 4870247, 'min': 2696585, 'max': 6354060}}
+n=68 restart 0 done best_energy=744.33 best=(0,0,93,385959) archive=67 eval=9154
+n=68 restart 1 done best_energy=744.33 best=(0,0,93,385959) archive=80 eval=18352
+n=68 restart 2 done best_energy=694.69 best=(0,0,83,392440) archive=139 eval=27525
+n=68 restart 3 done best_energy=694.69 best=(0,0,83,392440) archive=168 eval=36693
+n=68 restart 4 done best_energy=694.69 best=(0,0,83,392440) archive=203 eval=45882
+n=68 restart 5 done best_energy=694.69 best=(0,0,83,392440) archive=203 eval=55058
+n=66 restart 0 done best_energy=589.63 best=(0,0,62,418663) archive=84 eval=9098
+n=66 restart 1 done best_energy=589.63 best=(0,0,62,418663) archive=105 eval=18222
+n=66 restart 2 done best_energy=589.63 best=(0,0,62,418663) archive=105 eval=27357
+n=66 restart 3 done best_energy=589.63 best=(0,0,62,418663) archive=105 eval=36566
+n=66 restart 4 done best_energy=589.63 best=(0,0,62,418663) archive=105 eval=45714
+n=66 restart 5 done best_energy=589.63 best=(0,0,62,418663) archive=105 eval=54866
+n=68 counts={'4': 0, '8': 0, '16': 83, '32': 392440} agree=True a32={'status': 'done', 'count': 392440, 'seconds': 74.9} cubic=True
+checkpointed results_round3.json with n=68
+n=66 counts={'4': 0, '8': 0, '16': 62, '32': 418663} agree=True a32={'status': 'done', 'count': 418663, 'seconds': 68.1} cubic=True
+checkpointed results_round3.json with n=66
+n=70 restart 0 done best_energy=732.12 best=(0,0,90,438899) archive=80 eval=9167
+n=70 restart 1 done best_energy=732.12 best=(0,0,90,438899) archive=85 eval=18399
+n=70 restart 2 done best_energy=732.12 best=(0,0,90,438899) archive=85 eval=27595
+n=70 restart 3 done best_energy=731.72 best=(0,0,90,430914) archive=129 eval=36709
+n=70 restart 4 done best_energy=731.72 best=(0,0,90,430914) archive=137 eval=45914
+n=70 restart 5 done best_energy=731.72 best=(0,0,90,430914) archive=137 eval=55075
+n=70 counts={'4': 0, '8': 0, '16': 90, '32': 430914} agree=True a32={'status': 'done', 'count': 430914, 'seconds': 49.9} cubic=True
+checkpointed results_round3.json with n=70
+wrote /home/hatch/workspace/great-mysteries-lab/mathematics/results_round3.json

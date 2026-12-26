@@ -1,0 +1,71 @@
+expand to n=60 split v=48 counts=(0, 3, 27)
+expand to n=62 split v=42 counts=(0, 6, 37)
+expand to n=64 split v=56 counts=(0, 9, 51)
+expand to n=66 split v=55 counts=(0, 12, 67)
+expand to n=68 split v=4 counts=(0, 15, 96)
+expand to n=70 split v=16 counts=(0, 18, 125)
+seed n=58 counts={'4': 0, '8': 0, '16': 37, '32': 242235}
+seed n=64 counts={'4': 0, '8': 9, '16': 51, '32': 316185}
+seed n=66 counts={'4': 0, '8': 12, '16': 67, '32': 338019}
+seed n=68 counts={'4': 0, '8': 15, '16': 96, '32': 340386}
+seed n=70 counts={'4': 0, '8': 18, '16': 125, '32': 352368}
+baseline n=58 {'4': {'mean': 2.4, 'min': 0, 'max': 5}, '8': {'mean': 16.3, 'min': 11, 'max': 21}, '16': {'mean': 1260.8, 'min': 1044, 'max': 1517}, '32': {'mean': 2143266.1, 'min': 1571341, 'max': 2637243}}
+baseline n=64 {'4': {'mean': 1.9, 'min': 0, 'max': 3}, '8': {'mean': 18.3, 'min': 13, 'max': 31}, '16': {'mean': 1352.5, 'min': 939, 'max': 1575}, '32': {'mean': 3529972.6, 'min': 2156629, 'max': 4507408}}
+baseline n=66 {'4': {'mean': 2.4, 'min': 0, 'max': 4}, '8': {'mean': 14.3, 'min': 6, 'max': 21}, '16': {'mean': 1247.4, 'min': 964, 'max': 1539}, '32': {'mean': 2357601.4, 'min': 1431749, 'max': 3186552}}
+baseline n=68 {'4': {'mean': 1.8, 'min': 0, 'max': 4}, '8': {'mean': 15.8, 'min': 10, 'max': 25}, '16': {'mean': 1083.0, 'min': 840, 'max': 1381}, '32': {'mean': 1554958.9, 'min': 782500, 'max': 2205836}}
+baseline n=70 {'4': {'mean': 1.9, 'min': 0, 'max': 5}, '8': {'mean': 15.6, 'min': 10, 'max': 20}, '16': {'mean': 1026.9, 'min': 626, 'max': 1245}, '32': {'mean': 1163785.1, 'min': 590170, 'max': 1575820}}
+n=58 restart 0 done best_energy=454.21 best=(0,0,37,242235) archive=98 eval=9040
+n=58 restart 1 done best_energy=454.21 best=(0,0,37,242235) archive=117 eval=18112
+n=58 restart 2 done best_energy=454.21 best=(0,0,37,242235) archive=117 eval=27073
+n=58 restart 3 done best_energy=454.21 best=(0,0,37,242235) archive=117 eval=36069
+n=58 restart 4 done best_energy=454.21 best=(0,0,37,242235) archive=129 eval=45083
+n=58 restart 5 done best_energy=454.21 best=(0,0,37,242235) archive=129 eval=54134
+n=58 counts={'4': 0, '8': 0, '16': 37, '32': 242235} agree=True a32={'status': 'done', 'count': 242235, 'seconds': 75.5} cubic=True
+checkpointed results_round3.json with n=58
+n=64 restart 0 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=9100
+n=64 restart 1 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=18179
+n=64 restart 2 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=27294
+n=64 restart 3 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=36396
+n=64 restart 4 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=45509
+n=64 restart 5 done best_energy=416.53 best=(0,0,29,269507) archive=54 eval=54632
+n=64 counts={'4': 0, '8': 0, '16': 29, '32': 269507} agree=True a32={'status': 'done', 'count': 269507, 'seconds': 108.3} cubic=True
+checkpointed results_round3.json with n=64
+n=68 restart 0 done best_energy=454.82 best=(0,0,39,157198) archive=96 eval=9129
+n=68 restart 1 done best_energy=427.12 best=(0,0,36,87571) archive=148 eval=18345
+n=68 restart 2 done best_energy=421.05 best=(0,0,35,83374) archive=213 eval=27515
+n=68 restart 3 done best_energy=421.05 best=(0,0,35,83374) archive=267 eval=36687
+n=68 restart 4 done best_energy=421.05 best=(0,0,35,83374) archive=310 eval=45809
+n=68 restart 5 done best_energy=368.04 best=(0,0,24,91387) archive=374 eval=54937
+n=66 restart 0 done best_energy=508.17 best=(0,0,49,183434) archive=103 eval=9118
+n=66 restart 1 done best_energy=508.17 best=(0,0,49,183434) archive=167 eval=18314
+n=66 restart 2 done best_energy=508.17 best=(0,0,49,183434) archive=203 eval=27435
+n=66 restart 3 done best_energy=508.17 best=(0,0,49,183434) archive=231 eval=36535
+n=66 restart 4 done best_energy=508.17 best=(0,0,49,183434) archive=231 eval=45680
+n=66 restart 5 done best_energy=508.17 best=(0,0,49,183434) archive=293 eval=54837
+n=68 counts={'4': 0, '8': 0, '16': 24, '32': 91387} agree=False a32={'status': 'done', 'count': 481393, 'seconds': 64.5} cubic=True
+checkpointed results_round3.json with n=68
+n=66 counts={'4': 0, '8': 0, '16': 49, '32': 183434} agree=False a32={'status': 'done', 'count': 491078, 'seconds': 69.2} cubic=True
+checkpointed results_round3.json with n=66
+n=70 restart 0 done best_energy=464.18 best=(0,0,44,76485) archive=82 eval=9139
+n=70 restart 1 done best_energy=214.78 best=(0,0,1,15685) archive=199 eval=18364
+n=70 restart 2 done best_energy=214.78 best=(0,0,1,15685) archive=253 eval=27563
+Traceback (most recent call last):
+  File "/home/hatch/workspace/great-mysteries-lab/mathematics/run_search_round3.py", line 192, in <module>
+    main()
+  File "/home/hatch/workspace/great-mysteries-lab/mathematics/run_search_round3.py", line 182, in main
+    n, rec = fut.result()
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/great-mysteries-lab/mathematics/run_search_round3.py", line 142, in run_size
+    raise RuntimeError(f"search3 failed n={n}: {proc.stderr[-2000:]}")
+RuntimeError: search3 failed n=70: n=70 restart 0 done best_energy=464.18 best=(0,0,44,76485) archive=82 eval=9139
+n=70 restart 1 done best_energy=214.78 best=(0,0,1,15685) archive=199 eval=18364
+n=70 restart 2 done best_energy=214.78 best=(0,0,1,15685) archive=253 eval=27563
+

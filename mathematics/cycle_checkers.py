@@ -86,10 +86,16 @@ def count_cycles_b(n, edges, length):
                     continue
                 stack.append((w, mask | (1 << w), depth + 1))
         for m, masks in by_end.items():
-            arr = np.array(masks, dtype=np.uint64)
-            common = np.uint64((1 << s) | (1 << m))
-            for i in range(len(arr)):
-                total += int(np.count_nonzero((arr[i + 1:] & arr[i]) == common))
+            # Split masks into low and high 64-bit halves so n > 64 works.
+            lo = np.array([x & ((1 << 64) - 1) for x in masks], dtype=np.uint64)
+            hi = np.array([x >> 64 for x in masks], dtype=np.uint64)
+            common = (1 << s) | (1 << m)
+            common_lo = np.uint64(common & ((1 << 64) - 1))
+            common_hi = np.uint64(common >> 64)
+            for i in range(len(lo)):
+                total += int(np.count_nonzero(
+                    ((lo[i + 1:] & lo[i]) == common_lo)
+                    & ((hi[i + 1:] & hi[i]) == common_hi)))
     return total
 
 
