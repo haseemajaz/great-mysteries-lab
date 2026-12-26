@@ -108,3 +108,7 @@ folder records exactly what existed on 26 December 2026:
   leave-three-additives-out split R2 0.5624 against published DFT
   model 0.576. Close, below, no improvement claimed. Hand-built
   fingerprints failed to improve extrapolation where it matters.
+- 26 Dec 2026: Physics round three, Floquet multipliers show the
+  unequal-mass figure-eight is unstable at delta 0.001, critical
+  delta estimated near 9.7e-05. QEC distance 9 logical rate 0.00500
+  at p=0.02. Consistency with literature, no claim.

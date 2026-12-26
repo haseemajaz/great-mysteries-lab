@@ -1,0 +1,58 @@
+{
+  "model": "phenomenological, R=d noisy rounds plus final perfect round, q=p, exact MILP matching, no Blossom library available",
+  "decoder_validation": {
+    "random_defect_sets_checked": 200,
+    "worst_weight_difference_milp_vs_branch_and_bound": 0
+  },
+  "toric_phenomenological_d9": [
+    {
+      "distance": 9,
+      "rounds": 9,
+      "physical_error_rate_p": 0.01,
+      "measurement_error_rate_q": 0.01,
+      "trials": 1000,
+      "logical_error_rate": 0.0,
+      "standard_error": 0.0,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 41.2,
+      "seconds_per_trial": 0.624
+    },
+    {
+      "distance": 9,
+      "rounds": 9,
+      "physical_error_rate_p": 0.02,
+      "measurement_error_rate_q": 0.02,
+      "trials": 1000,
+      "logical_error_rate": 0.005,
+      "standard_error": 0.0022304708023195463,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 79.4,
+      "seconds_per_trial": 0.355
+    },
+    {
+      "distance": 9,
+      "rounds": 9,
+      "physical_error_rate_p": 0.025,
+      "measurement_error_rate_q": 0.025,
+      "trials": 1000,
+      "logical_error_rate": 0.02,
+      "standard_error": 0.004427188724235731,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 96.7,
+      "seconds_per_trial": 0.377
+    },
+    {
+      "distance": 9,
+      "rounds": 9,
+      "physical_error_rate_p": 0.03,
+      "measurement_error_rate_q": 0.03,
+      "trials": 400,
+      "logical_error_rate": 0.0675,
+      "standard_error": 0.0125442965127583,
+      "greedy_fallback_fraction": 0.0,
+      "mean_defects_per_trial": 113.955,
+      "seconds_per_trial": 0.5585512357950211
+    }
+  ],
+  "assembly_note": "first run timed out at 1700 s during p=0.03 under shared CPU after completing p=0.01, 0.02, 0.025 rows (values from its printed output, standard errors recomputed from rate and trials); p=0.03 rerun separately with 400 trials, seed 31337"
+}
