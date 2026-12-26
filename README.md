@@ -121,3 +121,6 @@ folder records exactly what existed on 26 December 2026:
   No counterexample. OEIS odd 22-set proved k-swap locally optimal
   for k=1 to 4 over all integers, a(22)=44 not proved. A counter
   overflow bug was caught, discarded and rerun, recorded plainly.
+- 26 Dec 2026: Earth round four, SOI and trade wind predictors do
+  not extend ENSO skill past 5 months, lead 6 best ACC 0.4627.
+  Spring barrier measured, lead 6 ACC 0.0982 for Feb to Apr origins.

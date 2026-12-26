@@ -1,0 +1,490 @@
+{
+  "target": "NOAA ONI via datasets/el-nino-oni seasons.csv",
+  "predictors": "NOAA CPC SOI and central Pacific 850 hPa trade wind anomaly via hausfath/climate-dashboard enso_soi_trade_winds.csv, blob 4fd2c3350f2a2c8a3eeea21691fcf8a09d522865, NOAA public domain source data",
+  "oni_range": [
+    "1950-01",
+    "2026-10"
+  ],
+  "soi_range": [
+    "1951-01",
+    "2026-11"
+  ],
+  "trade_range": [
+    "1979-01",
+    "2026-11"
+  ],
+  "origins_from": "2000-01",
+  "protocol": "fixed monthly origins, direct OLS per lead, expanding training pairs with target at or before origin",
+  "leads": {
+    "1": {
+      "n": 321,
+      "persistence": {
+        "acc": 0.9715,
+        "mae": 0.159
+      },
+      "ar1": {
+        "acc": 0.9714,
+        "mae": 0.158
+      },
+      "ar_soi": {
+        "acc": 0.9723,
+        "mae": 0.1547
+      },
+      "ar_soi_trade": {
+        "acc": 0.9717,
+        "mae": 0.1551
+      },
+      "full": {
+        "acc": 0.9862,
+        "mae": 0.1106
+      }
+    },
+    "2": {
+      "n": 320,
+      "persistence": {
+        "acc": 0.8931,
+        "mae": 0.3043
+      },
+      "ar1": {
+        "acc": 0.8921,
+        "mae": 0.2983
+      },
+      "ar_soi": {
+        "acc": 0.895,
+        "mae": 0.2935
+      },
+      "ar_soi_trade": {
+        "acc": 0.8918,
+        "mae": 0.2971
+      },
+      "full": {
+        "acc": 0.9389,
+        "mae": 0.23
+      }
+    },
+    "3": {
+      "n": 319,
+      "persistence": {
+        "acc": 0.7786,
+        "mae": 0.4324
+      },
+      "ar1": {
+        "acc": 0.7755,
+        "mae": 0.4108
+      },
+      "ar_soi": {
+        "acc": 0.782,
+        "mae": 0.4068
+      },
+      "ar_soi_trade": {
+        "acc": 0.7732,
+        "mae": 0.4161
+      },
+      "full": {
+        "acc": 0.8567,
+        "mae": 0.3387
+      }
+    },
+    "4": {
+      "n": 318,
+      "persistence": {
+        "acc": 0.645,
+        "mae": 0.5405
+      },
+      "ar1": {
+        "acc": 0.6388,
+        "mae": 0.4967
+      },
+      "ar_soi": {
+        "acc": 0.6521,
+        "mae": 0.4918
+      },
+      "ar_soi_trade": {
+        "acc": 0.6343,
+        "mae": 0.5094
+      },
+      "full": {
+        "acc": 0.7462,
+        "mae": 0.4315
+      }
+    },
+    "5": {
+      "n": 317,
+      "persistence": {
+        "acc": 0.5046,
+        "mae": 0.6286
+      },
+      "ar1": {
+        "acc": 0.4946,
+        "mae": 0.5558
+      },
+      "ar_soi": {
+        "acc": 0.5153,
+        "mae": 0.5544
+      },
+      "ar_soi_trade": {
+        "acc": 0.4847,
+        "mae": 0.5779
+      },
+      "full": {
+        "acc": 0.6128,
+        "mae": 0.5136
+      }
+    },
+    "6": {
+      "n": 316,
+      "persistence": {
+        "acc": 0.3685,
+        "mae": 0.7026
+      },
+      "ar1": {
+        "acc": 0.3536,
+        "mae": 0.5906
+      },
+      "ar_soi": {
+        "acc": 0.3789,
+        "mae": 0.5959
+      },
+      "ar_soi_trade": {
+        "acc": 0.333,
+        "mae": 0.6229
+      },
+      "full": {
+        "acc": 0.4627,
+        "mae": 0.5812
+      }
+    },
+    "7": {
+      "n": 315,
+      "persistence": {
+        "acc": 0.2474,
+        "mae": 0.756
+      },
+      "ar1": {
+        "acc": 0.2241,
+        "mae": 0.6106
+      },
+      "ar_soi": {
+        "acc": 0.2487,
+        "mae": 0.6209
+      },
+      "ar_soi_trade": {
+        "acc": 0.1842,
+        "mae": 0.6518
+      },
+      "full": {
+        "acc": 0.3057,
+        "mae": 0.6241
+      }
+    },
+    "8": {
+      "n": 314,
+      "persistence": {
+        "acc": 0.146,
+        "mae": 0.795
+      },
+      "ar1": {
+        "acc": 0.1043,
+        "mae": 0.6218
+      },
+      "ar_soi": {
+        "acc": 0.1277,
+        "mae": 0.633
+      },
+      "ar_soi_trade": {
+        "acc": 0.0415,
+        "mae": 0.6625
+      },
+      "full": {
+        "acc": 0.1512,
+        "mae": 0.6539
+      }
+    },
+    "9": {
+      "n": 313,
+      "persistence": {
+        "acc": 0.0673,
+        "mae": 0.8203
+      },
+      "ar1": {
+        "acc": -0.0289,
+        "mae": 0.6296
+      },
+      "ar_soi": {
+        "acc": 0.0311,
+        "mae": 0.6358
+      },
+      "ar_soi_trade": {
+        "acc": -0.0833,
+        "mae": 0.6662
+      },
+      "full": {
+        "acc": 0.0128,
+        "mae": 0.6708
+      }
+    },
+    "10": {
+      "n": 312,
+      "persistence": {
+        "acc": 0.011,
+        "mae": 0.8462
+      },
+      "ar1": {
+        "acc": -0.4193,
+        "mae": 0.6344
+      },
+      "ar_soi": {
+        "acc": -0.026,
+        "mae": 0.6374
+      },
+      "ar_soi_trade": {
+        "acc": -0.172,
+        "mae": 0.6673
+      },
+      "full": {
+        "acc": -0.0971,
+        "mae": 0.6765
+      }
+    },
+    "11": {
+      "n": 311,
+      "persistence": {
+        "acc": -0.0237,
+        "mae": 0.87
+      },
+      "ar1": {
+        "acc": -0.1626,
+        "mae": 0.6362
+      },
+      "ar_soi": {
+        "acc": -0.0347,
+        "mae": 0.6393
+      },
+      "ar_soi_trade": {
+        "acc": -0.2097,
+        "mae": 0.6698
+      },
+      "full": {
+        "acc": -0.1578,
+        "mae": 0.6754
+      }
+    },
+    "12": {
+      "n": 310,
+      "persistence": {
+        "acc": -0.0414,
+        "mae": 0.8884
+      },
+      "ar1": {
+        "acc": -0.0606,
+        "mae": 0.6381
+      },
+      "ar_soi": {
+        "acc": -0.0129,
+        "mae": 0.6413
+      },
+      "ar_soi_trade": {
+        "acc": -0.1971,
+        "mae": 0.6703
+      },
+      "full": {
+        "acc": -0.1609,
+        "mae": 0.6755
+      }
+    }
+  },
+  "spring_barrier_split": {
+    "6": {
+      "spring_origins_feb_apr": {
+        "n": 81,
+        "persistence": {
+          "acc": 0.0982,
+          "mae": 0.8704
+        },
+        "ar1": {
+          "acc": 0.0808,
+          "mae": 0.7111
+        },
+        "ar_soi": {
+          "acc": 0.1599,
+          "mae": 0.7074
+        },
+        "ar_soi_trade": {
+          "acc": 0.0792,
+          "mae": 0.75
+        },
+        "full": {
+          "acc": 0.3866,
+          "mae": 0.654
+        }
+      },
+      "other_origins": {
+        "n": 235,
+        "persistence": {
+          "acc": 0.4676,
+          "mae": 0.6447
+        },
+        "ar1": {
+          "acc": 0.4553,
+          "mae": 0.549
+        },
+        "ar_soi": {
+          "acc": 0.4512,
+          "mae": 0.5575
+        },
+        "ar_soi_trade": {
+          "acc": 0.415,
+          "mae": 0.5791
+        },
+        "full": {
+          "acc": 0.4977,
+          "mae": 0.5561
+        }
+      }
+    },
+    "7": {
+      "spring_origins_feb_apr": {
+        "n": 80,
+        "persistence": {
+          "acc": 0.0686,
+          "mae": 0.94
+        },
+        "ar1": {
+          "acc": 0.0404,
+          "mae": 0.7953
+        },
+        "ar_soi": {
+          "acc": 0.1154,
+          "mae": 0.8047
+        },
+        "ar_soi_trade": {
+          "acc": 0.008,
+          "mae": 0.8432
+        },
+        "full": {
+          "acc": 0.2553,
+          "mae": 0.7814
+        }
+      },
+      "other_origins": {
+        "n": 235,
+        "persistence": {
+          "acc": 0.3254,
+          "mae": 0.6933
+        },
+        "ar1": {
+          "acc": 0.3053,
+          "mae": 0.5477
+        },
+        "ar_soi": {
+          "acc": 0.3038,
+          "mae": 0.5584
+        },
+        "ar_soi_trade": {
+          "acc": 0.2506,
+          "mae": 0.5867
+        },
+        "full": {
+          "acc": 0.3372,
+          "mae": 0.5706
+        }
+      }
+    },
+    "8": {
+      "spring_origins_feb_apr": {
+        "n": 79,
+        "persistence": {
+          "acc": 0.0599,
+          "mae": 0.977
+        },
+        "ar1": {
+          "acc": 0.0071,
+          "mae": 0.8662
+        },
+        "ar_soi": {
+          "acc": 0.0735,
+          "mae": 0.8847
+        },
+        "ar_soi_trade": {
+          "acc": -0.0661,
+          "mae": 0.9146
+        },
+        "full": {
+          "acc": 0.14,
+          "mae": 0.8806
+        }
+      },
+      "other_origins": {
+        "n": 235,
+        "persistence": {
+          "acc": 0.1886,
+          "mae": 0.7339
+        },
+        "ar1": {
+          "acc": 0.152,
+          "mae": 0.5396
+        },
+        "ar_soi": {
+          "acc": 0.1574,
+          "mae": 0.5483
+        },
+        "ar_soi_trade": {
+          "acc": 0.0847,
+          "mae": 0.5778
+        },
+        "full": {
+          "acc": 0.1646,
+          "mae": 0.5777
+        }
+      }
+    },
+    "9": {
+      "spring_origins_feb_apr": {
+        "n": 78,
+        "persistence": {
+          "acc": 0.0776,
+          "mae": 0.9495
+        },
+        "ar1": {
+          "acc": -0.0458,
+          "mae": 0.8729
+        },
+        "ar_soi": {
+          "acc": 0.0677,
+          "mae": 0.8931
+        },
+        "ar_soi_trade": {
+          "acc": -0.0954,
+          "mae": 0.9245
+        },
+        "full": {
+          "acc": 0.0635,
+          "mae": 0.9133
+        }
+      },
+      "other_origins": {
+        "n": 235,
+        "persistence": {
+          "acc": 0.0642,
+          "mae": 0.7774
+        },
+        "ar1": {
+          "acc": -0.022,
+          "mae": 0.5489
+        },
+        "ar_soi": {
+          "acc": 0.0229,
+          "mae": 0.5503
+        },
+        "ar_soi_trade": {
+          "acc": -0.0752,
+          "mae": 0.5805
+        },
+        "full": {
+          "acc": -0.0053,
+          "mae": 0.5904
+        }
+      }
+    }
+  }
+}
