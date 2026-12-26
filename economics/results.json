@@ -1,0 +1,187 @@
+{
+  "data": {
+    "cpi_months": 1366,
+    "cpi_range": [
+      "1913-01",
+      "2026-11"
+    ],
+    "unemp_years": [
+      1941,
+      2024
+    ],
+    "n_annual": 84,
+    "gdp_quarters": 319,
+    "latest_yoy_inflation": [
+      "2026-11",
+      3.677
+    ],
+    "latest_unemp": [
+      2024,
+      4.0
+    ]
+  },
+  "phillips": {
+    "1948-1969": {
+      "n": 22,
+      "slope": -1.005,
+      "slope_se": 0.3819,
+      "t": -2.63,
+      "r2": 0.2572,
+      "corr": -0.5072,
+      "accel_slope": -0.3587,
+      "accel_t": -0.58,
+      "accel_r2": 0.0165,
+      "mean_infl": 2.307,
+      "mean_u": 4.664
+    },
+    "1970-1989": {
+      "n": 20,
+      "slope": -0.0277,
+      "slope_se": 0.5322,
+      "t": -0.05,
+      "r2": 0.0002,
+      "corr": -0.0123,
+      "accel_slope": -1.1773,
+      "accel_t": -3.88,
+      "accel_r2": 0.4548,
+      "mean_infl": 6.323,
+      "mean_u": 6.74
+    },
+    "1990-2019": {
+      "n": 30,
+      "slope": -0.129,
+      "slope_se": 0.1322,
+      "t": -0.98,
+      "r2": 0.0328,
+      "corr": -0.1812,
+      "accel_slope": -0.1475,
+      "accel_t": -1.08,
+      "accel_r2": 0.0399,
+      "mean_infl": 2.448,
+      "mean_u": 5.843
+    },
+    "2020-2024": {
+      "n": 5,
+      "slope": -0.8913,
+      "slope_se": 0.5552,
+      "t": -1.61,
+      "r2": 0.4621,
+      "corr": -0.6798,
+      "accel_slope": 0.0903,
+      "accel_t": 0.1,
+      "accel_r2": 0.003,
+      "mean_infl": 4.2,
+      "mean_u": 4.92
+    },
+    "1948-2024": {
+      "n": 77,
+      "slope": 0.1339,
+      "slope_se": 0.1965,
+      "t": 0.68,
+      "r2": 0.0061,
+      "corr": 0.0784,
+      "accel_slope": -0.2823,
+      "accel_t": -1.75,
+      "accel_r2": 0.039,
+      "mean_infl": 3.528,
+      "mean_u": 5.679
+    },
+    "1990-2024": {
+      "n": 35,
+      "slope": -0.3201,
+      "slope_se": 0.1476,
+      "t": -2.17,
+      "r2": 0.1247,
+      "corr": -0.3532,
+      "accel_slope": -0.118,
+      "accel_t": -0.73,
+      "accel_r2": 0.016,
+      "mean_infl": 2.698,
+      "mean_u": 5.711
+    }
+  },
+  "forecast_annual_inflation": {
+    "h1": {
+      "persistence": 1.1134,
+      "expanding_mean": 1.2603,
+      "ar1": 0.9421,
+      "ar1_plus_u": 1.071,
+      "n_origins": 34
+    },
+    "h2": {
+      "persistence": 1.4688,
+      "expanding_mean": 1.2885,
+      "ar1": 1.242,
+      "ar1_plus_u": 1.6178,
+      "n_origins": 33
+    },
+    "h3": {
+      "persistence": 1.3519,
+      "expanding_mean": 1.3201,
+      "ar1": 1.2598,
+      "ar1_plus_u": 1.5398,
+      "n_origins": 32
+    }
+  },
+  "forecast_annual_unemployment": {
+    "h1": {
+      "persistence": 0.8371,
+      "expanding_mean": 1.3124,
+      "ar1": 0.7811,
+      "ar1_plus_u": null,
+      "n_origins": 35
+    },
+    "h2": {
+      "persistence": 1.4265,
+      "expanding_mean": 1.3241,
+      "ar1": 1.188,
+      "ar1_plus_u": null,
+      "n_origins": 34
+    },
+    "h3": {
+      "persistence": 1.7697,
+      "expanding_mean": 1.3098,
+      "ar1": 1.3163,
+      "ar1_plus_u": null,
+      "n_origins": 33
+    }
+  },
+  "forecast_monthly_yoy_inflation": {
+    "h1": {
+      "persistence": 0.3252,
+      "expanding_mean": 1.4529,
+      "ar1": 0.3228,
+      "n_origins": 320
+    },
+    "h6": {
+      "persistence": 1.0235,
+      "expanding_mean": 1.4767,
+      "ar1": 0.9601,
+      "n_origins": 315
+    },
+    "h12": {
+      "persistence": 1.559,
+      "expanding_mean": 1.5089,
+      "ar1": 1.3111,
+      "n_origins": 309
+    }
+  },
+  "forecast_gdp_growth": {
+    "h1": {
+      "persistence": 2.876,
+      "expanding_mean": 2.1984,
+      "ar1": 2.1754,
+      "n_origins": 146
+    },
+    "h4": {
+      "persistence": 3.2867,
+      "expanding_mean": 2.1614,
+      "ar1": 2.1858,
+      "n_origins": 143
+    }
+  },
+  "gdp_latest": [
+    "2026-07",
+    4.3
+  ]
+}
