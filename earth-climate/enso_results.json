@@ -1,0 +1,191 @@
+{
+  "series": "NOAA ONI via datasets/el-nino-oni seasons.csv",
+  "rows": 922,
+  "range": [
+    "1950-01",
+    "2026-10"
+  ],
+  "origins_from": "2000-01",
+  "leads": {
+    "1": {
+      "n": 321,
+      "persistence": {
+        "acc": 0.9715,
+        "mae": 0.159
+      },
+      "climatology": {
+        "acc": -0.2871,
+        "mae": 0.6337
+      },
+      "ar1_direct": {
+        "acc": 0.9714,
+        "mae": 0.158
+      }
+    },
+    "2": {
+      "n": 320,
+      "persistence": {
+        "acc": 0.8931,
+        "mae": 0.3043
+      },
+      "climatology": {
+        "acc": -0.2818,
+        "mae": 0.6317
+      },
+      "ar1_direct": {
+        "acc": 0.8921,
+        "mae": 0.2983
+      }
+    },
+    "3": {
+      "n": 319,
+      "persistence": {
+        "acc": 0.7786,
+        "mae": 0.4324
+      },
+      "climatology": {
+        "acc": -0.2787,
+        "mae": 0.6305
+      },
+      "ar1_direct": {
+        "acc": 0.7755,
+        "mae": 0.4108
+      }
+    },
+    "4": {
+      "n": 318,
+      "persistence": {
+        "acc": 0.645,
+        "mae": 0.5405
+      },
+      "climatology": {
+        "acc": -0.2764,
+        "mae": 0.6298
+      },
+      "ar1_direct": {
+        "acc": 0.6388,
+        "mae": 0.4967
+      }
+    },
+    "5": {
+      "n": 317,
+      "persistence": {
+        "acc": 0.5046,
+        "mae": 0.6286
+      },
+      "climatology": {
+        "acc": -0.2759,
+        "mae": 0.6296
+      },
+      "ar1_direct": {
+        "acc": 0.4946,
+        "mae": 0.5558
+      }
+    },
+    "6": {
+      "n": 316,
+      "persistence": {
+        "acc": 0.3685,
+        "mae": 0.7026
+      },
+      "climatology": {
+        "acc": -0.2757,
+        "mae": 0.6296
+      },
+      "ar1_direct": {
+        "acc": 0.3537,
+        "mae": 0.5906
+      }
+    },
+    "7": {
+      "n": 315,
+      "persistence": {
+        "acc": 0.2474,
+        "mae": 0.756
+      },
+      "climatology": {
+        "acc": -0.2753,
+        "mae": 0.63
+      },
+      "ar1_direct": {
+        "acc": 0.2244,
+        "mae": 0.6107
+      }
+    },
+    "8": {
+      "n": 314,
+      "persistence": {
+        "acc": 0.146,
+        "mae": 0.795
+      },
+      "climatology": {
+        "acc": -0.2746,
+        "mae": 0.6307
+      },
+      "ar1_direct": {
+        "acc": 0.1055,
+        "mae": 0.6216
+      }
+    },
+    "9": {
+      "n": 313,
+      "persistence": {
+        "acc": 0.0673,
+        "mae": 0.8203
+      },
+      "climatology": {
+        "acc": -0.2734,
+        "mae": 0.6313
+      },
+      "ar1_direct": {
+        "acc": -0.0228,
+        "mae": 0.6292
+      }
+    },
+    "10": {
+      "n": 312,
+      "persistence": {
+        "acc": 0.011,
+        "mae": 0.8462
+      },
+      "climatology": {
+        "acc": -0.2713,
+        "mae": 0.6315
+      },
+      "ar1_direct": {
+        "acc": -0.3639,
+        "mae": 0.6338
+      }
+    },
+    "11": {
+      "n": 311,
+      "persistence": {
+        "acc": -0.0237,
+        "mae": 0.87
+      },
+      "climatology": {
+        "acc": -0.2684,
+        "mae": 0.6309
+      },
+      "ar1_direct": {
+        "acc": -0.1785,
+        "mae": 0.6357
+      }
+    },
+    "12": {
+      "n": 310,
+      "persistence": {
+        "acc": -0.0414,
+        "mae": 0.8884
+      },
+      "climatology": {
+        "acc": -0.2655,
+        "mae": 0.6303
+      },
+      "ar1_direct": {
+        "acc": -0.0634,
+        "mae": 0.6376
+      }
+    }
+  }
+}

@@ -94,3 +94,6 @@ folder records exactly what existed on 26 December 2026:
   Noisy QEC curves cross near p=0.03, matching the literature
   threshold near 3.3 percent. Exact matching beat greedy 31x at
   d7 p=0.02. No claim.
+- 26 Dec 2026: Earth round three, real NOAA ONI 922 seasons.
+  Persistence skill horizon 5 months by ACC 0.5, lead 6 ACC 0.3685.
+  ENSO memory from its own index alone is about five months. No claim.
