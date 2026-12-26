@@ -54,3 +54,8 @@ folder records exactly what existed on 26 December 2026:
   3,955 reactions rebuilt from doylelab/rxnpredict plate files.
   Random split R2 0.8643, leave-one-additive-out R2 0.6137.
   Extrapolation gap confirmed in our own numbers. No claim.
+- 26 Dec 2026: Biology round two on 500 real reviewed yeast proteins.
+  Cluster split micro F1 0.2167 against synthetic round one 0.9153.
+  Real is far harder, stated plainly. Tardigrade candidates ranked,
+  one GLTP-like lipid transfer hypothesis with killer experiment.
+  No claim.

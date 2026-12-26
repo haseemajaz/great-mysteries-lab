@@ -1,0 +1,356 @@
+{
+  "input": "real_yeast_proteins.tsv",
+  "rows_total": 500,
+  "rows_labelled": 217,
+  "rows_unlabelled": 283,
+  "reviewed_rows": 500,
+  "train_size": 168,
+  "test_size": 49,
+  "split_mode": "hash",
+  "split_note": "deterministic hash split by accession, leakage possible",
+  "k": 5,
+  "labels": [
+    "ATPase",
+    "dehydrogenase",
+    "kinase",
+    "membrane",
+    "mitochondrial",
+    "nuclear",
+    "phosphatase",
+    "ribosomal",
+    "synthase",
+    "transcription",
+    "transferase",
+    "transporter"
+  ],
+  "label_counts": {
+    "mitochondrial": 48,
+    "synthase": 13,
+    "transcription": 24,
+    "nuclear": 15,
+    "membrane": 14,
+    "dehydrogenase": 11,
+    "phosphatase": 15,
+    "kinase": 21,
+    "transferase": 35,
+    "transporter": 21,
+    "ribosomal": 15,
+    "ATPase": 10
+  },
+  "metrics_at_threshold": {
+    "threshold": 0.3,
+    "micro_precision": 0.2245,
+    "micro_recall": 0.2,
+    "micro_f1": 0.2115,
+    "macro_f1": 0.1779,
+    "per_label": {
+      "ATPase": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "dehydrogenase": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "kinase": {
+        "tp": 1,
+        "fp": 9,
+        "fn": 3,
+        "precision": 0.1,
+        "recall": 0.25,
+        "f1": 0.1429
+      },
+      "membrane": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "mitochondrial": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.3,
+        "f1": 0.4615
+      },
+      "nuclear": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 3,
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.2222
+      },
+      "phosphatase": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ribosomal": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "synthase": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "transcription": {
+        "tp": 3,
+        "fp": 8,
+        "fn": 2,
+        "precision": 0.2727,
+        "recall": 0.6,
+        "f1": 0.375
+      },
+      "transferase": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "transporter": {
+        "tp": 1,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.0714,
+        "recall": 1.0,
+        "f1": 0.1333
+      }
+    }
+  },
+  "fmax_sweep_best": {
+    "threshold": 0.2,
+    "micro_precision": 0.22,
+    "micro_recall": 0.4,
+    "micro_f1": 0.2839,
+    "macro_f1": 0.2666
+  },
+  "predictions_sample": [
+    {
+      "accession": "Q12511",
+      "true": [
+        "mitochondrial",
+        "dehydrogenase",
+        "phosphatase"
+      ],
+      "scores": {
+        "ATPase": 0.19927438765389824,
+        "dehydrogenase": 0.0,
+        "kinase": 0.1988452132815021,
+        "membrane": 0.0,
+        "mitochondrial": 0.20081901228194887,
+        "nuclear": 0.0,
+        "phosphatase": 0.20116079860442146,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.19990058817822928,
+        "transferase": 0.0,
+        "transporter": 0.20081901228194887
+      }
+    },
+    {
+      "accession": "P33302",
+      "true": [
+        "transporter"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.0,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.0,
+        "phosphatase": 0.0,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.0,
+        "transferase": 0.0,
+        "transporter": 1.0
+      }
+    },
+    {
+      "accession": "P53896",
+      "true": [
+        "transferase"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.20139189073874092,
+        "membrane": 0.0,
+        "mitochondrial": 0.1998609967674745,
+        "nuclear": 0.0,
+        "phosphatase": 0.0,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.19917378299276703,
+        "transferase": 0.1994192096306129,
+        "transporter": 0.20015411987040474
+      }
+    },
+    {
+      "accession": "P27801",
+      "true": [
+        "membrane"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.19986729382770388,
+        "membrane": 0.0,
+        "mitochondrial": 0.20066293009967226,
+        "nuclear": 0.20050977132117287,
+        "phosphatase": 0.0,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.39896000475145105,
+        "transferase": 0.0,
+        "transporter": 0.0
+      }
+    },
+    {
+      "accession": "P33330",
+      "true": [
+        "transferase"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.40149746682204385,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.0,
+        "phosphatase": 0.0,
+        "ribosomal": 0.1990830912672583,
+        "synthase": 0.0,
+        "transcription": 0.0,
+        "transferase": 0.0,
+        "transporter": 0.39941944191069784
+      }
+    },
+    {
+      "accession": "P38931",
+      "true": [
+        "transcription"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.19994406709687823,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.0,
+        "phosphatase": 0.40009314665426254,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.3999627862488593,
+        "transferase": 0.0,
+        "transporter": 0.0
+      }
+    },
+    {
+      "accession": "P31412",
+      "true": [
+        "ATPase"
+      ],
+      "scores": {
+        "ATPase": 0.20214400106615799,
+        "dehydrogenase": 0.0,
+        "kinase": 0.20162866009729696,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.0,
+        "phosphatase": 0.1991546603396778,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.19878567647442766,
+        "transferase": 0.0,
+        "transporter": 0.19828700202243965
+      }
+    },
+    {
+      "accession": "P32610",
+      "true": [
+        "ATPase"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.20097093529305124,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.2005945337703835,
+        "phosphatase": 0.0,
+        "ribosomal": 0.20290944233809052,
+        "synthase": 0.0,
+        "transcription": 0.19759252373505298,
+        "transferase": 0.0,
+        "transporter": 0.19793256486342176
+      }
+    },
+    {
+      "accession": "Q08179",
+      "true": [
+        "mitochondrial"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.0,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.0,
+        "phosphatase": 0.3979664863735486,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.3994365981787237,
+        "transferase": 0.2025969154477278,
+        "transporter": 0.0
+      }
+    },
+    {
+      "accession": "P33308",
+      "true": [
+        "transcription"
+      ],
+      "scores": {
+        "ATPase": 0.0,
+        "dehydrogenase": 0.0,
+        "kinase": 0.19867273652113343,
+        "membrane": 0.0,
+        "mitochondrial": 0.0,
+        "nuclear": 0.19861433181583374,
+        "phosphatase": 0.0,
+        "ribosomal": 0.0,
+        "synthase": 0.0,
+        "transcription": 0.6027129316630327,
+        "transferase": 0.0,
+        "transporter": 0.0
+      }
+    }
+  ]
+}
