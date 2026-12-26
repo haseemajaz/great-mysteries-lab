@@ -1,0 +1,286 @@
+{
+  "noise": "independent bit flips, perfect syndrome measurement",
+  "repetition_code": [
+    {
+      "distance": 3,
+      "physical_error_rate": 0.01,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0003,
+      "logical_error_rate_exact": 0.00029800000000000003,
+      "abs_difference": 1.99999999999994e-06
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.05,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0075,
+      "logical_error_rate_exact": 0.007250000000000001,
+      "abs_difference": 0.0002499999999999985
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.1,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.027625,
+      "logical_error_rate_exact": 0.028000000000000008,
+      "abs_difference": 0.00037500000000000727
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.2,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.103125,
+      "logical_error_rate_exact": 0.10400000000000004,
+      "abs_difference": 0.0008750000000000424
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.01,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0,
+      "logical_error_rate_exact": 9.850600000000002e-06,
+      "abs_difference": 9.850600000000002e-06
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.05,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.000925,
+      "logical_error_rate_exact": 0.0011581250000000003,
+      "abs_difference": 0.00023312500000000026
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.1,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.008625,
+      "logical_error_rate_exact": 0.008560000000000002,
+      "abs_difference": 6.499999999999909e-05
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.2,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.059575,
+      "logical_error_rate_exact": 0.05792000000000003,
+      "abs_difference": 0.001654999999999976
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.01,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0,
+      "logical_error_rate_exact": 3.416698e-07,
+      "abs_difference": 3.416698e-07
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.05,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.000125,
+      "logical_error_rate_exact": 0.000193578125,
+      "abs_difference": 6.857812500000001e-05
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.1,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.002725,
+      "logical_error_rate_exact": 0.002728000000000001,
+      "abs_difference": 3.000000000000832e-06
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.2,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.033675,
+      "logical_error_rate_exact": 0.03334400000000001,
+      "abs_difference": 0.0003309999999999841
+    },
+    {
+      "distance": 9,
+      "physical_error_rate": 0.01,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0,
+      "logical_error_rate_exact": 1.2185368570000002e-08,
+      "abs_difference": 1.2185368570000002e-08
+    },
+    {
+      "distance": 9,
+      "physical_error_rate": 0.05,
+      "trials": 40000,
+      "logical_error_rate_mc": 7.5e-05,
+      "logical_error_rate_exact": 3.322220703125e-05,
+      "abs_difference": 4.177779296874999e-05
+    },
+    {
+      "distance": 9,
+      "physical_error_rate": 0.1,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.000925,
+      "logical_error_rate_exact": 0.0008909200000000002,
+      "abs_difference": 3.407999999999981e-05
+    },
+    {
+      "distance": 9,
+      "physical_error_rate": 0.2,
+      "trials": 40000,
+      "logical_error_rate_mc": 0.0187,
+      "logical_error_rate_exact": 0.01958144000000001,
+      "abs_difference": 0.0008814400000000076
+    }
+  ],
+  "toric_code": [
+    {
+      "distance": 3,
+      "physical_error_rate": 0.01,
+      "trials": 6000,
+      "logical_error_rate": 0.0,
+      "standard_error": 0.0,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.03,
+      "trials": 6000,
+      "logical_error_rate": 0.023833333333333335,
+      "standard_error": 0.0019691497977365577,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.05,
+      "trials": 6000,
+      "logical_error_rate": 0.058333333333333334,
+      "standard_error": 0.003025738354946209,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.08,
+      "trials": 6000,
+      "logical_error_rate": 0.14483333333333334,
+      "standard_error": 0.00454343186898936,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.1,
+      "trials": 6000,
+      "logical_error_rate": 0.22766666666666666,
+      "standard_error": 0.0054134794041595154,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 3,
+      "physical_error_rate": 0.12,
+      "trials": 6000,
+      "logical_error_rate": 0.3005,
+      "standard_error": 0.0059188927737091725,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.01,
+      "trials": 6000,
+      "logical_error_rate": 0.0,
+      "standard_error": 0.0,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.03,
+      "trials": 6000,
+      "logical_error_rate": 0.0045,
+      "standard_error": 0.0008640746495529191,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.05,
+      "trials": 6000,
+      "logical_error_rate": 0.03666666666666667,
+      "standard_error": 0.0024263217093034133,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.08,
+      "trials": 6000,
+      "logical_error_rate": 0.137,
+      "standard_error": 0.0044390501987099295,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.1,
+      "trials": 6000,
+      "logical_error_rate": 0.22616666666666665,
+      "standard_error": 0.005400853413359096,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 5,
+      "physical_error_rate": 0.12,
+      "trials": 6000,
+      "logical_error_rate": 0.3355,
+      "standard_error": 0.0060956234299700636,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.01,
+      "trials": 3000,
+      "logical_error_rate": 0.0,
+      "standard_error": 0.0,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.03,
+      "trials": 3000,
+      "logical_error_rate": 0.0016666666666666668,
+      "standard_error": 0.0007447346034861208,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.05,
+      "trials": 3000,
+      "logical_error_rate": 0.018666666666666668,
+      "standard_error": 0.00247104716144271,
+      "greedy_fallback_fraction": 0.0
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.08,
+      "trials": 3000,
+      "logical_error_rate": 0.11,
+      "standard_error": 0.005712559263004046,
+      "greedy_fallback_fraction": 0.003
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.1,
+      "trials": 3000,
+      "logical_error_rate": 0.231,
+      "standard_error": 0.00769499837556838,
+      "greedy_fallback_fraction": 0.012
+    },
+    {
+      "distance": 7,
+      "physical_error_rate": 0.12,
+      "trials": 3000,
+      "logical_error_rate": 0.37433333333333335,
+      "standard_error": 0.008835683125616054,
+      "greedy_fallback_fraction": 0.047
+    }
+  ],
+  "independent_checks": {
+    "repetition_analytic_vs_mc_max_abs_difference": 0.001654999999999976,
+    "toric_d3_p0.05_exact_enumeration": 0.06127472286561048,
+    "toric_d3_p0.05_mc": 0.058333333333333334,
+    "toric_d3_p0.05_mc_standard_error": 0.003025738354946209,
+    "toric_check_within_3_standard_errors": true
+  }
+}

@@ -1,0 +1,21 @@
+field,problem,attack,verification,first_dent,status
+mathematics,Erdos-Gyarfas power-of-two cycles,counterexample search and bounds,independent cycle checker,better lower bound or candidate graph,active
+mathematics,OEIS open conjectures,Lean formalisation,Lean kernel,one proved conjecture,active
+mathematics,Erdos problems remaining,formal proof search,Lean kernel,one resolved problem,queued
+mathematics,Packing and kissing records,evolutionary search,exact geometry check,new lower bound,queued
+mathematics,Ulam sequence density,computation and spectral analysis,reproduction,new term range or structure,queued
+mathematics,P versus NP,theory reading only,peer review,none expected soon,shelf
+mathematics,Hodge conjecture,theory reading only,peer review,none expected soon,shelf
+physics,Three-body periodic orbits,numerical continuation,stability checker,new or classified family,active
+physics,Quantum error correction decoders,benchmark simulation,held-out noise model,better decoder threshold,active
+physics,Yang-Mills mass gap,theory reading only,peer review,none expected soon,shelf
+physics,Dark matter small-scale problems,public data model comparison,reproduction,sharper model ranking,shelf
+physics,Hubble tension systematics,meta-analysis,reproduction,systematics budget,shelf
+chemistry,Reaction yield prediction,public benchmark,prospective test,beat expert baseline,active
+chemistry,Synthesizable materials screening,synthesizability filters,lab or literature outcome,better makeable ranking,active
+chemistry,DFT chemical accuracy,benchmark audit,held-out reference data,error map,shelf
+chemistry,Perovskite stability,degradation data model,held-out devices,stability predictor,shelf
+chemistry,Prebiotic nucleotide routes,literature gap map,expert review,testable route,shelf
+biology,Dark proteome function,CAFA-style annotation,held-out annotations,ranked unknown proteins,active
+biology,Protein conformational ensembles,benchmark modelling,CASP-style scoring,better ensemble,queued
+biology,Origin of life and homochirality,hypothesis test design,experiment,one killable hypothesis,shelf

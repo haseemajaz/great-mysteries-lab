@@ -1,0 +1,79 @@
+{
+  "criteria": {
+    "hard_gates": [
+      "predicted site disorder probability below 0.2",
+      "energy below the OQMD hull",
+      "dynamically stable, no imaginary phonon modes"
+    ],
+    "soft": [
+      "energy above hull at most 100 meV per atom",
+      "databases agree on below-hull status",
+      "suitable for the intended synthesis route"
+    ],
+    "evidence": "Di Gianluca et al. 2026: 8 of 11 passing all three hard gates formed; 0 of 23 failing at least one formed. Criteria found post hoc, not yet prospectively tested."
+  },
+  "results": [
+    {
+      "name": "Di Gianluca 2026, aggregate: passes all three criteria",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable"
+      ],
+      "note": "11 of 34 targets. 8 formed, 3 did not. Filter raises the hit rate, it does not guarantee formation."
+    },
+    {
+      "name": "Di Gianluca 2026, aggregate: fails at least one criterion",
+      "score_out_of_100": 64.7,
+      "verdict": "borderline: fails one filter criterion, expert review",
+      "confidence": "high",
+      "hard_gates_passed": "2 of 3 known",
+      "reasons": [
+        "fail: predicted site disorder not below 0.2",
+        "pass: below OQMD hull",
+        "pass: dynamically stable"
+      ],
+      "note": "Representative of the 23 targets outside the filter. None of the 23 formed by arc melting in that study."
+    },
+    {
+      "name": "LaNiSi3 and GdFeGe3 pattern",
+      "score_out_of_100": 70.6,
+      "verdict": "borderline: fails one filter criterion, expert review",
+      "confidence": "high",
+      "hard_gates_passed": "2 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "fail: imaginary phonon modes predicted"
+      ],
+      "note": "Low disorder probability and well below hull, but every below-hull structure dynamically unstable. Separated into other phases. Dynamical stability is not optional."
+    },
+    {
+      "name": "YCoSi3 predicted structure",
+      "score_out_of_100": 0.0,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "low",
+      "hard_gates_passed": "0 of 1 known",
+      "reasons": [
+        "fail: imaginary phonon modes predicted"
+      ],
+      "note": "Predicted I4mm structure has imaginary phonon modes. A Cmmm polymorph about 8 meV per atom higher in OQMD has none, and that polymorph formed. Polymorph rescue is real: score the polymorph, not only the ground state."
+    },
+    {
+      "name": "YCoSi",
+      "score_out_of_100": 100.0,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "low",
+      "hard_gates_passed": "1 of 1 known",
+      "reasons": [
+        "pass: dynamically stable"
+      ],
+      "note": "Both the predicted P4/nmm structure and the known Pnma structure that formed are dynamically stable, so phonon calculations alone do not predict which structure forms."
+    }
+  ],
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}

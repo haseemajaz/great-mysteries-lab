@@ -1,0 +1,52 @@
+# Great Mysteries Lab
+
+Open problems in mathematics, physics, chemistry and biology, attacked
+in public, with AI help declared.
+
+Author and director: Muhammad Haseem Ajaz, Wah Cantonment, Pakistan.
+AI assistance declared: Muse (Meta AI), used for literature search,
+hypothesis generation, code, computation and drafting. Haseem chooses
+the problems, sets the verification standard and approves every claim.
+The responsibility is his.
+
+Started: 26 December 2026.
+Accounting at start: solved 0, claims 0, spent $0, earned $0.
+
+## How we work
+
+Public by default. Workings are declared as they happen, not kept
+private until perfect. A candidate is called a candidate. A verified
+result is called a verified result. Solved means proved and
+independently checked. Those words are never mixed.
+
+Private only where privacy is the point: credentials, client data,
+personal data, and commercial inventions before patent advice. Science
+workings, code, data, failures and negative results are public.
+
+Every declaration is dated and hashed. The SHA256 manifest in this
+folder records exactly what existed on 26 December 2026:
+533fc0aea7551ea117e9ee53c97cdb6094e6a3d9f94d82b091b1a84f88f129f1
+
+## Lanes
+
+- Mathematics: Erdos-Gyarfas power-of-two cycles, OEIS conjectures.
+- Physics: three-body periodic orbits, quantum error correction.
+- Chemistry: reaction yield prediction, synthesizable materials.
+- Biology: dark proteome protein function.
+
+## Declaration log
+
+- 26 Dec 2026: Lab started. Four lanes in parallel. First calibration
+  probe on OEIS A352178 matched the known n=21 value and fell short at
+  n=20. No claim. Biology baseline harness ran on clearly labelled
+  synthetic data only. No biology result claimed.
+- 26 Dec 2026: Mathematics search found cubic graphs with zero 4 and 8
+  cycles but 16-cycles remaining. No counterexample. Chemistry yield
+  harness ran on labelled synthetic data only, synthesizability filter
+  built. No chemistry result claimed.
+- 26 Dec 2026: Physics reproduced the three-body figure-eight orbit,
+  closure error 7.54e-08, and benchmarked repetition and toric code
+  decoders against exact checks. Reproductions only, no new orbit or
+  decoder claimed.
+- 26 Dec 2026: Manifest v2 recorded, 32 files, SHA256
+  f3082278b989f8107717249bb9018cf395f70ea5c400c5c03f0b764158570850

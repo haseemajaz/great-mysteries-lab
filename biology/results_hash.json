@@ -1,0 +1,195 @@
+{
+  "input": "synthetic_proteins.tsv",
+  "rows_total": 660,
+  "rows_labelled": 600,
+  "rows_unlabelled": 60,
+  "reviewed_rows": 244,
+  "train_size": 464,
+  "test_size": 136,
+  "split_mode": "hash",
+  "split_note": "deterministic hash split by accession, leakage possible",
+  "k": 5,
+  "labels": [
+    "SYN:0001_enzyme_like",
+    "SYN:0002_binding_like",
+    "SYN:0003_membrane_like",
+    "SYN:0004_structural_like"
+  ],
+  "label_counts": {
+    "SYN:0003_membrane_like": 171,
+    "SYN:0004_structural_like": 177,
+    "SYN:0001_enzyme_like": 177,
+    "SYN:0002_binding_like": 174
+  },
+  "metrics_at_threshold": {
+    "threshold": 0.3,
+    "micro_precision": 0.958,
+    "micro_recall": 0.8782,
+    "micro_f1": 0.9164,
+    "macro_f1": 0.9164,
+    "per_label": {
+      "SYN:0001_enzyme_like": {
+        "tp": 35,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.9211,
+        "f1": 0.9589
+      },
+      "SYN:0002_binding_like": {
+        "tp": 37,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.9737,
+        "recall": 0.881,
+        "f1": 0.925
+      },
+      "SYN:0003_membrane_like": {
+        "tp": 33,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.9706,
+        "recall": 0.8684,
+        "f1": 0.9167
+      },
+      "SYN:0004_structural_like": {
+        "tp": 32,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.8889,
+        "recall": 0.8421,
+        "f1": 0.8649
+      }
+    }
+  },
+  "fmax_sweep_best": {
+    "threshold": 0.45,
+    "micro_precision": 1.0,
+    "micro_recall": 0.8718,
+    "micro_f1": 0.9315,
+    "macro_f1": 0.9309
+  },
+  "predictions_sample": [
+    {
+      "accession": "SYNPROT0539",
+      "true": [
+        "SYN:0004_structural_like",
+        "SYN:0003_membrane_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.19944138067599215,
+        "SYN:0004_structural_like": 1.0
+      }
+    },
+    {
+      "accession": "SYNPROT0388",
+      "true": [
+        "SYN:0001_enzyme_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 1.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.40018292978181197
+      }
+    },
+    {
+      "accession": "SYNPROT0211",
+      "true": [
+        "SYN:0004_structural_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 1.0
+      }
+    },
+    {
+      "accession": "SYNPROT0376",
+      "true": [
+        "SYN:0001_enzyme_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 1.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.3992707846919264,
+        "SYN:0004_structural_like": 0.2007812115161821
+      }
+    },
+    {
+      "accession": "SYNPROT0101",
+      "true": [
+        "SYN:0002_binding_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.0,
+        "SYN:0002_binding_like": 1.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.199534841595766
+      }
+    },
+    {
+      "accession": "SYNPROT0549",
+      "true": [
+        "SYN:0002_binding_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.0,
+        "SYN:0002_binding_like": 1.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.0
+      }
+    },
+    {
+      "accession": "SYNPROT0200",
+      "true": [
+        "SYN:0001_enzyme_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 1.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.0
+      }
+    },
+    {
+      "accession": "SYNPROT0139",
+      "true": [
+        "SYN:0004_structural_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.20148260317587754,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 1.0
+      }
+    },
+    {
+      "accession": "SYNPROT0440",
+      "true": [
+        "SYN:0001_enzyme_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 1.0,
+        "SYN:0002_binding_like": 0.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.0
+      }
+    },
+    {
+      "accession": "SYNPROT0109",
+      "true": [
+        "SYN:0002_binding_like"
+      ],
+      "scores": {
+        "SYN:0001_enzyme_like": 0.0,
+        "SYN:0002_binding_like": 1.0,
+        "SYN:0003_membrane_like": 0.0,
+        "SYN:0004_structural_like": 0.0
+      }
+    }
+  ]
+}
