@@ -1,0 +1,72 @@
+[
+  {
+    "name": "synthetic_keep_control",
+    "length_aa": 169,
+    "length_pass_200_250": false,
+    "length_weak_150_350": true,
+    "tm_spans_predicted": 0,
+    "tm_span_ranges": [],
+    "soluble_pass_zero_tm": true,
+    "polytopic_kill": false,
+    "recognition_motif_found": true,
+    "recognition_motif_span": [
+      48,
+      128
+    ],
+    "cterm_trp_tyr": true,
+    "verdict": "WEAKEN, reframe before lab spend"
+  },
+  {
+    "name": "synthetic_polytopic_control",
+    "length_aa": 232,
+    "length_pass_200_250": true,
+    "length_weak_150_350": true,
+    "tm_spans_predicted": 4,
+    "tm_span_ranges": [
+      [
+        0,
+        45
+      ],
+      [
+        55,
+        103
+      ],
+      [
+        113,
+        161
+      ],
+      [
+        171,
+        219
+      ]
+    ],
+    "soluble_pass_zero_tm": false,
+    "polytopic_kill": true,
+    "recognition_motif_found": false,
+    "recognition_motif_span": null,
+    "cterm_trp_tyr": true,
+    "verdict": "KILL soluble GLTP transfer hypothesis"
+  },
+  {
+    "name": "synthetic_no_motif_control",
+    "length_aa": 288,
+    "length_pass_200_250": false,
+    "length_weak_150_350": true,
+    "tm_spans_predicted": 0,
+    "tm_span_ranges": [],
+    "soluble_pass_zero_tm": true,
+    "polytopic_kill": false,
+    "recognition_motif_found": false,
+    "recognition_motif_span": null,
+    "cterm_trp_tyr": false,
+    "verdict": "KILL soluble GLTP transfer hypothesis"
+  },
+  {
+    "yeast_negative_controls": 500,
+    "motif_found": 17,
+    "zero_tm": 345,
+    "polytopic": 50,
+    "length_200_250": 35,
+    "all_three_pass": 0
+  }
+]

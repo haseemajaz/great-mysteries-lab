@@ -81,10 +81,17 @@ def luby(i):
 class CDCL:
     def __init__(self, clauses, n_vars, improved=True, timeout=30.0,
                  use_vsids=None, use_phase=None, use_restarts=None,
-                 hybrid=False):
+                 hybrid=False, max_conflicts=None,
+                 switch_at_conflicts=None):
         self.n = n_vars
         self.improved = improved
         self.hybrid_info = None
+        self.max_conflicts = max_conflicts
+        # Round four mid-search switching: start with the routed
+        # strategy, switch branching once after this many conflicts,
+        # keeping learnt clauses. Budget fixed before the benchmark.
+        self.switch_at_conflicts = switch_at_conflicts
+        self.switched = False
         if hybrid:
             # Round three hybrid: detector picks between the two round
             # one parents exactly as ablated, static order or VSIDS
@@ -350,6 +357,9 @@ class CDCL:
             if conflict != -1:
                 self.conflicts += 1
                 conflicts_since_restart += 1
+                if (self.max_conflicts is not None
+                        and self.conflicts > self.max_conflicts):
+                    raise SolverTimeout()
                 if len(self.trail_lim) == 0:
                     return self._result("UNSAT", None)
                 learnt, bt_level, lbd = self._analyse(conflict)
@@ -365,6 +375,14 @@ class CDCL:
                     idx = self._add_clause(learnt, learnt=True, lbd=lbd)
                     self.learnt_count += 1
                     self._enqueue(learnt[0], reason=idx)
+                if (self.switch_at_conflicts is not None
+                        and not self.switched
+                        and self.conflicts >= self.switch_at_conflicts):
+                    # Switch branching after conflict analysis, keep
+                    # learnt clauses, restart search from level 0.
+                    self.switched = True
+                    self.use_vsids = not self.use_vsids
+                    self._cancel_until(0)
                 if self.conflicts >= next_reduce:
                     self._reduce_db()
                     next_reduce += 2000
@@ -397,6 +415,7 @@ class CDCL:
             "conflicts": self.conflicts,
             "learnt": self.learnt_count,
             "restarts": self.restarts,
+            "switched": self.switched,
             "hybrid": self.hybrid_info,
             "time_s": time.time() - self.start,
         }
