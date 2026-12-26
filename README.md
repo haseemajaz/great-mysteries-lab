@@ -128,3 +128,6 @@ folder records exactly what existed on 26 December 2026:
   kill-check protocol validated, verdict blocked on one sequence
   download. Computer science round four, hybrid routing matched the
   better parent on five harder families, blind switching failed.
+- 26 Dec 2026: Astronomy round four, GP whitening cuts transit
+  false positives 12 of 60 to 1 of 60, recovery 44 of 60. Hubble
+  systematics budget: internal effects move H0 about 0.5, gap is 6.1.

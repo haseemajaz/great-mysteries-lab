@@ -1,0 +1,138 @@
+{
+  "intercept": {
+    "M": -19.252,
+    "H0": 73.31
+  },
+  "camps": [
+    {
+      "camp": "Planck 2018 CMB LCDM",
+      "h0": 67.36,
+      "h0_err": 0.54,
+      "implied_M": -19.436,
+      "delta_mag_vs_cepheid_M": -0.184,
+      "pct_h0_vs_planck": 0.0,
+      "sigma_vs_planck": 0.0,
+      "sigma_vs_h0dn": 6.31,
+      "note": "early universe"
+    },
+    {
+      "camp": "Combined CMB Planck SPT ACT",
+      "h0": 67.24,
+      "h0_err": 0.35,
+      "implied_M": -19.44,
+      "delta_mag_vs_cepheid_M": -0.188,
+      "pct_h0_vs_planck": -0.18,
+      "sigma_vs_planck": 0.19,
+      "sigma_vs_h0dn": 7.09,
+      "note": "early universe, via H0DN 2026"
+    },
+    {
+      "camp": "DESI DR2 BBN BAO LCDM",
+      "h0": 68.51,
+      "h0_err": 0.58,
+      "implied_M": -19.399,
+      "delta_mag_vs_cepheid_M": -0.147,
+      "pct_h0_vs_planck": 1.71,
+      "sigma_vs_planck": 1.45,
+      "sigma_vs_h0dn": 5.01,
+      "note": "early plus BAO, via H0DN 2026"
+    },
+    {
+      "camp": "CCHP JAGB JWST only",
+      "h0": 67.8,
+      "h0_err": 2.17,
+      "implied_M": -19.422,
+      "delta_mag_vs_cepheid_M": -0.17,
+      "pct_h0_vs_planck": 0.65,
+      "sigma_vs_planck": 0.2,
+      "sigma_vs_h0dn": 2.46,
+      "note": "Freedman et al 2025"
+    },
+    {
+      "camp": "CCHP TRGB JWST only",
+      "h0": 68.81,
+      "h0_err": 2.224,
+      "implied_M": -19.39,
+      "delta_mag_vs_cepheid_M": -0.138,
+      "pct_h0_vs_planck": 2.15,
+      "sigma_vs_planck": 0.63,
+      "sigma_vs_h0dn": 1.98,
+      "note": "Freedman et al 2025"
+    },
+    {
+      "camp": "CCHP TRGB HST plus JWST",
+      "h0": 70.39,
+      "h0_err": 1.936,
+      "implied_M": -19.34,
+      "delta_mag_vs_cepheid_M": -0.088,
+      "pct_h0_vs_planck": 4.5,
+      "sigma_vs_planck": 1.51,
+      "sigma_vs_h0dn": 1.48,
+      "note": "Freedman et al 2025"
+    },
+    {
+      "camp": "SH0ES 2022 Cepheid",
+      "h0": 73.04,
+      "h0_err": 1.04,
+      "implied_M": -19.26,
+      "delta_mag_vs_cepheid_M": -0.008,
+      "pct_h0_vs_planck": 8.43,
+      "sigma_vs_planck": 4.85,
+      "sigma_vs_h0dn": 0.35,
+      "note": "Riess et al 2022"
+    },
+    {
+      "camp": "SH0ES JWST Cepheid",
+      "h0": 73.49,
+      "h0_err": 0.93,
+      "implied_M": -19.247,
+      "delta_mag_vs_cepheid_M": 0.005,
+      "pct_h0_vs_planck": 9.1,
+      "sigma_vs_planck": 5.7,
+      "sigma_vs_h0dn": 0.01,
+      "note": "Riess et al 2025"
+    },
+    {
+      "camp": "H0 Distance Network 2026",
+      "h0": 73.5,
+      "h0_err": 0.81,
+      "implied_M": -19.246,
+      "delta_mag_vs_cepheid_M": 0.006,
+      "pct_h0_vs_planck": 9.12,
+      "sigma_vs_planck": 6.31,
+      "sigma_vs_h0dn": 0.0,
+      "note": "community consensus, A and A 708 A166"
+    },
+    {
+      "camp": "This lab ladder reproduction",
+      "h0": 73.31,
+      "h0_err": 1.38,
+      "implied_M": -19.252,
+      "delta_mag_vs_cepheid_M": 0.0,
+      "pct_h0_vs_planck": 8.83,
+      "sigma_vs_planck": 4.02,
+      "sigma_vs_h0dn": 0.12,
+      "note": "diagonal errors, rounds one and three"
+    }
+  ],
+  "budget": {
+    "calibration_shift_needed_planck_to_shoes_mag": 0.176,
+    "calibration_shift_needed_planck_to_h0dn_mag": 0.189,
+    "distance_shift_pct_planck_to_h0dn": 9.12,
+    "round3_internal_systematics_h0_units": {
+      "survey_jackknife_range": [
+        73.25,
+        73.48
+      ],
+      "redshift_cuts_range": [
+        73.17,
+        73.36
+      ],
+      "q0_pm_0.25_moves_h0_about": 0.5,
+      "bootstrap_sd": 0.6,
+      "diagonal_error": 1.38,
+      "residual_slopes": "all consistent with zero, no trend hides 0.176 mag"
+    },
+    "verdict": "Internal sample systematics measured in round three move H0 by at most about 0.5, an order below the 6.1 gap. The fight is 0.09 to 0.19 mag of absolute calibration between camps, not sample selection inside the ladder."
+  }
+}

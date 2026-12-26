@@ -1,0 +1,103 @@
+{
+  "data": "SYNTHETIC harder curves, same seed 20261227 as round three, no discovery claim",
+  "round3_median_bls": {
+    "recovered_sde7": 42,
+    "false_positives_sde7": 12,
+    "sde_thr_1pct_nulls": 10.88
+  },
+  "pipelines": {
+    "gp_bls": {
+      "pipeline": "gp_bls",
+      "seconds": 288.1,
+      "null_n": 60,
+      "null_sde_median": 5.327772738742325,
+      "null_sde_max": 7.293271524607418,
+      "false_positives_sde7": 1,
+      "sde_thr_1pct_nulls": 7.035863896237656,
+      "false_positives_at_thr": 1,
+      "injected_n": 60,
+      "recovered_any_sde": 44,
+      "recovered_sde7": 43,
+      "recovered_at_thr": 43,
+      "by_depth": {
+        "400-800ppm": {
+          "n": 16,
+          "recovered_sde7": 4,
+          "recovered_at_thr": 4
+        },
+        "800-1500ppm": {
+          "n": 12,
+          "recovered_sde7": 9,
+          "recovered_at_thr": 9
+        },
+        "1500-3000ppm": {
+          "n": 32,
+          "recovered_sde7": 30,
+          "recovered_at_thr": 30
+        }
+      }
+    },
+    "gp_tls": {
+      "pipeline": "gp_tls",
+      "seconds": 209.5,
+      "null_n": 60,
+      "null_sde_median": 4.5734354011169875,
+      "null_sde_max": 7.335172735198893,
+      "false_positives_sde7": 1,
+      "sde_thr_1pct_nulls": 7.014458890012284,
+      "false_positives_at_thr": 1,
+      "injected_n": 60,
+      "recovered_any_sde": 49,
+      "recovered_sde7": 44,
+      "recovered_at_thr": 44,
+      "by_depth": {
+        "400-800ppm": {
+          "n": 16,
+          "recovered_sde7": 3,
+          "recovered_at_thr": 3
+        },
+        "800-1500ppm": {
+          "n": 12,
+          "recovered_sde7": 11,
+          "recovered_at_thr": 11
+        },
+        "1500-3000ppm": {
+          "n": 32,
+          "recovered_sde7": 30,
+          "recovered_at_thr": 30
+        }
+      }
+    },
+    "median_tls": {
+      "pipeline": "median_tls",
+      "seconds": 181.7,
+      "null_n": 60,
+      "null_sde_median": 4.981625338591288,
+      "null_sde_max": 11.038182914091374,
+      "false_positives_sde7": 10,
+      "sde_thr_1pct_nulls": 9.618220787420206,
+      "false_positives_at_thr": 1,
+      "injected_n": 60,
+      "recovered_any_sde": 44,
+      "recovered_sde7": 41,
+      "recovered_at_thr": 35,
+      "by_depth": {
+        "400-800ppm": {
+          "n": 16,
+          "recovered_sde7": 4,
+          "recovered_at_thr": 1
+        },
+        "800-1500ppm": {
+          "n": 12,
+          "recovered_sde7": 9,
+          "recovered_at_thr": 8
+        },
+        "1500-3000ppm": {
+          "n": 32,
+          "recovered_sde7": 28,
+          "recovered_at_thr": 26
+        }
+      }
+    }
+  }
+}
