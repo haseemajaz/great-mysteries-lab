@@ -1,0 +1,47 @@
+shapes pair (3955, 645) pair_rdkit (3955, 913) pair_desc (3955, 657) inhib (3955, 741) struct (3955, 560)
+pairwise_ridge_a10 {'n_test': 540, 'mae': 13.683, 'mae_ci95': [12.779, 14.62], 'rmse': 17.879, 'r2': 0.5624}
+pairwise_plus_rdkit_additive_ridge_a10 {'n_test': 540, 'mae': 15.662, 'mae_ci95': [14.702, 16.669], 'rmse': 19.941, 'r2': 0.4557}
+pairwise_plus_rdkit_desc_only_ridge_a10 {'n_test': 540, 'mae': 14.189, 'mae_ci95': [13.207, 15.142], 'rmse': 18.507, 'r2': 0.5312}
+inhibitor_aware_ridge_a10 {'n_test': 540, 'mae': 14.586, 'mae_ci95': [13.587, 15.549], 'rmse': 19.058, 'r2': 0.5028}
+rdkit_structure_ridge_a10 {'n_test': 540, 'mae': 17.701, 'mae_ci95': [16.565, 18.857], 'rmse': 22.379, 'r2': 0.3144}
+stage published done 35
+loao additive 1 58
+loao additive 2 84
+loao additive 3 104
+loao additive 4 128
+loao additive 5 141
+loao additive 6 161
+loao additive 8 183
+loao additive 9 203
+loao additive 10 225
+loao additive 11 249
+loao additive 12 272
+loao additive 13 297
+loao additive 14 316
+loao additive 15 333
+loao additive 16 357
+loao additive 17 381
+loao additive 18 399
+loao additive 19 418
+loao additive 20 438
+loao additive 21 460
+loao additive 22 479
+loao additive 23 496
+LOAO pairwise_ridge_a10 {'n_test': 3955, 'mae': 12.808, 'mae_ci95': [12.464, 13.156], 'rmse': 16.96, 'r2': 0.6137}
+LOAO pairwise_plus_rdkit_additive_ridge_a10 {'n_test': 3955, 'mae': 12.27, 'mae_ci95': [11.926, 12.598], 'rmse': 16.298, 'r2': 0.6433}
+LOAO pairwise_plus_rdkit_desc_only_ridge_a10 {'n_test': 3955, 'mae': 13.748, 'mae_ci95': [13.405, 14.087], 'rmse': 17.843, 'r2': 0.5724}
+LOAO inhibitor_aware_ridge_a10 {'n_test': 3955, 'mae': 14.067, 'mae_ci95': [13.723, 14.407], 'rmse': 18.159, 'r2': 0.5572}
+LOAO rdkit_structure_ridge_a10 {'n_test': 3955, 'mae': 13.533, 'mae_ci95': [13.171, 13.881], 'rmse': 17.533, 'r2': 0.5872}
+combo 0 513
+combo 25 781
+combo 50 1048
+combo 75 1305
+combo 100 1503
+combo 125 1682
+combo 150 1846
+combo 175 1970
+combos pairwise_ridge_a10 {'n_combinations': 200, 'r2_mean': 0.5899, 'r2_median': 0.6459, 'r2_p10': 0.3873, 'r2_min': -1.3736, 'frac_r2_above_published_0.576': 0.675}
+combos pairwise_plus_rdkit_additive_ridge_a10 {'n_combinations': 200, 'r2_mean': 0.6183, 'r2_median': 0.6798, 'r2_p10': 0.4025, 'r2_min': -0.9571, 'frac_r2_above_published_0.576': 0.755}
+combos inhibitor_aware_ridge_a10 {'n_combinations': 200, 'r2_mean': 0.5221, 'r2_median': 0.5678, 'r2_p10': 0.3248, 'r2_min': -1.2868, 'frac_r2_above_published_0.576': 0.465}
+combos ensemble_pairwise_rdkit_ridge {'n_combinations': 200, 'r2_mean': 0.6166, 'r2_median': 0.6786, 'r2_p10': 0.4297, 'r2_min': -1.1248, 'frac_r2_above_published_0.576': 0.725}
+done 2176

@@ -1,0 +1,1516 @@
+{
+  "experiment": "QAOA n=18 to 24 cubic MaxCut round four",
+  "date": "2026-12-26",
+  "seed": 20261228,
+  "sizes": [
+    18,
+    20,
+    22,
+    24
+  ],
+  "per_size_family": 1,
+  "depths": [
+    2,
+    3
+  ],
+  "self_checks": {
+    "single_edge_expected_cut": 1.0,
+    "uniform_expected_cut": 2.5,
+    "lightcone": {
+      "n": 14,
+      "depth": 3,
+      "full": 10.062523221085584,
+      "lightcone": 10.062523221085536,
+      "abs_diff": 4.796163466380676e-14
+    }
+  },
+  "summary": {
+    "random_cubic": {
+      "instances": 4,
+      "mean_girth": 3.25,
+      "local200_optimum_hits": 4,
+      "local5000_optimum_hits": 4,
+      "annealing_optimum_hits": 4,
+      "best_classical_optimum_hits": 4,
+      "mean_classical_gap": 0.0,
+      "qaoa_p2_mean_ratio": 0.8406256768651688,
+      "qaoa_p2_min_ratio": 0.8216895122537575,
+      "qaoa_p2_max_ratio": 0.8749474064580001,
+      "qaoa_p2_mean_gap_to_best_classical": 4.51472625538775,
+      "qaoa_p2_expected_beats_best_classical": 0,
+      "qaoa_p3_mean_ratio": 0.878963775624989,
+      "qaoa_p3_min_ratio": 0.8572860460487576,
+      "qaoa_p3_max_ratio": 0.9088615422643215,
+      "qaoa_p3_mean_gap_to_best_classical": 3.4403441784565,
+      "qaoa_p3_expected_beats_best_classical": 0
+    },
+    "girth_ge_5_cubic": {
+      "instances": 4,
+      "mean_girth": 5.0,
+      "local200_optimum_hits": 4,
+      "local5000_optimum_hits": 4,
+      "annealing_optimum_hits": 4,
+      "best_classical_optimum_hits": 4,
+      "mean_classical_gap": 0.0,
+      "qaoa_p2_mean_ratio": 0.8391667186806493,
+      "qaoa_p2_min_ratio": 0.8078895070670358,
+      "qaoa_p2_max_ratio": 0.854867334789207,
+      "qaoa_p2_mean_gap_to_best_classical": 4.539612107565499,
+      "qaoa_p2_expected_beats_best_classical": 0,
+      "qaoa_p3_mean_ratio": 0.8717619053602959,
+      "qaoa_p3_min_ratio": 0.8431957712316428,
+      "qaoa_p3_max_ratio": 0.8860487694601035,
+      "qaoa_p3_mean_gap_to_best_classical": 3.6203143421999995,
+      "qaoa_p3_expected_beats_best_classical": 0
+    }
+  },
+  "by_size": {
+    "18": {
+      "instances": 2,
+      "best_classical_optimum_hits": 2,
+      "local200_optimum_hits": 2,
+      "qaoa_p2_mean_ratio": 0.8363674250392734,
+      "qaoa_p3_mean_ratio": 0.8752513163211075
+    },
+    "20": {
+      "instances": 2,
+      "best_classical_optimum_hits": 2,
+      "local200_optimum_hits": 2,
+      "qaoa_p2_mean_ratio": 0.8239869971655365,
+      "qaoa_p3_mean_ratio": 0.8609410677388398
+    },
+    "22": {
+      "instances": 2,
+      "best_classical_optimum_hits": 2,
+      "local200_optimum_hits": 2,
+      "qaoa_p2_mean_ratio": 0.8649073706236035,
+      "qaoa_p3_mean_ratio": 0.8974551558622125
+    },
+    "24": {
+      "instances": 2,
+      "best_classical_optimum_hits": 2,
+      "local200_optimum_hits": 2,
+      "qaoa_p2_mean_ratio": 0.8343229982632225,
+      "qaoa_p3_mean_ratio": 0.8678038220484101
+    }
+  },
+  "total_seconds_this_run": 2451.976245880127,
+  "instances": [
+    {
+      "family": "random_cubic",
+      "n": 18,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "edge_count": 27,
+      "girth": 4,
+      "wl_hash": "250111eeb002406924d51e3d",
+      "optimum": 25,
+      "optimum_assignments": 4,
+      "local200_cut": 25,
+      "local5000_cut": 25,
+      "annealing_long_best": 25,
+      "annealing_long_mean_best": 25.0,
+      "best_classical_cut": 25,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 20.644532537122,
+          "angles": [
+            0.474696653973,
+            0.869422122931,
+            0.567262419492,
+            0.311152182201
+          ],
+          "ratio_to_optimum": 0.82578130148488,
+          "gap_to_best_classical": 4.355467462878,
+          "evaluations": 160,
+          "lightcone_k_mean": 12.2963,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 21.775528748521,
+          "angles": [
+            0.425982660367,
+            0.733550704733,
+            0.9120864249,
+            0.599894832963,
+            0.505432304745,
+            0.291285264947
+          ],
+          "ratio_to_optimum": 0.87102114994084,
+          "gap_to_best_classical": 3.224471251478999,
+          "evaluations": 82,
+          "lightcone_k_mean": 17.7407,
+          "lightcone_k_max": 18
+        }
+      },
+      "seconds": 267.0013749599457
+    },
+    {
+      "family": "random_cubic",
+      "n": 20,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          17
+        ]
+      ],
+      "edge_count": 30,
+      "girth": 3,
+      "wl_hash": "7cbc148254df97c64e88062a",
+      "optimum": 27,
+      "optimum_assignments": 2,
+      "local200_cut": 27,
+      "local5000_cut": 27,
+      "annealing_long_best": 27,
+      "annealing_long_mean_best": 27.0,
+      "best_classical_cut": 27,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 22.682281156129,
+          "angles": [
+            0.477576628033,
+            0.887375604701,
+            0.553951638716,
+            0.298419022237
+          ],
+          "ratio_to_optimum": 0.8400844872640371,
+          "gap_to_best_classical": 4.317718843870999,
+          "evaluations": 120,
+          "lightcone_k_mean": 11.8667,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 23.724531834643,
+          "angles": [
+            0.396622409926,
+            0.795966342704,
+            1.000865831038,
+            0.602627050239,
+            0.469459507431,
+            0.196952972854
+          ],
+          "ratio_to_optimum": 0.878686364246037,
+          "gap_to_best_classical": 3.275468165357001,
+          "evaluations": 49,
+          "lightcone_k_mean": 18.3667,
+          "lightcone_k_max": 20
+        }
+      },
+      "seconds": 452.4163248538971
+    },
+    {
+      "family": "random_cubic",
+      "n": 22,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "edge_count": 33,
+      "girth": 3,
+      "wl_hash": "bb5a80b49428876af8c21eaf",
+      "optimum": 28,
+      "optimum_assignments": 20,
+      "local200_cut": 28,
+      "local5000_cut": 28,
+      "annealing_long_best": 28,
+      "annealing_long_mean_best": 28.0,
+      "best_classical_cut": 28,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 24.498527380824,
+          "angles": [
+            0.485108629106,
+            0.903311985743,
+            0.524830494268,
+            0.278709383276
+          ],
+          "ratio_to_optimum": 0.8749474064580001,
+          "gap_to_best_classical": 3.501472619175999,
+          "evaluations": 122,
+          "lightcone_k_mean": 11.9394,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 25.448123183401,
+          "angles": [
+            0.387950707295,
+            0.807700533761,
+            1.01680221208,
+            0.589709609494,
+            0.445044115727,
+            0.177243333893
+          ],
+          "ratio_to_optimum": 0.9088615422643215,
+          "gap_to_best_classical": 2.5518768165989982,
+          "evaluations": 49,
+          "lightcone_k_mean": 18.5152,
+          "lightcone_k_max": 21
+        }
+      },
+      "seconds": 689.6015315055847
+    },
+    {
+      "family": "random_cubic",
+      "n": 24,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "edge_count": 36,
+      "girth": 3,
+      "wl_hash": "3d8bc93c5eb1830e917d8a3e",
+      "optimum": 33,
+      "optimum_assignments": 2,
+      "local200_cut": 33,
+      "local5000_cut": 33,
+      "annealing_long_best": 33,
+      "annealing_long_mean_best": 33.0,
+      "best_classical_cut": 33,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 27.115753904374,
+          "angles": [
+            0.466094315495,
+            0.87921092154,
+            0.543264263263,
+            0.295283534815
+          ],
+          "ratio_to_optimum": 0.8216895122537575,
+          "gap_to_best_classical": 5.8842460956260005,
+          "evaluations": 121,
+          "lightcone_k_mean": 12.5556,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 28.290439519609,
+          "angles": [
+            0.368936393684,
+            0.786142844855,
+            0.992701147877,
+            0.608143378489,
+            0.462548075994,
+            0.193817485432
+          ],
+          "ratio_to_optimum": 0.8572860460487576,
+          "gap_to_best_classical": 4.709560480391001,
+          "evaluations": 49,
+          "lightcone_k_mean": 20.25,
+          "lightcone_k_max": 24
+        }
+      },
+      "seconds": 776.7652115821838
+    },
+    {
+      "family": "girth_ge_5_cubic",
+      "n": 18,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "edge_count": 27,
+      "girth": 5,
+      "wl_hash": "250111eeb002406924d51e3d",
+      "optimum": 24,
+      "optimum_assignments": 2,
+      "local200_cut": 24,
+      "local5000_cut": 24,
+      "annealing_long_best": 24,
+      "annealing_long_mean_best": 24.0,
+      "best_classical_cut": 24,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 20.326885166248,
+          "angles": [
+            0.479924802633,
+            0.905242962803,
+            0.54597430793,
+            0.280962099191
+          ],
+          "ratio_to_optimum": 0.8469535485936667,
+          "gap_to_best_classical": 3.673114833751999,
+          "evaluations": 120,
+          "lightcone_k_mean": 13.4444,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 21.107555584833,
+          "angles": [
+            0.456677313822,
+            0.845222578606,
+            0.939452356994,
+            0.573844753218,
+            0.42967869205,
+            0.274808534924
+          ],
+          "ratio_to_optimum": 0.879481482701375,
+          "gap_to_best_classical": 2.892444415166999,
+          "evaluations": 48,
+          "lightcone_k_mean": 17.9259,
+          "lightcone_k_max": 18
+        }
+      },
+      "seconds": 58.7017879486084
+    },
+    {
+      "family": "girth_ge_5_cubic",
+      "n": 20,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "edge_count": 30,
+      "girth": 5,
+      "wl_hash": "7cbc148254df97c64e88062a",
+      "optimum": 28,
+      "optimum_assignments": 2,
+      "local200_cut": 28,
+      "local5000_cut": 28,
+      "annealing_long_best": 28,
+      "annealing_long_mean_best": 28.0,
+      "best_classical_cut": 28,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 22.620906197877,
+          "angles": [
+            0.494027032591,
+            0.889284829866,
+            0.546566910151,
+            0.286141019071
+          ],
+          "ratio_to_optimum": 0.8078895070670358,
+          "gap_to_best_classical": 5.379093802122998,
+          "evaluations": 121,
+          "lightcone_k_mean": 13.6667,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 23.609481594486,
+          "angles": [
+            0.481280604737,
+            0.738476243629,
+            0.933995285014,
+            0.584938416396,
+            0.491531949242,
+            0.284834098322
+          ],
+          "ratio_to_optimum": 0.8431957712316428,
+          "gap_to_best_classical": 4.390518405514001,
+          "evaluations": 48,
+          "lightcone_k_mean": 19.6333,
+          "lightcone_k_max": 20
+        }
+      },
+      "seconds": 178.4168403148651
+    },
+    {
+      "family": "girth_ge_5_cubic",
+      "n": 22,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          12,
+          21
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          18,
+          21
+        ]
+      ],
+      "edge_count": 33,
+      "girth": 5,
+      "wl_hash": "bb5a80b49428876af8c21eaf",
+      "optimum": 29,
+      "optimum_assignments": 4,
+      "local200_cut": 29,
+      "local5000_cut": 29,
+      "annealing_long_best": 29,
+      "annealing_long_mean_best": 29.0,
+      "best_classical_cut": 29,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 24.791152708887,
+          "angles": [
+            0.487681197256,
+            0.893104531267,
+            0.533455458693,
+            0.275847636978
+          ],
+          "ratio_to_optimum": 0.854867334789207,
+          "gap_to_best_classical": 4.208847291112999,
+          "evaluations": 120,
+          "lightcone_k_mean": 13.0909,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 25.695414314343,
+          "angles": [
+            0.390523275445,
+            0.803883090599,
+            1.006594757604,
+            0.598334573919,
+            0.447925724791,
+            0.174381587595
+          ],
+          "ratio_to_optimum": 0.8860487694601035,
+          "gap_to_best_classical": 3.304585685656999,
+          "evaluations": 48,
+          "lightcone_k_mean": 19.6061,
+          "lightcone_k_max": 22
+        }
+      },
+      "seconds": 265.5647146701813
+    },
+    {
+      "family": "girth_ge_5_cubic",
+      "n": 24,
+      "index": 0,
+      "edges": [
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          22
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          12,
+          22
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          20,
+          23
+        ]
+      ],
+      "edge_count": 36,
+      "girth": 5,
+      "wl_hash": "3d8bc93c5eb1830e917d8a3e",
+      "optimum": 32,
+      "optimum_assignments": 2,
+      "local200_cut": 32,
+      "local5000_cut": 32,
+      "annealing_long_best": 32,
+      "annealing_long_mean_best": 32.0,
+      "best_classical_cut": 32,
+      "classical_gap_to_optimum": 0,
+      "qaoa": {
+        "2": {
+          "expected_cut": 27.102607496726,
+          "angles": [
+            0.479924802633,
+            0.905242962803,
+            0.54597430793,
+            0.280962099191
+          ],
+          "ratio_to_optimum": 0.8469564842726875,
+          "gap_to_best_classical": 4.897392503273998,
+          "evaluations": 120,
+          "lightcone_k_mean": 13.4444,
+          "lightcone_k_max": 14
+        },
+        "3": {
+          "expected_cut": 28.106291137538,
+          "angles": [
+            0.382766880822,
+            0.806074109055,
+            1.01873318914,
+            0.610853423156,
+            0.456742380516,
+            0.179496049808
+          ],
+          "ratio_to_optimum": 0.8783215980480625,
+          "gap_to_best_classical": 3.893708862461999,
+          "evaluations": 49,
+          "lightcone_k_mean": 22.1944,
+          "lightcone_k_max": 24
+        }
+      },
+      "seconds": 1171.1750693321228
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "data": "REAL Buchwald-Hartwig, 3,955 rows, round 2 rebuild",
+  "rdkit_version": "2026.09.3",
+  "sklearn_version": "1.10.0",
+  "install_note": "RDKit and scikit-learn installed 2026-12-26 into workspace venv .venv-r4 from PyPI, $0, no system change. Venv is local, not committed.",
+  "criterion_fixed_round3": "Beat pairwise R2 0.5624 on published split AND improve median sampled-combination R2 over 0.6459.",
+  "published_model_r2": 0.576,
+  "first_attempt_note": "First run timed out at 2400s under shared CPU in HGB fits, published split printed, no file. This run checkpoints each stage.",
+  "leave_three_out_published_split": {
+    "n_train": 3415,
+    "n_test": 540,
+    "pairwise_ridge_a10": {
+      "n_test": 540,
+      "mae": 13.683,
+      "mae_ci95": [
+        12.779,
+        14.62
+      ],
+      "rmse": 17.879,
+      "r2": 0.5624
+    },
+    "pairwise_plus_rdkit_additive_ridge_a10": {
+      "n_test": 540,
+      "mae": 15.662,
+      "mae_ci95": [
+        14.702,
+        16.669
+      ],
+      "rmse": 19.941,
+      "r2": 0.4557
+    },
+    "pairwise_plus_rdkit_desc_only_ridge_a10": {
+      "n_test": 540,
+      "mae": 14.189,
+      "mae_ci95": [
+        13.207,
+        15.142
+      ],
+      "rmse": 18.507,
+      "r2": 0.5312
+    },
+    "inhibitor_aware_ridge_a10": {
+      "n_test": 540,
+      "mae": 14.586,
+      "mae_ci95": [
+        13.587,
+        15.549
+      ],
+      "rmse": 19.058,
+      "r2": 0.5028
+    },
+    "rdkit_structure_ridge_a10": {
+      "n_test": 540,
+      "mae": 17.701,
+      "mae_ci95": [
+        16.565,
+        18.857
+      ],
+      "rmse": 22.379,
+      "r2": 0.3144
+    },
+    "rdkit_structure_hgb_first_attempt": {
+      "mae": 14.61,
+      "rmse": 22.059,
+      "r2": 0.3339
+    },
+    "mains_plus_rdkit_additive_hgb_first_attempt": {
+      "mae": 15.293,
+      "rmse": 22.479,
+      "r2": 0.3083
+    },
+    "ensemble_pairwise_rdkit_ridge": {
+      "n_test": 540,
+      "mae": 13.926,
+      "mae_ci95": [
+        12.967,
+        14.909
+      ],
+      "rmse": 18.342,
+      "r2": 0.5395
+    },
+    "pairwise_ridge_a10_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 10.437,
+        "mae_ci95": [
+          9.369,
+          11.531
+        ],
+        "rmse": 12.856,
+        "r2": 0.7874
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 20.554,
+        "mae_ci95": [
+          18.63,
+          22.46
+        ],
+        "rmse": 24.533,
+        "r2": -1.0517
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 10.059,
+        "mae_ci95": [
+          8.769,
+          11.425
+        ],
+        "rmse": 13.85,
+        "r2": 0.728
+      }
+    },
+    "pairwise_plus_rdkit_additive_ridge_a10_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 10.368,
+        "mae_ci95": [
+          9.121,
+          11.721
+        ],
+        "rmse": 13.424,
+        "r2": 0.7682
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 25.777,
+        "mae_ci95": [
+          23.782,
+          27.781
+        ],
+        "rmse": 29.193,
+        "r2": -1.9053
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 10.841,
+        "mae_ci95": [
+          9.899,
+          11.852
+        ],
+        "rmse": 12.667,
+        "r2": 0.7725
+      }
+    },
+    "inhibitor_aware_ridge_a10_per_additive": {
+      "2": {
+        "n_test": 180,
+        "mae": 11.207,
+        "mae_ci95": [
+          10.041,
+          12.39
+        ],
+        "rmse": 13.665,
+        "r2": 0.7598
+      },
+      "10": {
+        "n_test": 180,
+        "mae": 23.198,
+        "mae_ci95": [
+          21.181,
+          25.251
+        ],
+        "rmse": 27.1,
+        "r2": -1.5036
+      },
+      "12": {
+        "n_test": 180,
+        "mae": 9.353,
+        "mae_ci95": [
+          8.136,
+          10.645
+        ],
+        "rmse": 12.98,
+        "r2": 0.7611
+      }
+    }
+  },
+  "leave_one_additive_out_pooled": {
+    "pairwise_ridge_a10": {
+      "n_test": 3955,
+      "mae": 12.808,
+      "mae_ci95": [
+        12.464,
+        13.156
+      ],
+      "rmse": 16.96,
+      "r2": 0.6137
+    },
+    "pairwise_plus_rdkit_additive_ridge_a10": {
+      "n_test": 3955,
+      "mae": 12.27,
+      "mae_ci95": [
+        11.926,
+        12.598
+      ],
+      "rmse": 16.298,
+      "r2": 0.6433
+    },
+    "pairwise_plus_rdkit_desc_only_ridge_a10": {
+      "n_test": 3955,
+      "mae": 13.748,
+      "mae_ci95": [
+        13.405,
+        14.087
+      ],
+      "rmse": 17.843,
+      "r2": 0.5724
+    },
+    "inhibitor_aware_ridge_a10": {
+      "n_test": 3955,
+      "mae": 14.067,
+      "mae_ci95": [
+        13.723,
+        14.407
+      ],
+      "rmse": 18.159,
+      "r2": 0.5572
+    },
+    "rdkit_structure_ridge_a10": {
+      "n_test": 3955,
+      "mae": 13.533,
+      "mae_ci95": [
+        13.171,
+        13.881
+      ],
+      "rmse": 17.533,
+      "r2": 0.5872
+    }
+  },
+  "leave_three_out_sampled_combinations": {
+    "pairwise_ridge_a10": {
+      "n_combinations": 200,
+      "r2_mean": 0.5899,
+      "r2_median": 0.6459,
+      "r2_p10": 0.3873,
+      "r2_min": -1.3736,
+      "frac_r2_above_published_0.576": 0.675
+    },
+    "pairwise_plus_rdkit_additive_ridge_a10": {
+      "n_combinations": 200,
+      "r2_mean": 0.6183,
+      "r2_median": 0.6798,
+      "r2_p10": 0.4025,
+      "r2_min": -0.9571,
+      "frac_r2_above_published_0.576": 0.755
+    },
+    "inhibitor_aware_ridge_a10": {
+      "n_combinations": 200,
+      "r2_mean": 0.5221,
+      "r2_median": 0.5678,
+      "r2_p10": 0.3248,
+      "r2_min": -1.2868,
+      "frac_r2_above_published_0.576": 0.465
+    },
+    "ensemble_pairwise_rdkit_ridge": {
+      "n_combinations": 200,
+      "r2_mean": 0.6166,
+      "r2_median": 0.6786,
+      "r2_p10": 0.4297,
+      "r2_min": -1.1248,
+      "frac_r2_above_published_0.576": 0.725
+    },
+    "pairwise_plus_rdkit_additive_ridge_a10_minus_pairwise": {
+      "mean": 0.0284,
+      "median": 0.0348,
+      "frac_improved": 0.65
+    },
+    "inhibitor_aware_ridge_a10_minus_pairwise": {
+      "mean": -0.0678,
+      "median": -0.0474,
+      "frac_improved": 0.195
+    },
+    "ensemble_pairwise_rdkit_ridge_minus_pairwise": {
+      "mean": 0.0267,
+      "median": 0.0267,
+      "frac_improved": 0.74
+    }
+  },
+  "runtime_seconds": 2176,
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}
