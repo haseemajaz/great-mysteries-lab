@@ -1,0 +1,703 @@
+{
+  "data": "REAL Buchwald-Hartwig, rebuilt from doylelab/rxnpredict primary plate files, MIT licence",
+  "n_rows": 3955,
+  "yield_mean": 33.085,
+  "yield_sd": 27.288,
+  "yield_at_0": 236,
+  "yield_at_100": 0,
+  "random_80_20": {
+    "mean": {
+      "n_test": 791,
+      "mae": 24.008,
+      "mae_ci95": [
+        23.006,
+        25.069
+      ],
+      "rmse": 28.143,
+      "r2": -0.0095
+    },
+    "ridge_main": {
+      "n_test": 791,
+      "mae": 11.445,
+      "mae_ci95": [
+        10.865,
+        12.055
+      ],
+      "rmse": 14.67,
+      "r2": 0.7257
+    },
+    "ridge_pairwise": {
+      "n_test": 791,
+      "mae": 7.447,
+      "mae_ci95": [
+        6.976,
+        7.898
+      ],
+      "rmse": 10.055,
+      "r2": 0.8711
+    },
+    "ridge_hashed_smiles": {
+      "n_test": 791,
+      "mae": 17.577,
+      "mae_ci95": [
+        16.806,
+        18.404
+      ],
+      "rmse": 21.02,
+      "r2": 0.4368
+    },
+    "forest_onehot": {
+      "n_test": 791,
+      "mae": 12.139,
+      "mae_ci95": [
+        11.447,
+        12.828
+      ],
+      "rmse": 15.555,
+      "r2": 0.6916
+    }
+  },
+  "random_5fold_pooled": {
+    "mean": {
+      "n_test": 3955,
+      "mae": 23.359,
+      "mae_ci95": [
+        22.932,
+        23.785
+      ],
+      "rmse": 27.307,
+      "r2": -0.0014
+    },
+    "ridge_main": {
+      "n_test": 3955,
+      "mae": 11.124,
+      "mae_ci95": [
+        10.845,
+        11.406
+      ],
+      "rmse": 14.308,
+      "r2": 0.7251
+    },
+    "ridge_pairwise": {
+      "n_test": 3955,
+      "mae": 7.36,
+      "mae_ci95": [
+        7.16,
+        7.571
+      ],
+      "rmse": 10.052,
+      "r2": 0.8643
+    },
+    "ridge_hashed_smiles": {
+      "n_test": 3955,
+      "mae": 17.481,
+      "mae_ci95": [
+        17.094,
+        17.842
+      ],
+      "rmse": 20.877,
+      "r2": 0.4147
+    },
+    "forest_onehot": {
+      "n_test": 3955,
+      "mae": 12.063,
+      "mae_ci95": [
+        11.766,
+        12.365
+      ],
+      "rmse": 15.556,
+      "r2": 0.675
+    }
+  },
+  "leave_one_additive_out_pooled": {
+    "mean": {
+      "n_test": 3955,
+      "mae": 23.533,
+      "mae_ci95": [
+        23.101,
+        23.953
+      ],
+      "rmse": 27.482,
+      "r2": -0.0143
+    },
+    "ridge_main": {
+      "n_test": 3955,
+      "mae": 14.32,
+      "mae_ci95": [
+        13.939,
+        14.685
+      ],
+      "rmse": 18.344,
+      "r2": 0.5481
+    },
+    "ridge_pairwise": {
+      "n_test": 3955,
+      "mae": 12.808,
+      "mae_ci95": [
+        12.464,
+        13.156
+      ],
+      "rmse": 16.96,
+      "r2": 0.6137
+    },
+    "ridge_hashed_smiles": {
+      "n_test": 3955,
+      "mae": 18.356,
+      "mae_ci95": [
+        17.961,
+        18.725
+      ],
+      "rmse": 21.881,
+      "r2": 0.357
+    },
+    "forest_onehot": {
+      "n_test": 3955,
+      "mae": 14.022,
+      "mae_ci95": [
+        13.664,
+        14.37
+      ],
+      "rmse": 18.238,
+      "r2": 0.5533
+    }
+  },
+  "leave_one_additive_out_per_additive": {
+    "1": {
+      "n": 179,
+      "yield_mean": 34.41,
+      "ridge_pairwise": {
+        "n_test": 179,
+        "mae": 12.617,
+        "mae_ci95": [
+          11.14,
+          14.331
+        ],
+        "rmse": 16.711,
+        "r2": 0.6328
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 179,
+        "mae": 17.676,
+        "mae_ci95": [
+          16.082,
+          19.202
+        ],
+        "rmse": 20.579,
+        "r2": 0.4432
+      }
+    },
+    "2": {
+      "n": 180,
+      "yield_mean": 31.77,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 10.498,
+        "mae_ci95": [
+          9.442,
+          11.588
+        ],
+        "rmse": 12.985,
+        "r2": 0.7831
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.812,
+        "mae_ci95": [
+          15.226,
+          18.427
+        ],
+        "rmse": 19.982,
+        "r2": 0.4864
+      }
+    },
+    "3": {
+      "n": 178,
+      "yield_mean": 45.74,
+      "ridge_pairwise": {
+        "n_test": 178,
+        "mae": 17.345,
+        "mae_ci95": [
+          15.627,
+          19.171
+        ],
+        "rmse": 21.009,
+        "r2": 0.5142
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 178,
+        "mae": 23.78,
+        "mae_ci95": [
+          21.669,
+          26.172
+        ],
+        "rmse": 28.073,
+        "r2": 0.1327
+      }
+    },
+    "4": {
+      "n": 180,
+      "yield_mean": 42.47,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 13.96,
+        "mae_ci95": [
+          12.718,
+          15.195
+        ],
+        "rmse": 16.528,
+        "r2": 0.7044
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 21.679,
+        "mae_ci95": [
+          19.767,
+          23.525
+        ],
+        "rmse": 25.227,
+        "r2": 0.3113
+      }
+    },
+    "5": {
+      "n": 178,
+      "yield_mean": 44.65,
+      "ridge_pairwise": {
+        "n_test": 178,
+        "mae": 16.98,
+        "mae_ci95": [
+          15.226,
+          18.755
+        ],
+        "rmse": 20.866,
+        "r2": 0.5629
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 178,
+        "mae": 23.891,
+        "mae_ci95": [
+          21.867,
+          26.016
+        ],
+        "rmse": 27.83,
+        "r2": 0.2225
+      }
+    },
+    "6": {
+      "n": 180,
+      "yield_mean": 45.27,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 13.83,
+        "mae_ci95": [
+          12.587,
+          15.175
+        ],
+        "rmse": 16.467,
+        "r2": 0.6534
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 22.243,
+        "mae_ci95": [
+          20.317,
+          24.25
+        ],
+        "rmse": 26.106,
+        "r2": 0.1287
+      }
+    },
+    "8": {
+      "n": 180,
+      "yield_mean": 28.92,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 8.728,
+        "mae_ci95": [
+          7.601,
+          9.953
+        ],
+        "rmse": 11.903,
+        "r2": 0.7783
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 14.813,
+        "mae_ci95": [
+          13.401,
+          16.157
+        ],
+        "rmse": 17.747,
+        "r2": 0.5071
+      }
+    },
+    "9": {
+      "n": 180,
+      "yield_mean": 28.87,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 13.489,
+        "mae_ci95": [
+          11.776,
+          15.282
+        ],
+        "rmse": 18.506,
+        "r2": 0.59
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 19.093,
+        "mae_ci95": [
+          17.386,
+          20.76
+        ],
+        "rmse": 22.229,
+        "r2": 0.4084
+      }
+    },
+    "10": {
+      "n": 180,
+      "yield_mean": 13.44,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 20.806,
+        "mae_ci95": [
+          18.83,
+          22.756
+        ],
+        "rmse": 24.889,
+        "r2": -1.1118
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 25.369,
+        "mae_ci95": [
+          23.768,
+          26.932
+        ],
+        "rmse": 27.606,
+        "r2": -1.5979
+      }
+    },
+    "11": {
+      "n": 180,
+      "yield_mean": 19.4,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 14.817,
+        "mae_ci95": [
+          13.45,
+          16.209
+        ],
+        "rmse": 17.783,
+        "r2": -0.1436
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 14.103,
+        "mae_ci95": [
+          12.927,
+          15.402
+        ],
+        "rmse": 16.72,
+        "r2": -0.0109
+      }
+    },
+    "12": {
+      "n": 180,
+      "yield_mean": 41.87,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 10.799,
+        "mae_ci95": [
+          9.415,
+          12.23
+        ],
+        "rmse": 14.859,
+        "r2": 0.687
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 17.198,
+        "mae_ci95": [
+          15.458,
+          18.998
+        ],
+        "rmse": 21.004,
+        "r2": 0.3745
+      }
+    },
+    "13": {
+      "n": 180,
+      "yield_mean": 9.0,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 25.764,
+        "mae_ci95": [
+          23.421,
+          27.965
+        ],
+        "rmse": 30.262,
+        "r2": -5.2933
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 24.791,
+        "mae_ci95": [
+          23.354,
+          26.293
+        ],
+        "rmse": 26.825,
+        "r2": -3.9449
+      }
+    },
+    "14": {
+      "n": 180,
+      "yield_mean": 20.04,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 14.046,
+        "mae_ci95": [
+          12.538,
+          15.574
+        ],
+        "rmse": 17.627,
+        "r2": 0.2479
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.304,
+        "mae_ci95": [
+          15.07,
+          17.463
+        ],
+        "rmse": 18.283,
+        "r2": 0.1909
+      }
+    },
+    "15": {
+      "n": 180,
+      "yield_mean": 31.75,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 8.945,
+        "mae_ci95": [
+          7.893,
+          9.987
+        ],
+        "rmse": 11.653,
+        "r2": 0.7505
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 13.728,
+        "mae_ci95": [
+          12.441,
+          15.031
+        ],
+        "rmse": 16.594,
+        "r2": 0.494
+      }
+    },
+    "16": {
+      "n": 180,
+      "yield_mean": 26.3,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 8.919,
+        "mae_ci95": [
+          7.888,
+          9.988
+        ],
+        "rmse": 11.483,
+        "r2": 0.7349
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 13.142,
+        "mae_ci95": [
+          11.96,
+          14.299
+        ],
+        "rmse": 15.689,
+        "r2": 0.505
+      }
+    },
+    "17": {
+      "n": 180,
+      "yield_mean": 39.96,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 9.459,
+        "mae_ci95": [
+          8.13,
+          10.835
+        ],
+        "rmse": 13.633,
+        "r2": 0.7325
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.748,
+        "mae_ci95": [
+          15.022,
+          18.637
+        ],
+        "rmse": 20.621,
+        "r2": 0.3881
+      }
+    },
+    "18": {
+      "n": 180,
+      "yield_mean": 27.52,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 10.12,
+        "mae_ci95": [
+          8.887,
+          11.453
+        ],
+        "rmse": 13.241,
+        "r2": 0.6899
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.558,
+        "mae_ci95": [
+          15.186,
+          18.005
+        ],
+        "rmse": 19.411,
+        "r2": 0.3336
+      }
+    },
+    "19": {
+      "n": 180,
+      "yield_mean": 46.68,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 15.09,
+        "mae_ci95": [
+          13.168,
+          16.864
+        ],
+        "rmse": 19.528,
+        "r2": 0.325
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 20.617,
+        "mae_ci95": [
+          18.719,
+          22.424
+        ],
+        "rmse": 24.415,
+        "r2": -0.055
+      }
+    },
+    "20": {
+      "n": 180,
+      "yield_mean": 41.83,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 10.675,
+        "mae_ci95": [
+          9.389,
+          12.07
+        ],
+        "rmse": 14.354,
+        "r2": 0.6686
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.55,
+        "mae_ci95": [
+          14.934,
+          18.285
+        ],
+        "rmse": 20.052,
+        "r2": 0.3533
+      }
+    },
+    "21": {
+      "n": 180,
+      "yield_mean": 34.73,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 8.382,
+        "mae_ci95": [
+          7.32,
+          9.448
+        ],
+        "rmse": 11.248,
+        "r2": 0.8243
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.604,
+        "mae_ci95": [
+          15.078,
+          18.238
+        ],
+        "rmse": 20.201,
+        "r2": 0.4331
+      }
+    },
+    "22": {
+      "n": 180,
+      "yield_mean": 34.73,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 7.707,
+        "mae_ci95": [
+          6.745,
+          8.651
+        ],
+        "rmse": 10.231,
+        "r2": 0.8442
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 15.701,
+        "mae_ci95": [
+          14.173,
+          17.21
+        ],
+        "rmse": 18.996,
+        "r2": 0.4628
+      }
+    },
+    "23": {
+      "n": 180,
+      "yield_mean": 38.8,
+      "ridge_pairwise": {
+        "n_test": 180,
+        "mae": 8.885,
+        "mae_ci95": [
+          7.823,
+          10.093
+        ],
+        "rmse": 12.152,
+        "r2": 0.7753
+      },
+      "ridge_hashed_smiles": {
+        "n_test": 180,
+        "mae": 16.56,
+        "mae_ci95": [
+          15.013,
+          18.296
+        ],
+        "rmse": 19.991,
+        "r2": 0.3919
+      }
+    }
+  },
+  "published_comparison": {
+    "source": "2026 reconstruction cited in round 1 report, histogram gradient boosting with DFT descriptors",
+    "random_r2": 0.953,
+    "random_rmse": 6.07,
+    "unseen_additives_r2": 0.576,
+    "unseen_additives_rmse": 17.6,
+    "note": "Published unseen test withheld three additives at once and used 120 DFT descriptors. Our LOAO withholds one additive at a time and uses no DFT descriptors, so the numbers are not directly comparable."
+  },
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}

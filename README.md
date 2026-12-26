@@ -50,3 +50,7 @@ folder records exactly what existed on 26 December 2026:
   decoder claimed.
 - 26 Dec 2026: Manifest v2 recorded, 32 files, SHA256
   f3082278b989f8107717249bb9018cf395f70ea5c400c5c03f0b764158570850
+- 26 Dec 2026: Chemistry round two on real Buchwald-Hartwig data,
+  3,955 reactions rebuilt from doylelab/rxnpredict plate files.
+  Random split R2 0.8643, leave-one-additive-out R2 0.6137.
+  Extrapolation gap confirmed in our own numbers. No claim.

@@ -1,0 +1,97 @@
+{
+  "test_type": "consistency check on published campaigns, not prospective validation. Gates were found post hoc in Di Gianluca 2026.",
+  "sources_checked_2026_12_26": [
+    "https://hub.valency.io/works/W_stppb9ts_v1",
+    "https://molastria.com/read/chem-ml/frontier.en.html",
+    "https://cy2ai.com/lab-in-the-loop/"
+  ],
+  "results": [
+    {
+      "name": "Di Gianluca 2026, passes all three gates",
+      "score_out_of_100": 100.0,
+      "verdict": "priority: passes all three 2026 filter criteria",
+      "confidence": "high",
+      "hard_gates_passed": "3 of 3 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull",
+        "pass: dynamically stable"
+      ],
+      "note": "Source campaign for the gates, post hoc. 8 of 11 formed.",
+      "attempted": 11,
+      "formed_predicted_structure": 8,
+      "formed_rate": 0.7273
+    },
+    {
+      "name": "Di Gianluca 2026, fails at least one gate",
+      "score_out_of_100": 64.7,
+      "verdict": "borderline: fails one filter criterion, expert review",
+      "confidence": "high",
+      "hard_gates_passed": "2 of 3 known",
+      "reasons": [
+        "fail: predicted site disorder not below 0.2",
+        "pass: below OQMD hull",
+        "pass: dynamically stable"
+      ],
+      "note": "Representative encoding only. None of the 23 formed.",
+      "attempted": 23,
+      "formed_predicted_structure": 0,
+      "formed_rate": 0.0
+    },
+    {
+      "name": "Gautier et al. ABX 18-electron campaign, aggregate",
+      "score_out_of_100": 100.0,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "medium",
+      "hard_gates_passed": "2 of 2 known",
+      "reasons": [
+        "pass: low predicted site disorder",
+        "pass: below OQMD hull"
+      ],
+      "note": "Pre-filtered by family, 18 valence electrons, large margin below hull, mostly low disorder probability. Dynamical stability not stated in source checked, so confidence is medium. 15 of 16 formed in predicted ordered structure at unreported compositions.",
+      "attempted": 16,
+      "formed_predicted_structure": 15,
+      "formed_rate": 0.9375
+    },
+    {
+      "name": "Narayan et al. sulfide and selenide campaign, aggregate",
+      "score_out_of_100": null,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "low",
+      "hard_gates_passed": "0 of 0 known",
+      "reasons": [],
+      "note": "No gate fields stated in source checked. Score is provisional by design. None of 15 candidates formed.",
+      "attempted": 15,
+      "formed_predicted_structure": 0,
+      "formed_rate": 0.0
+    },
+    {
+      "name": "Montoya et al. oxide campaign, aggregate",
+      "score_out_of_100": null,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "low",
+      "hard_gates_passed": "0 of 0 known",
+      "reasons": [],
+      "note": "New compounds in 1 of 6 predicted ternary systems, and not the predicted ones, so formed counts predicted structures only. No gate fields stated in source.",
+      "attempted": 6,
+      "formed_predicted_structure": 0,
+      "formed_rate": 0.0
+    },
+    {
+      "name": "A-Lab corrected campaign, aggregate",
+      "score_out_of_100": 100.0,
+      "verdict": "insufficient data: score is provisional",
+      "confidence": "low",
+      "hard_gates_passed": "1 of 1 known",
+      "reasons": [
+        "pass: below OQMD hull"
+      ],
+      "note": "Targets from Materials Project and GNoME phase stability data. Corrected 2026 headline 36 of 57, new to platform not necessarily new to science. Critique: many products likely compositionally disordered versions of predicted ordered compounds, exactly the disorder risk gate 1 exists to flag. Disorder and phonon fields not stated per target in sources checked.",
+      "attempted": 57,
+      "formed_predicted_structure": 36,
+      "formed_rate": 0.6316
+    }
+  ],
+  "reading": "Campaigns pre-filtered for large hull margin and low disorder formed at high rate, 15 of 16. Unfiltered or weakly filtered campaigns formed at low rate, 0 of 15 and 0 of 6 predicted structures. A-Lab shows the failure mode the disorder gate targets: disordered variants counted as ordered successes. Pass rate of the full three-gate filter on a fresh candidate list is still unmeasured.",
+  "ai_declaration": "Directed by Muhammad Haseem Ajaz. AI assistance from Muse (Meta AI) was used for literature search, code and computation. Errors are ours."
+}
