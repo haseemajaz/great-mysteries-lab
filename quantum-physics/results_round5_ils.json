@@ -1,0 +1,245 @@
+{
+  "experiment": "ILS strengthening of large best-known",
+  "instances": [
+    {
+      "family": "pos_dense",
+      "n": 60,
+      "index": 0,
+      "ils_best": 288.08268013466767,
+      "ils_check_cut": 288.08268013466756,
+      "best_known_before": 288.082680134683,
+      "improvement_over_best_known": -1.5347723092418164e-11,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 60,
+      "index": 1,
+      "ils_best": 279.3375582587533,
+      "ils_check_cut": 279.3375582587532,
+      "best_known_before": 279.337558258748,
+      "improvement_over_best_known": 5.286437954055145e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 60,
+      "index": 2,
+      "ils_best": 278.21411291386397,
+      "ils_check_cut": 278.2141129138638,
+      "best_known_before": 278.214112913869,
+      "improvement_over_best_known": -5.002220859751105e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 60,
+      "index": 3,
+      "ils_best": 280.0045806046394,
+      "ils_check_cut": 280.00458060463933,
+      "best_known_before": 280.004580604641,
+      "improvement_over_best_known": -1.5916157281026244e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 90,
+      "index": 0,
+      "ils_best": 595.4152918026322,
+      "ils_check_cut": 595.4152918026324,
+      "best_known_before": 595.415291802636,
+      "improvement_over_best_known": -3.865352482534945e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 90,
+      "index": 1,
+      "ils_best": 608.5120028710004,
+      "ils_check_cut": 608.5120028710002,
+      "best_known_before": 608.512002871018,
+      "improvement_over_best_known": -1.7621459846850485e-11,
+      "ils_improvements": 1
+    },
+    {
+      "family": "pos_dense",
+      "n": 90,
+      "index": 2,
+      "ils_best": 618.675436279477,
+      "ils_check_cut": 618.6754362794773,
+      "best_known_before": 618.675436279484,
+      "improvement_over_best_known": -6.934897101018578e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "pos_dense",
+      "n": 90,
+      "index": 3,
+      "ils_best": 580.4276499791237,
+      "ils_check_cut": 580.4276499791238,
+      "best_known_before": 580.882535022534,
+      "improvement_over_best_known": -0.454885043410286,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 60,
+      "index": 0,
+      "ils_best": 20.75115070803952,
+      "ils_check_cut": 20.751150708039525,
+      "best_known_before": 20.75115070804,
+      "improvement_over_best_known": -4.796163466380676e-13,
+      "ils_improvements": 1
+    },
+    {
+      "family": "signed_dense",
+      "n": 60,
+      "index": 1,
+      "ils_best": 23.823935353207478,
+      "ils_check_cut": 23.823935353207467,
+      "best_known_before": 23.823935353206,
+      "improvement_over_best_known": 1.4779288903810084e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 60,
+      "index": 2,
+      "ils_best": 22.399315172077333,
+      "ils_check_cut": 22.399315172077333,
+      "best_known_before": 22.399315172085,
+      "improvement_over_best_known": -7.666756118851481e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 60,
+      "index": 3,
+      "ils_best": 18.59242178449979,
+      "ils_check_cut": 18.59242178449979,
+      "best_known_before": 18.592421784509,
+      "improvement_over_best_known": -9.208633855450898e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 90,
+      "index": 0,
+      "ils_best": 30.508439139266233,
+      "ils_check_cut": 30.50843913926623,
+      "best_known_before": 30.508439139255,
+      "improvement_over_best_known": 1.1233680652367184e-11,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 90,
+      "index": 1,
+      "ils_best": 39.666112125437785,
+      "ils_check_cut": 39.66611212543779,
+      "best_known_before": 39.66611212544,
+      "improvement_over_best_known": -2.2168933355715126e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 90,
+      "index": 2,
+      "ils_best": 30.656983639912127,
+      "ils_check_cut": 30.65698363991212,
+      "best_known_before": 30.978075863305,
+      "improvement_over_best_known": -0.32109222339287413,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_dense",
+      "n": 90,
+      "index": 3,
+      "ils_best": 28.86683971476693,
+      "ils_check_cut": 28.86683971476693,
+      "best_known_before": 28.866839714774,
+      "improvement_over_best_known": -7.069900220812997e-12,
+      "ils_improvements": 2
+    },
+    {
+      "family": "signed_p03",
+      "n": 60,
+      "index": 0,
+      "ils_best": 23.235848601576617,
+      "ils_check_cut": 23.235848601576617,
+      "best_known_before": 23.235848601576,
+      "improvement_over_best_known": 6.181721801112872e-13,
+      "ils_improvements": 1
+    },
+    {
+      "family": "signed_p03",
+      "n": 60,
+      "index": 1,
+      "ils_best": 23.88612624503557,
+      "ils_check_cut": 23.886126245035577,
+      "best_known_before": 23.886126245036,
+      "improvement_over_best_known": -4.298783551348606e-13,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_p03",
+      "n": 60,
+      "index": 2,
+      "ils_best": 22.136602350520956,
+      "ils_check_cut": 22.13660235052096,
+      "best_known_before": 22.136602350516,
+      "improvement_over_best_known": 4.956035581926699e-12,
+      "ils_improvements": 0
+    },
+    {
+      "family": "signed_p03",
+      "n": 60,
+      "index": 3,
+      "ils_best": 20.987608483687826,
+      "ils_check_cut": 20.987608483687833,
+      "best_known_before": 20.987608483691,
+      "improvement_over_best_known": -3.176126028847648e-12,
+      "ils_improvements": 1
+    },
+    {
+      "family": "signed_p03",
+      "n": 90,
+      "index": 0,
+      "ils_best": 30.63236721710101,
+      "ils_check_cut": 30.632367217101017,
+      "best_known_before": 30.6323672171,
+      "improvement_over_best_known": 1.0089706847793423e-12,
+      "ils_improvements": 2
+    },
+    {
+      "family": "signed_p03",
+      "n": 90,
+      "index": 1,
+      "ils_best": 29.737953999366372,
+      "ils_check_cut": 29.737953999366365,
+      "best_known_before": 29.737953999378,
+      "improvement_over_best_known": -1.162803187071404e-11,
+      "ils_improvements": 1
+    },
+    {
+      "family": "signed_p03",
+      "n": 90,
+      "index": 2,
+      "ils_best": 35.93353167850921,
+      "ils_check_cut": 35.93353167850918,
+      "best_known_before": 35.933531678497,
+      "improvement_over_best_known": 1.2214229627716122e-11,
+      "ils_improvements": 1
+    },
+    {
+      "family": "signed_p03",
+      "n": 90,
+      "index": 3,
+      "ils_best": 33.28142932373038,
+      "ils_check_cut": 33.28142932373037,
+      "best_known_before": 33.281429323733,
+      "improvement_over_best_known": -2.6219026949547697e-12,
+      "ils_improvements": 0
+    }
+  ]
+}
