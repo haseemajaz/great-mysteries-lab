@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Great Mysteries Lab"
+abstract: >-
+  Open problems across the sciences, attacked in public, with AI help
+  declared. Author and director Muhammad Haseem Ajaz chooses the
+  problems, sets the verification standard and approves every claim.
+  AI assistance from Muse (Meta AI) was used for literature search,
+  hypothesis generation, code, computation and drafting. Muse is a
+  declared tool, not an author. Accounting: solved 0, claims 0.
+  Reproductions, benchmarks, negative results and small verified
+  results only, each labelled at its exact level of verification.
+authors:
+  - family-names: "Ajaz"
+    given-names: "Muhammad Haseem"
+    affiliation: "Tetra Technology, Wah Cantonment, Pakistan"
+version: "0.1.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/haseemajaz/great-mysteries-lab"
+keywords:
+  - open problems
+  - declared AI assistance
+  - reproducibility
+  - mathematics
+  - physics
+  - chemistry
+  - biology
+  - quantum physics
+  - computer science
+  - astronomy
+  - earth science
+# Licence deliberately omitted: licence choice is unresolved and no
+# licence is granted by this file. Add a licence field and a LICENSE
+# file only after Haseem decides.

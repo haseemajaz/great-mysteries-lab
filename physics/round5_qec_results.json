@@ -1,0 +1,332 @@
+{
+  "model": "round four one-sector circuit noise; paired unweighted Manhattan matching against hook-aware reweighted matching, weights minus log single fault mechanism probabilities, exact MILP both",
+  "criterion_fixed_before_run": "pooled d=7 p=0.002,0.003 reweighted failures fewer than unweighted; d=7 reweighted below d=5 at both p",
+  "weights": {
+    "d5_p0.002": {
+      "p": 0.002,
+      "total_probability_mass": {
+        "spatial": 0.1666666666666672,
+        "temporal": 0.1166666666666667,
+        "diagonal": 0.033333333333333326,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.06666666666666676,
+        "hyperedge_6": 0.016666666666666663,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 150,
+        "temporal": 75,
+        "diagonal": 50,
+        "other_pair": 0,
+        "hyperedge_4": 100,
+        "hyperedge_6": 25,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.0033333333333333444,
+        "temporal": 0.004666666666666668,
+        "diagonal": 0.001333333333333333
+      },
+      "weights_minus_log": {
+        "spatial": 5.703782474656197,
+        "temporal": 5.367310238034988,
+        "diagonal": 6.620073206530356
+      }
+    },
+    "d5_p0.003": {
+      "p": 0.003,
+      "total_probability_mass": {
+        "spatial": 0.25000000000000017,
+        "temporal": 0.1750000000000001,
+        "diagonal": 0.05000000000000004,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.10000000000000007,
+        "hyperedge_6": 0.025000000000000015,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 150,
+        "temporal": 75,
+        "diagonal": 50,
+        "other_pair": 0,
+        "hyperedge_4": 100,
+        "hyperedge_6": 25,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.005000000000000004,
+        "temporal": 0.007000000000000004,
+        "diagonal": 0.0020000000000000013
+      },
+      "weights_minus_log": {
+        "spatial": 5.298317366548036,
+        "temporal": 4.961845129926823,
+        "diagonal": 6.214608098422191
+      }
+    },
+    "d7_p0.001": {
+      "p": 0.001,
+      "total_probability_mass": {
+        "spatial": 0.16333333333333278,
+        "temporal": 0.1143333333333335,
+        "diagonal": 0.03266666666666672,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.06533333333333324,
+        "hyperedge_6": 0.016333333333333328,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 294,
+        "temporal": 147,
+        "diagonal": 98,
+        "other_pair": 0,
+        "hyperedge_4": 196,
+        "hyperedge_6": 49,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.001666666666666661,
+        "temporal": 0.0023333333333333366,
+        "diagonal": 0.0006666666666666677
+      },
+      "weights_minus_log": {
+        "spatial": 6.39692965521615,
+        "temporal": 6.0604574185949325,
+        "diagonal": 7.3132203870903
+      }
+    },
+    "d7_p0.002": {
+      "p": 0.002,
+      "total_probability_mass": {
+        "spatial": 0.32666666666666555,
+        "temporal": 0.228666666666667,
+        "diagonal": 0.06533333333333344,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.1306666666666665,
+        "hyperedge_6": 0.032666666666666656,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 294,
+        "temporal": 147,
+        "diagonal": 98,
+        "other_pair": 0,
+        "hyperedge_4": 196,
+        "hyperedge_6": 49,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.003333333333333322,
+        "temporal": 0.004666666666666673,
+        "diagonal": 0.0013333333333333355
+      },
+      "weights_minus_log": {
+        "spatial": 5.7037824746562045,
+        "temporal": 5.367310238034987,
+        "diagonal": 6.620073206530354
+      }
+    },
+    "d7_p0.003": {
+      "p": 0.003,
+      "total_probability_mass": {
+        "spatial": 0.4900000000000004,
+        "temporal": 0.34300000000000025,
+        "diagonal": 0.09800000000000007,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.19600000000000015,
+        "hyperedge_6": 0.04900000000000004,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 294,
+        "temporal": 147,
+        "diagonal": 98,
+        "other_pair": 0,
+        "hyperedge_4": 196,
+        "hyperedge_6": 49,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.005000000000000004,
+        "temporal": 0.007000000000000005,
+        "diagonal": 0.0020000000000000013
+      },
+      "weights_minus_log": {
+        "spatial": 5.298317366548036,
+        "temporal": 4.961845129926823,
+        "diagonal": 6.214608098422191
+      }
+    },
+    "d7_p0.005": {
+      "p": 0.005,
+      "total_probability_mass": {
+        "spatial": 0.8166666666666742,
+        "temporal": 0.571666666666667,
+        "diagonal": 0.1633333333333334,
+        "other_pair": 0.0,
+        "hyperedge_4": 0.3266666666666665,
+        "hyperedge_6": 0.08166666666666658,
+        "zero_defect": 0.0
+      },
+      "mechanism_counts": {
+        "spatial": 294,
+        "temporal": 147,
+        "diagonal": 98,
+        "other_pair": 0,
+        "hyperedge_4": 196,
+        "hyperedge_6": 49,
+        "zero_defect": 0
+      },
+      "per_edge_probability": {
+        "spatial": 0.00833333333333341,
+        "temporal": 0.011666666666666672,
+        "diagonal": 0.003333333333333335
+      },
+      "weights_minus_log": {
+        "spatial": 4.787491742782037,
+        "temporal": 4.451019506160833,
+        "diagonal": 5.703782474656201
+      }
+    }
+  },
+  "single_fault_check": [
+    {
+      "distance": 3,
+      "mechanisms": 144,
+      "unweighted_logical_mechanisms": 27,
+      "reweighted_logical_mechanisms": 27,
+      "unweighted_weighted_factor": 8.999999999999998,
+      "reweighted_weighted_factor": 8.999999999999998,
+      "total_factor": 72.00000000000004
+    },
+    {
+      "distance": 5,
+      "mechanisms": 400,
+      "unweighted_logical_mechanisms": 0,
+      "reweighted_logical_mechanisms": 0,
+      "unweighted_weighted_factor": 0.0,
+      "reweighted_weighted_factor": 0.0,
+      "total_factor": 200.0000000000008
+    },
+    {
+      "distance": 7,
+      "mechanisms": 784,
+      "unweighted_logical_mechanisms": 0,
+      "reweighted_logical_mechanisms": 0,
+      "unweighted_weighted_factor": 0.0,
+      "reweighted_weighted_factor": 0.0,
+      "total_factor": 391.99999999999693
+    }
+  ],
+  "paired": [
+    {
+      "distance": 5,
+      "rounds": 5,
+      "p": 0.002,
+      "trials": 2000,
+      "seed": 20261232,
+      "unweighted_rate": 0.012,
+      "unweighted_se": 0.002434748446965312,
+      "reweighted_rate": 0.0105,
+      "reweighted_se": 0.002279226842593778,
+      "both_fail": 20,
+      "unweighted_only_fail": 4,
+      "reweighted_only_fail": 1,
+      "neither_fail": 1975,
+      "mean_defects": 4.679,
+      "seconds": 51.391478061676025
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "p": 0.003,
+      "trials": 2000,
+      "seed": 20261232,
+      "unweighted_rate": 0.0255,
+      "unweighted_se": 0.003524893615415932,
+      "reweighted_rate": 0.019,
+      "reweighted_se": 0.003052785613173647,
+      "both_fail": 36,
+      "unweighted_only_fail": 15,
+      "reweighted_only_fail": 2,
+      "neither_fail": 1947,
+      "mean_defects": 7.096,
+      "seconds": 134.336843252182
+    },
+    {
+      "distance": 7,
+      "rounds": 7,
+      "p": 0.001,
+      "trials": 2000,
+      "seed": 20261234,
+      "unweighted_rate": 0.0005,
+      "unweighted_se": 0.0004998749843710925,
+      "reweighted_rate": 0.0,
+      "reweighted_se": 0.0,
+      "both_fail": 0,
+      "unweighted_only_fail": 1,
+      "reweighted_only_fail": 0,
+      "neither_fail": 1999,
+      "mean_defects": 6.764,
+      "seconds": 179.5900571346283
+    },
+    {
+      "distance": 7,
+      "rounds": 7,
+      "p": 0.002,
+      "trials": 2000,
+      "seed": 20261234,
+      "unweighted_rate": 0.004,
+      "unweighted_se": 0.001411382301150188,
+      "reweighted_rate": 0.0025,
+      "reweighted_se": 0.001116635571706365,
+      "both_fail": 5,
+      "unweighted_only_fail": 3,
+      "reweighted_only_fail": 0,
+      "neither_fail": 1992,
+      "mean_defects": 13.296,
+      "seconds": 546.2795903682709
+    },
+    {
+      "distance": 7,
+      "rounds": 7,
+      "p": 0.003,
+      "trials": 1000,
+      "seed": 20261234,
+      "unweighted_rate": 0.021,
+      "unweighted_se": 0.004534203347888138,
+      "reweighted_rate": 0.007,
+      "reweighted_se": 0.0026364749192814255,
+      "both_fail": 6,
+      "unweighted_only_fail": 15,
+      "reweighted_only_fail": 1,
+      "neither_fail": 978,
+      "mean_defects": 19.656,
+      "seconds": 245.41606974601746
+    },
+    {
+      "distance": 7,
+      "rounds": 7,
+      "p": 0.005,
+      "trials": 500,
+      "seed": 20261234,
+      "unweighted_rate": 0.07,
+      "unweighted_se": 0.011410521460476731,
+      "reweighted_rate": 0.046,
+      "reweighted_se": 0.00936845771725528,
+      "both_fail": 19,
+      "unweighted_only_fail": 16,
+      "reweighted_only_fail": 4,
+      "neither_fail": 461,
+      "mean_defects": 31.192,
+      "seconds": 227.01298451423645
+    }
+  ],
+  "criterion": {
+    "pooled_d7_trials": 3000,
+    "pooled_d7_failures_unweighted": 29,
+    "pooled_d7_failures_reweighted": 12,
+    "note": "d7 p=0.003 run at 1000 trials and p=0.005 at 500 after first run timed out at 1500s during p=0.003; checkpointed rows before timeout kept",
+    "reweighted_fewer": true
+  }
+}

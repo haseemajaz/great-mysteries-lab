@@ -1,0 +1,106 @@
+brute force verification passed 5 SAT 6 UNSAT
+ordering_natural n8 static=UNSAT(382) vsids=UNSAT(427) hybrid=UNSAT(427) blind_switch=UNSAT(427) signal_switch=UNSAT(427)
+ordering_natural n9 static=UNSAT(941) vsids=UNSAT(1339) hybrid=UNSAT(1339) blind_switch=UNSAT(1335) signal_switch=UNSAT(1339)
+ordering_natural n10 static=UNSAT(2656) vsids=BUDGET(None) hybrid=UNSAT(4195) blind_switch=UNSAT(3246) signal_switch=UNSAT(3246)
+ordering_natural n11 static=BUDGET(None) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+ordering_perm_n9 perm0 static=UNSAT(775) vsids=UNSAT(345) hybrid=UNSAT(345) blind_switch=UNSAT(345) signal_switch=UNSAT(345)
+ordering_perm_n9 perm1 static=UNSAT(508) vsids=UNSAT(506) hybrid=UNSAT(506) blind_switch=UNSAT(519) signal_switch=UNSAT(506)
+ordering_perm_n9 perm2 static=UNSAT(664) vsids=UNSAT(386) hybrid=UNSAT(386) blind_switch=UNSAT(386) signal_switch=UNSAT(386)
+ordering_perm_n9 perm3 static=UNSAT(331) vsids=UNSAT(434) hybrid=UNSAT(434) blind_switch=UNSAT(434) signal_switch=UNSAT(434)
+ordering_perm_n9 perm4 static=UNSAT(779) vsids=UNSAT(523) hybrid=UNSAT(523) blind_switch=UNSAT(549) signal_switch=UNSAT(523)
+ordering_perm_n9 perm5 static=UNSAT(640) vsids=UNSAT(209) hybrid=UNSAT(209) blind_switch=UNSAT(209) signal_switch=UNSAT(209)
+ordering_perm_n9 perm6 static=UNSAT(583) vsids=UNSAT(443) hybrid=UNSAT(443) blind_switch=UNSAT(443) signal_switch=UNSAT(443)
+ordering_perm_n9 perm7 static=UNSAT(475) vsids=UNSAT(424) hybrid=UNSAT(424) blind_switch=UNSAT(424) signal_switch=UNSAT(424)
+seqphp_9_8 perm0 static=UNSAT(2309) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=UNSAT(2752) signal_switch=BUDGET(None)
+seqphp_9_8 perm1 static=UNSAT(2484) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+seqphp_9_8 perm2 static=UNSAT(1591) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=UNSAT(2088) signal_switch=UNSAT(2088)
+seqphp_9_8 perm3 static=UNSAT(1722) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=UNSAT(2197) signal_switch=UNSAT(2197)
+seqphp_9_8 perm4 static=UNSAT(1946) vsids=UNSAT(5975) hybrid=BUDGET(None) blind_switch=UNSAT(2091) signal_switch=UNSAT(2146)
+seqphp_9_8 perm5 static=UNSAT(2273) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=UNSAT(2834) signal_switch=UNSAT(2927)
+seqphp_9_8 perm6 static=UNSAT(3415) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=UNSAT(3906)
+seqphp_9_8 perm7 static=UNSAT(2333) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=UNSAT(2795) signal_switch=UNSAT(2795)
+seqphp_10_9 perm0 static=BUDGET(None) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+seqphp_10_9 perm1 static=BUDGET(None) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+seqphp_10_9 perm2 static=BUDGET(None) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+seqphp_10_9 perm3 static=BUDGET(None) vsids=BUDGET(None) hybrid=BUDGET(None) blind_switch=BUDGET(None) signal_switch=BUDGET(None)
+random_3sat_n150 seed0 static=SAT(5316) vsids=SAT(2303) hybrid=SAT(2303) blind_switch=SAT(5172) signal_switch=SAT(2303)
+random_3sat_n150 seed1 static=UNSAT(2699) vsids=UNSAT(1995) hybrid=UNSAT(1995) blind_switch=UNSAT(2466) signal_switch=UNSAT(1995)
+random_3sat_n150 seed2 static=UNSAT(2030) vsids=UNSAT(1549) hybrid=UNSAT(1549) blind_switch=UNSAT(1865) signal_switch=UNSAT(1549)
+random_3sat_n150 seed3 static=SAT(1072) vsids=SAT(789) hybrid=SAT(789) blind_switch=SAT(656) signal_switch=SAT(789)
+random_3sat_n150 seed4 static=SAT(3434) vsids=SAT(1361) hybrid=SAT(1361) blind_switch=SAT(2755) signal_switch=SAT(1361)
+random_3sat_n150 seed5 static=UNSAT(1761) vsids=UNSAT(1554) hybrid=UNSAT(1554) blind_switch=UNSAT(1693) signal_switch=UNSAT(1554)
+random_3sat_n150 seed6 static=BUDGET(None) vsids=UNSAT(3106) hybrid=UNSAT(3106) blind_switch=BUDGET(None) signal_switch=UNSAT(3106)
+random_3sat_n150 seed7 static=UNSAT(3983) vsids=UNSAT(3498) hybrid=UNSAT(3498) blind_switch=UNSAT(3922) signal_switch=UNSAT(3498)
+{
+  "ordering_natural": {
+    "static_solved": 3,
+    "vsids_solved": 2,
+    "hybrid_solved": 3,
+    "blind_switch_solved": 3,
+    "signal_switch_solved": 3,
+    "routed_to": "vsids",
+    "pure_sign_fraction": 0.16,
+    "static_beats_vsids": true,
+    "hybrid_meets_better_parent": true,
+    "blind_meets_better_parent": true,
+    "signal_meets_better_parent": true,
+    "signal_switched_count": 1
+  },
+  "ordering_perm_n9": {
+    "static_solved": 8,
+    "vsids_solved": 8,
+    "hybrid_solved": 8,
+    "blind_switch_solved": 8,
+    "signal_switch_solved": 8,
+    "routed_to": "vsids",
+    "pure_sign_fraction": 0.2547,
+    "static_beats_vsids": false,
+    "hybrid_meets_better_parent": true,
+    "blind_meets_better_parent": true,
+    "signal_meets_better_parent": true,
+    "signal_switched_count": 0
+  },
+  "seqphp_9_8": {
+    "static_solved": 8,
+    "vsids_solved": 1,
+    "hybrid_solved": 0,
+    "blind_switch_solved": 6,
+    "signal_switch_solved": 6,
+    "routed_to": "vsids",
+    "pure_sign_fraction": 0.4922,
+    "static_beats_vsids": true,
+    "hybrid_meets_better_parent": false,
+    "blind_meets_better_parent": false,
+    "signal_meets_better_parent": false,
+    "signal_switched_count": 6
+  },
+  "seqphp_10_9": {
+    "static_solved": 0,
+    "vsids_solved": 0,
+    "hybrid_solved": 0,
+    "blind_switch_solved": 0,
+    "signal_switch_solved": 0,
+    "routed_to": "vsids",
+    "pure_sign_fraction": 0.459,
+    "static_beats_vsids": false,
+    "hybrid_meets_better_parent": true,
+    "blind_meets_better_parent": true,
+    "signal_meets_better_parent": true,
+    "signal_switched_count": 0
+  },
+  "random_3sat_n150": {
+    "static_solved": 7,
+    "vsids_solved": 8,
+    "hybrid_solved": 8,
+    "blind_switch_solved": 7,
+    "signal_switch_solved": 8,
+    "routed_to": "vsids",
+    "pure_sign_fraction": 0.225,
+    "static_beats_vsids": false,
+    "hybrid_meets_better_parent": true,
+    "blind_meets_better_parent": false,
+    "signal_meets_better_parent": true,
+    "signal_switched_count": 0
+  }
+}
+done

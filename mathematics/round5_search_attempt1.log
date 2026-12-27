@@ -1,0 +1,8 @@
+seed n=64 counts 4/8/16 checker A=(0, 0, 29)
+seed n=66 counts 4/8/16 checker A=(0, 1, 26)
+seed n=68 counts 4/8/16 checker A=(0, 3, 49)
+seed n=70 counts 4/8/16 checker A=(0, 0, 90)
+baseline n=64 {'4': {'mean': 2.3, 'min': 1, 'max': 5}, '8': {'mean': 15.8, 'min': 9, 'max': 23}, '16': {'mean': 1356.0, 'min': 1050, 'max': 1621}, '32': {'mean': 3464456.6, 'min': 2126159, 'max': 4590246}}
+baseline n=66 {'4': {'mean': 2.0, 'min': 0, 'max': 5}, '8': {'mean': 16.4, 'min': 5, 'max': 25}, '16': {'mean': 1355.0, 'min': 1039, 'max': 1635}, '32': {'mean': 3898265.6, 'min': 2523005, 'max': 5051154}}
+baseline n=68 {'4': {'mean': 2, 'min': 0, 'max': 4}, '8': {'mean': 15.1, 'min': 7, 'max': 21}, '16': {'mean': 1333.5, 'min': 997, 'max': 1565}, '32': {'mean': 4185667.1, 'min': 2657608, 'max': 5476395}}
+baseline n=70 {'4': {'mean': 2, 'min': 0, 'max': 4}, '8': {'mean': 17.7, 'min': 10, 'max': 23}, '16': {'mean': 1438.8, 'min': 1229, 'max': 1792}, '32': {'mean': 5048786, 'min': 3702080, 'max': 6258394}}

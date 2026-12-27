@@ -82,7 +82,7 @@ class CDCL:
     def __init__(self, clauses, n_vars, improved=True, timeout=30.0,
                  use_vsids=None, use_phase=None, use_restarts=None,
                  hybrid=False, max_conflicts=None,
-                 switch_at_conflicts=None):
+                 switch_at_conflicts=None, signal_switch=None):
         self.n = n_vars
         self.improved = improved
         self.hybrid_info = None
@@ -91,7 +91,13 @@ class CDCL:
         # strategy, switch branching once after this many conflicts,
         # keeping learnt clauses. Budget fixed before the benchmark.
         self.switch_at_conflicts = switch_at_conflicts
+        # Round five failure-signal switching: switch branching
+        # once when learnt-clause quality stays poor, measured by
+        # mean LBD over a trailing window, instead of at a fixed
+        # conflict count. Parameters fixed before the benchmark.
+        self.signal_switch = signal_switch
         self.switched = False
+        self.switch_at = None
         if hybrid:
             # Round three hybrid: detector picks between the two round
             # one parents exactly as ablated, static order or VSIDS
@@ -158,6 +164,8 @@ class CDCL:
         self.conflicts = 0
         self.learnt_count = 0
         self.restarts = 0
+        self.lbd_history = []
+        self.learnt_len_history = []
 
     # ----- basics -----------------------------------------------------
     def _add_clause(self, clause, learnt, lbd=0):
@@ -322,6 +330,20 @@ class CDCL:
         for idx in candidates[:len(candidates) // 2]:
             self.deleted[idx] = True
 
+    def _switch_due(self):
+        if (self.switch_at_conflicts is not None
+                and self.conflicts >= self.switch_at_conflicts):
+            return True
+        sig = self.signal_switch
+        if sig is None:
+            return False
+        window = sig["window"]
+        if (self.conflicts < sig["min_conflicts"]
+                or len(self.lbd_history) < window):
+            return False
+        recent = self.lbd_history[-window:]
+        return sum(recent) / window >= sig["lbd_threshold"]
+
     # ----- branching ----------------------------------------------------
     def _pick_branch(self):
         if self.use_vsids:
@@ -363,6 +385,8 @@ class CDCL:
                 if len(self.trail_lim) == 0:
                     return self._result("UNSAT", None)
                 learnt, bt_level, lbd = self._analyse(conflict)
+                self.lbd_history.append(lbd)
+                self.learnt_len_history.append(len(learnt))
                 self._cancel_until(bt_level)
                 if len(learnt) == 1:
                     if not self._enqueue(learnt[0]):
@@ -375,12 +399,11 @@ class CDCL:
                     idx = self._add_clause(learnt, learnt=True, lbd=lbd)
                     self.learnt_count += 1
                     self._enqueue(learnt[0], reason=idx)
-                if (self.switch_at_conflicts is not None
-                        and not self.switched
-                        and self.conflicts >= self.switch_at_conflicts):
+                if not self.switched and self._switch_due():
                     # Switch branching after conflict analysis, keep
                     # learnt clauses, restart search from level 0.
                     self.switched = True
+                    self.switch_at = self.conflicts
                     self.use_vsids = not self.use_vsids
                     self._cancel_until(0)
                 if self.conflicts >= next_reduce:
@@ -416,6 +439,9 @@ class CDCL:
             "learnt": self.learnt_count,
             "restarts": self.restarts,
             "switched": self.switched,
+            "switch_at": self.switch_at,
+            "lbd_history": self.lbd_history,
+            "learnt_len_history": self.learnt_len_history,
             "hybrid": self.hybrid_info,
             "time_s": time.time() - self.start,
         }

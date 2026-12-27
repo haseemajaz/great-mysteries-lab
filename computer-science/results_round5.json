@@ -1,0 +1,2519 @@
+{
+  "timeout_s": 25.0,
+  "max_conflicts": 6000,
+  "blind_switch_at": 500,
+  "signal": {
+    "min_conflicts": 500,
+    "window": 100,
+    "lbd_threshold": 10.0
+  },
+  "seed_base": 20261229,
+  "groups": {
+    "ordering_natural": {
+      "labels": [
+        "n8",
+        "n9",
+        "n10",
+        "n11"
+      ],
+      "features": [
+        {
+          "pure_sign_fraction": 0.16,
+          "binary_fraction": 0.14,
+          "mean_clause_length": 2.94,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.13846153846153847,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.12195121951219512,
+          "binary_fraction": 0.10975609756097561,
+          "mean_clause_length": 2.9634146341463414,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.10891089108910891,
+          "binary_fraction": 0.09900990099009901,
+          "mean_clause_length": 2.9702970297029703,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 4,
+          "solved": 3,
+          "sat": 0,
+          "unsat": 3,
+          "budget_exceeded": 1,
+          "switched_count": 0,
+          "total_time_s": 54.991281509399414,
+          "median_conflicts": 941,
+          "total_conflicts_solved": 3979
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 1.3713605403900146,
+            "decisions": 381,
+            "propagations": 5296,
+            "conflicts": 382,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.026246719160105,
+            "verified": null,
+            "label": "n8"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 8.510376691818237,
+            "decisions": 940,
+            "propagations": 15007,
+            "conflicts": 941,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.102127659574468,
+            "verified": null,
+            "label": "n9"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 18.904175281524658,
+            "decisions": 2935,
+            "propagations": 45560,
+            "conflicts": 2656,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 8.16045197740113,
+            "verified": null,
+            "label": "n10"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 26.205368995666504,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n11"
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 4,
+          "solved": 2,
+          "sat": 0,
+          "unsat": 2,
+          "budget_exceeded": 2,
+          "switched_count": 0,
+          "total_time_s": 64.33620238304138,
+          "median_conflicts": 883.0,
+          "total_conflicts_solved": 1766
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 1.1315650939941406,
+            "decisions": 447,
+            "propagations": 4967,
+            "conflicts": 427,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.312206572769953,
+            "verified": null,
+            "label": "n8"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 9.164967060089111,
+            "decisions": 1416,
+            "propagations": 17357,
+            "conflicts": 1339,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.366218236173393,
+            "verified": null,
+            "label": "n9"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 26.826961278915405,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n10"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.212708950042725,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n11"
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 4,
+          "solved": 3,
+          "sat": 0,
+          "unsat": 3,
+          "budget_exceeded": 1,
+          "switched_count": 0,
+          "total_time_s": 52.097240686416626,
+          "median_conflicts": 1339,
+          "total_conflicts_solved": 5961
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 1.8004605770111084,
+            "decisions": 447,
+            "propagations": 4967,
+            "conflicts": 427,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.312206572769953,
+            "verified": null,
+            "label": "n8"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 8.098939895629883,
+            "decisions": 1416,
+            "propagations": 17357,
+            "conflicts": 1339,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.366218236173393,
+            "verified": null,
+            "label": "n9"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 17.397491216659546,
+            "decisions": 4551,
+            "propagations": 61118,
+            "conflicts": 4195,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 8.590605627086314,
+            "verified": null,
+            "label": "n10"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 24.80034899711609,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n11"
+          }
+        ]
+      },
+      "blind_switch": {
+        "summary": {
+          "instances": 4,
+          "solved": 3,
+          "sat": 0,
+          "unsat": 3,
+          "budget_exceeded": 1,
+          "switched_count": 2,
+          "total_time_s": 34.30218434333801,
+          "median_conflicts": 1335,
+          "total_conflicts_solved": 5008
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 2.1962952613830566,
+            "decisions": 447,
+            "propagations": 4967,
+            "conflicts": 427,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.312206572769953,
+            "verified": null,
+            "label": "n8"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 1.811948537826538,
+            "decisions": 1426,
+            "propagations": 16349,
+            "conflicts": 1335,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.466266866566716,
+            "verified": null,
+            "label": "n9"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 14.688796997070312,
+            "decisions": 3513,
+            "propagations": 48216,
+            "conflicts": 3246,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 8.824653312788906,
+            "verified": null,
+            "label": "n10"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 15.605143547058105,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n11"
+          }
+        ]
+      },
+      "signal_switch": {
+        "summary": {
+          "instances": 4,
+          "solved": 3,
+          "sat": 0,
+          "unsat": 3,
+          "budget_exceeded": 1,
+          "switched_count": 1,
+          "total_time_s": 55.31821537017822,
+          "median_conflicts": 1339,
+          "total_conflicts_solved": 5012
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 2.7997591495513916,
+            "decisions": 447,
+            "propagations": 4967,
+            "conflicts": 427,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.312206572769953,
+            "verified": null,
+            "label": "n8"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.4098961353302,
+            "decisions": 1416,
+            "propagations": 17357,
+            "conflicts": 1339,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.366218236173393,
+            "verified": null,
+            "label": "n9"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 24.694926500320435,
+            "decisions": 3513,
+            "propagations": 48216,
+            "conflicts": 3246,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 8.824653312788906,
+            "verified": null,
+            "label": "n10"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 24.413633584976196,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "n11"
+          }
+        ]
+      }
+    },
+    "ordering_perm_n9": {
+      "labels": [
+        "perm0",
+        "perm1",
+        "perm2",
+        "perm3",
+        "perm4",
+        "perm5",
+        "perm6",
+        "perm7"
+      ],
+      "features": [
+        {
+          "pure_sign_fraction": 0.2547008547008547,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.27350427350427353,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2564102564102564,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2564102564102564,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.26666666666666666,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.24273504273504273,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.23931623931623933,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.26666666666666666,
+          "binary_fraction": 0.12307692307692308,
+          "mean_clause_length": 2.953846153846154,
+          "occurrence_cv": 0.0,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 6.803952693939209,
+          "median_conflicts": 611.5,
+          "total_conflicts_solved": 4755
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 2.208502769470215,
+            "decisions": 972,
+            "propagations": 12240,
+            "conflicts": 775,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.943152454780361,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.0025203227996826,
+            "decisions": 645,
+            "propagations": 9028,
+            "conflicts": 508,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.954635108481263,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 1.0515310764312744,
+            "decisions": 805,
+            "propagations": 10371,
+            "conflicts": 664,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.2368024132730016,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.19182443618774414,
+            "decisions": 451,
+            "propagations": 5522,
+            "conflicts": 331,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.515151515151516,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.4075961112976074,
+            "decisions": 1002,
+            "propagations": 12846,
+            "conflicts": 779,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.233933161953727,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.21786928176879883,
+            "decisions": 814,
+            "propagations": 9713,
+            "conflicts": 640,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.846635367762128,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.20528769493103027,
+            "decisions": 800,
+            "propagations": 8807,
+            "conflicts": 583,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.202749140893471,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.5188210010528564,
+            "decisions": 612,
+            "propagations": 7534,
+            "conflicts": 475,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.552742616033755,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 4.355426073074341,
+          "median_conflicts": 429.0,
+          "total_conflicts_solved": 3270
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.8574962615966797,
+            "decisions": 452,
+            "propagations": 3970,
+            "conflicts": 345,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.465116279069767,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 1.5154647827148438,
+            "decisions": 628,
+            "propagations": 6238,
+            "conflicts": 506,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.041584158415842,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.5089962482452393,
+            "decisions": 487,
+            "propagations": 5008,
+            "conflicts": 386,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.402597402597403,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.38230276107788086,
+            "decisions": 508,
+            "propagations": 5964,
+            "conflicts": 434,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.505773672055427,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.27341389656066895,
+            "decisions": 635,
+            "propagations": 6723,
+            "conflicts": 523,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.549808429118774,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.098480224609375,
+            "decisions": 272,
+            "propagations": 3000,
+            "conflicts": 209,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.173076923076923,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.19928979873657227,
+            "decisions": 542,
+            "propagations": 6007,
+            "conflicts": 443,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.599547511312217,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.519982099533081,
+            "decisions": 523,
+            "propagations": 5315,
+            "conflicts": 424,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.8959810874704495,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 3.3482532501220703,
+          "median_conflicts": 429.0,
+          "total_conflicts_solved": 3270
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.7196252346038818,
+            "decisions": 452,
+            "propagations": 3970,
+            "conflicts": 345,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.465116279069767,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.790311336517334,
+            "decisions": 628,
+            "propagations": 6238,
+            "conflicts": 506,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.041584158415842,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.682408332824707,
+            "decisions": 487,
+            "propagations": 5008,
+            "conflicts": 386,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.402597402597403,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.23126602172851562,
+            "decisions": 508,
+            "propagations": 5964,
+            "conflicts": 434,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.505773672055427,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.2205038070678711,
+            "decisions": 635,
+            "propagations": 6723,
+            "conflicts": 523,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.549808429118774,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.10115504264831543,
+            "decisions": 272,
+            "propagations": 3000,
+            "conflicts": 209,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.173076923076923,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.18595123291015625,
+            "decisions": 542,
+            "propagations": 6007,
+            "conflicts": 443,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.599547511312217,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.41703224182128906,
+            "decisions": 523,
+            "propagations": 5315,
+            "conflicts": 424,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.8959810874704495,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "blind_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 2,
+          "total_time_s": 4.006792783737183,
+          "median_conflicts": 429.0,
+          "total_conflicts_solved": 3309
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 0.8973195552825928,
+            "decisions": 452,
+            "propagations": 3970,
+            "conflicts": 345,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.465116279069767,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.9028005599975586,
+            "decisions": 647,
+            "propagations": 6483,
+            "conflicts": 519,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 4.974903474903475,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.21791744232177734,
+            "decisions": 487,
+            "propagations": 5008,
+            "conflicts": 386,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.402597402597403,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.6901004314422607,
+            "decisions": 508,
+            "propagations": 5964,
+            "conflicts": 434,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.505773672055427,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.37484288215637207,
+            "decisions": 673,
+            "propagations": 7115,
+            "conflicts": 549,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 4.492700729927007,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.11422395706176758,
+            "decisions": 272,
+            "propagations": 3000,
+            "conflicts": 209,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.173076923076923,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.2994725704193115,
+            "decisions": 542,
+            "propagations": 6007,
+            "conflicts": 443,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.599547511312217,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.510115385055542,
+            "decisions": 523,
+            "propagations": 5315,
+            "conflicts": 424,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.8959810874704495,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "signal_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 3.530423402786255,
+          "median_conflicts": 429.0,
+          "total_conflicts_solved": 3270
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 1.1835377216339111,
+            "decisions": 452,
+            "propagations": 3970,
+            "conflicts": 345,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.465116279069767,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.809459924697876,
+            "decisions": 628,
+            "propagations": 6238,
+            "conflicts": 506,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.041584158415842,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.29720568656921387,
+            "decisions": 487,
+            "propagations": 5008,
+            "conflicts": 386,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.402597402597403,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.38121581077575684,
+            "decisions": 508,
+            "propagations": 5964,
+            "conflicts": 434,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.505773672055427,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.2874326705932617,
+            "decisions": 635,
+            "propagations": 6723,
+            "conflicts": 523,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.549808429118774,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.07102131843566895,
+            "decisions": 272,
+            "propagations": 3000,
+            "conflicts": 209,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.173076923076923,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.19422698020935059,
+            "decisions": 542,
+            "propagations": 6007,
+            "conflicts": 443,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.599547511312217,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 0.3063232898712158,
+            "decisions": 523,
+            "propagations": 5315,
+            "conflicts": 424,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 4.8959810874704495,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      }
+    },
+    "seqphp_9_8": {
+      "labels": [
+        "perm0",
+        "perm1",
+        "perm2",
+        "perm3",
+        "perm4",
+        "perm5",
+        "perm6",
+        "perm7"
+      ],
+      "features": [
+        {
+          "pure_sign_fraction": 0.49222797927461137,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.44041450777202074,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.5233160621761658,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.5492227979274611,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.47150259067357514,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.5129533678756477,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.45077720207253885,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.49222797927461137,
+          "binary_fraction": 0.9533678756476683,
+          "mean_clause_length": 2.2797927461139897,
+          "occurrence_cv": 0.19917183909278766,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 0,
+          "unsat": 8,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 88.79276299476624,
+          "median_conflicts": 2291.0,
+          "total_conflicts_solved": 18073
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 6.706994295120239,
+            "decisions": 2635,
+            "propagations": 68719,
+            "conflicts": 2309,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.625216637781629,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 14.779712677001953,
+            "decisions": 2856,
+            "propagations": 78488,
+            "conflicts": 2484,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.9073701167942,
+            "verified": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.9017412662506104,
+            "decisions": 1830,
+            "propagations": 50916,
+            "conflicts": 1591,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.903144654088051,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 14.37300992012024,
+            "decisions": 2130,
+            "propagations": 50584,
+            "conflicts": 1722,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.207437536316095,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 16.01325225830078,
+            "decisions": 2352,
+            "propagations": 54472,
+            "conflicts": 1946,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.676092544987147,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 6.492141246795654,
+            "decisions": 2630,
+            "propagations": 71889,
+            "conflicts": 2273,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.133362676056338,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 16.196235179901123,
+            "decisions": 3848,
+            "propagations": 109543,
+            "conflicts": 3415,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.102226127709431,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 10.329676151275635,
+            "decisions": 2735,
+            "propagations": 79687,
+            "conflicts": 2333,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.127358490566038,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 8,
+          "solved": 1,
+          "sat": 0,
+          "unsat": 1,
+          "budget_exceeded": 7,
+          "switched_count": 0,
+          "total_time_s": 208.38983917236328,
+          "median_conflicts": 5975,
+          "total_conflicts_solved": 5975
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 27.90240216255188,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 30.364686250686646,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.31092405319214,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 18.307690620422363,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 24.56070566177368,
+            "decisions": 6945,
+            "propagations": 187413,
+            "conflicts": 5975,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 9.48878473384667,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 26.274969339370728,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm5"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 29.891932249069214,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm6"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.77652883529663,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 8,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 8,
+          "switched_count": 0,
+          "total_time_s": 201.4681956768036
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 26.000945568084717,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 32.74643301963806,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 15.425257444381714,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 16.38479471206665,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 28.28123450279236,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm4"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 26.199992418289185,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm5"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 30.801761627197266,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm6"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.627776384353638,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "blind_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 6,
+          "sat": 0,
+          "unsat": 6,
+          "budget_exceeded": 2,
+          "switched_count": 6,
+          "total_time_s": 108.19392704963684,
+          "median_conflicts": 2474.5,
+          "total_conflicts_solved": 14757
+        },
+        "rows": [
+          {
+            "status": "UNSAT",
+            "time_s": 21.895513772964478,
+            "decisions": 3197,
+            "propagations": 81098,
+            "conflicts": 2752,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.474009451108688,
+            "verified": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 26.08199405670166,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 5.285008192062378,
+            "decisions": 2549,
+            "propagations": 63504,
+            "conflicts": 2088,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.219453761379971,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.81550669670105,
+            "decisions": 2717,
+            "propagations": 65463,
+            "conflicts": 2197,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.117486338797814,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 6.383237361907959,
+            "decisions": 2668,
+            "propagations": 57731,
+            "conflicts": 2091,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.032057416267943,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 7.3095927238464355,
+            "decisions": 3245,
+            "propagations": 88057,
+            "conflicts": 2834,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.730674196964348,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.719648599624634,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 8.703425645828247,
+            "decisions": 3371,
+            "propagations": 91067,
+            "conflicts": 2795,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.8092340730136005,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      },
+      "signal_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 6,
+          "sat": 0,
+          "unsat": 6,
+          "budget_exceeded": 2,
+          "switched_count": 6,
+          "total_time_s": 119.22249507904053,
+          "median_conflicts": 2496.0,
+          "total_conflicts_solved": 16059
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 25.716959476470947,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.742136240005493,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.685956954956055,
+            "decisions": 2549,
+            "propagations": 63504,
+            "conflicts": 2088,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.219453761379971,
+            "verified": null,
+            "label": "perm2"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 15.073051452636719,
+            "decisions": 2717,
+            "propagations": 65463,
+            "conflicts": 2197,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.117486338797814,
+            "verified": null,
+            "label": "perm3"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.510707139968872,
+            "decisions": 2743,
+            "propagations": 59619,
+            "conflicts": 2146,
+            "switched": true,
+            "switch_at": 544,
+            "mean_lbd": 6.178088578088578,
+            "verified": null,
+            "label": "perm4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 5.301249265670776,
+            "decisions": 3366,
+            "propagations": 91324,
+            "conflicts": 2927,
+            "switched": true,
+            "switch_at": 667,
+            "mean_lbd": 6.895762132604238,
+            "verified": null,
+            "label": "perm5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 14.968966245651245,
+            "decisions": 4387,
+            "propagations": 124560,
+            "conflicts": 3906,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.726248399487836,
+            "verified": null,
+            "label": "perm6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 23.22346830368042,
+            "decisions": 3371,
+            "propagations": 91067,
+            "conflicts": 2795,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.8092340730136005,
+            "verified": null,
+            "label": "perm7"
+          }
+        ]
+      }
+    },
+    "seqphp_10_9": {
+      "labels": [
+        "perm0",
+        "perm1",
+        "perm2",
+        "perm3"
+      ],
+      "features": [
+        {
+          "pure_sign_fraction": 0.45901639344262296,
+          "binary_fraction": 0.9590163934426229,
+          "mean_clause_length": 2.2868852459016393,
+          "occurrence_cv": 0.19488783828378345,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.47540983606557374,
+          "binary_fraction": 0.9590163934426229,
+          "mean_clause_length": 2.2868852459016393,
+          "occurrence_cv": 0.19488783828378345,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.4385245901639344,
+          "binary_fraction": 0.9590163934426229,
+          "mean_clause_length": 2.2868852459016393,
+          "occurrence_cv": 0.19488783828378345,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.430327868852459,
+          "binary_fraction": 0.9590163934426229,
+          "mean_clause_length": 2.2868852459016393,
+          "occurrence_cv": 0.19488783828378345,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 4,
+          "switched_count": 0,
+          "total_time_s": 111.24579572677612
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 26.124270915985107,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.906009674072266,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 28.201289653778076,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 29.014225482940674,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 4,
+          "switched_count": 0,
+          "total_time_s": 114.67563700675964
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 28.48917865753174,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 30.185243844985962,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 31.49338459968567,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 24.507829904556274,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 4,
+          "switched_count": 0,
+          "total_time_s": 106.74719715118408
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 25.777095556259155,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.583943843841553,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.971030712127686,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.41512703895569,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          }
+        ]
+      },
+      "blind_switch": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 4,
+          "switched_count": 0,
+          "total_time_s": 99.92757725715637
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 25.318852424621582,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 21.09776020050049,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.620348691940308,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 27.890615940093994,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          }
+        ]
+      },
+      "signal_switch": {
+        "summary": {
+          "instances": 4,
+          "solved": 0,
+          "sat": 0,
+          "unsat": 0,
+          "budget_exceeded": 4,
+          "switched_count": 0,
+          "total_time_s": 108.48076272010803
+        },
+        "rows": [
+          {
+            "status": "BUDGET",
+            "time_s": 26.072030067443848,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm0"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 28.313738346099854,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm1"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 28.18452286720276,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm2"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 25.910471439361572,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "perm3"
+          }
+        ]
+      }
+    },
+    "random_3sat_n150": {
+      "labels": [
+        "seed0",
+        "seed1",
+        "seed2",
+        "seed3",
+        "seed4",
+        "seed5",
+        "seed6",
+        "seed7"
+      ],
+      "features": [
+        {
+          "pure_sign_fraction": 0.225,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.26362605697591174,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2734375,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2613005832210611,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2296875,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2934284587709015,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2875,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28641098093474,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2296875,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2756975055805426,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2515625,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.29687499999999994,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.240625,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.28683687110446593,
+          "strategy": "vsids"
+        },
+        {
+          "pure_sign_fraction": 0.2671875,
+          "binary_fraction": 0.0,
+          "mean_clause_length": 3.0,
+          "occurrence_cv": 0.2749585669544898,
+          "strategy": "vsids"
+        }
+      ],
+      "static": {
+        "summary": {
+          "instances": 8,
+          "solved": 7,
+          "sat": 3,
+          "unsat": 4,
+          "budget_exceeded": 1,
+          "switched_count": 0,
+          "total_time_s": 60.040547609329224,
+          "median_conflicts": 2699,
+          "total_conflicts_solved": 20295
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 7.605325937271118,
+            "decisions": 6273,
+            "propagations": 169485,
+            "conflicts": 5316,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.453160270880361,
+            "verified": true,
+            "label": "seed0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 9.719138383865356,
+            "decisions": 3153,
+            "propagations": 86311,
+            "conflicts": 2699,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.586730911786509,
+            "verified": null,
+            "label": "seed1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.706645965576172,
+            "decisions": 2391,
+            "propagations": 64230,
+            "conflicts": 2030,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.742730409068507,
+            "verified": null,
+            "label": "seed2"
+          },
+          {
+            "status": "SAT",
+            "time_s": 1.6237983703613281,
+            "decisions": 1492,
+            "propagations": 34343,
+            "conflicts": 1072,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.605410447761194,
+            "verified": true,
+            "label": "seed3"
+          },
+          {
+            "status": "SAT",
+            "time_s": 7.604568004608154,
+            "decisions": 4371,
+            "propagations": 106175,
+            "conflicts": 3434,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 9.453698311007571,
+            "verified": true,
+            "label": "seed4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.310734033584595,
+            "decisions": 2213,
+            "propagations": 53945,
+            "conflicts": 1761,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.833522727272728,
+            "verified": null,
+            "label": "seed5"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 19.780133962631226,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "seed6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 4.690202951431274,
+            "decisions": 4712,
+            "propagations": 132510,
+            "conflicts": 3983,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 7.338523355097941,
+            "verified": null,
+            "label": "seed7"
+          }
+        ]
+      },
+      "vsids": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 3,
+          "unsat": 5,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 33.60624861717224,
+          "median_conflicts": 1774.5,
+          "total_conflicts_solved": 16155
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 1.5164482593536377,
+            "decisions": 2853,
+            "propagations": 74024,
+            "conflicts": 2303,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.684324793747286,
+            "verified": true,
+            "label": "seed0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 6.401097059249878,
+            "decisions": 2357,
+            "propagations": 62286,
+            "conflicts": 1995,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.642427281845537,
+            "verified": null,
+            "label": "seed1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.8148651123046875,
+            "decisions": 1797,
+            "propagations": 49299,
+            "conflicts": 1549,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.297157622739018,
+            "verified": null,
+            "label": "seed2"
+          },
+          {
+            "status": "SAT",
+            "time_s": 1.2064080238342285,
+            "decisions": 969,
+            "propagations": 25475,
+            "conflicts": 789,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.760456273764259,
+            "verified": true,
+            "label": "seed3"
+          },
+          {
+            "status": "SAT",
+            "time_s": 2.182680368423462,
+            "decisions": 1631,
+            "propagations": 41975,
+            "conflicts": 1361,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.631153563556209,
+            "verified": true,
+            "label": "seed4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.1950109004974365,
+            "decisions": 1875,
+            "propagations": 46858,
+            "conflicts": 1554,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.0553766902768835,
+            "verified": null,
+            "label": "seed5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 11.493780851364136,
+            "decisions": 3670,
+            "propagations": 100636,
+            "conflicts": 3106,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.393880837359098,
+            "verified": null,
+            "label": "seed6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.7959580421447754,
+            "decisions": 4111,
+            "propagations": 110794,
+            "conflicts": 3498,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.630254503860452,
+            "verified": null,
+            "label": "seed7"
+          }
+        ]
+      },
+      "hybrid": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 3,
+          "unsat": 5,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 34.154654026031494,
+          "median_conflicts": 1774.5,
+          "total_conflicts_solved": 16155
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 1.5781593322753906,
+            "decisions": 2853,
+            "propagations": 74024,
+            "conflicts": 2303,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.684324793747286,
+            "verified": true,
+            "label": "seed0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 6.810972690582275,
+            "decisions": 2357,
+            "propagations": 62286,
+            "conflicts": 1995,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.642427281845537,
+            "verified": null,
+            "label": "seed1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.988403797149658,
+            "decisions": 1797,
+            "propagations": 49299,
+            "conflicts": 1549,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.297157622739018,
+            "verified": null,
+            "label": "seed2"
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.9812202453613281,
+            "decisions": 969,
+            "propagations": 25475,
+            "conflicts": 789,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.760456273764259,
+            "verified": true,
+            "label": "seed3"
+          },
+          {
+            "status": "SAT",
+            "time_s": 2.304335355758667,
+            "decisions": 1631,
+            "propagations": 41975,
+            "conflicts": 1361,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.631153563556209,
+            "verified": true,
+            "label": "seed4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.587472915649414,
+            "decisions": 1875,
+            "propagations": 46858,
+            "conflicts": 1554,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.0553766902768835,
+            "verified": null,
+            "label": "seed5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 12.990256309509277,
+            "decisions": 3670,
+            "propagations": 100636,
+            "conflicts": 3106,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.393880837359098,
+            "verified": null,
+            "label": "seed6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.9138333797454834,
+            "decisions": 4111,
+            "propagations": 110794,
+            "conflicts": 3498,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.630254503860452,
+            "verified": null,
+            "label": "seed7"
+          }
+        ]
+      },
+      "blind_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 7,
+          "sat": 3,
+          "unsat": 4,
+          "budget_exceeded": 1,
+          "switched_count": 7,
+          "total_time_s": 46.74514675140381,
+          "median_conflicts": 2466,
+          "total_conflicts_solved": 18529
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 8.021758556365967,
+            "decisions": 6263,
+            "propagations": 164561,
+            "conflicts": 5172,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.273975251353441,
+            "verified": true,
+            "label": "seed0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 5.373969554901123,
+            "decisions": 2925,
+            "propagations": 78992,
+            "conflicts": 2466,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.329817444219067,
+            "verified": null,
+            "label": "seed1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 3.2853074073791504,
+            "decisions": 2266,
+            "propagations": 59340,
+            "conflicts": 1865,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 5.663090128755365,
+            "verified": null,
+            "label": "seed2"
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.8052971363067627,
+            "decisions": 844,
+            "propagations": 21589,
+            "conflicts": 656,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 6.003048780487805,
+            "verified": true,
+            "label": "seed3"
+          },
+          {
+            "status": "SAT",
+            "time_s": 5.087724924087524,
+            "decisions": 3699,
+            "propagations": 82296,
+            "conflicts": 2755,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 8.459165154264973,
+            "verified": true,
+            "label": "seed4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.6831905841827393,
+            "decisions": 2075,
+            "propagations": 51661,
+            "conflicts": 1693,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 5.60047281323877,
+            "verified": null,
+            "label": "seed5"
+          },
+          {
+            "status": "BUDGET",
+            "time_s": 15.987834692001343,
+            "conflicts": null,
+            "verified": null,
+            "switched": null,
+            "switch_at": null,
+            "label": "seed6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 5.500063896179199,
+            "decisions": 4661,
+            "propagations": 129156,
+            "conflicts": 3922,
+            "switched": true,
+            "switch_at": 500,
+            "mean_lbd": 7.375924509053813,
+            "verified": null,
+            "label": "seed7"
+          }
+        ]
+      },
+      "signal_switch": {
+        "summary": {
+          "instances": 8,
+          "solved": 8,
+          "sat": 3,
+          "unsat": 5,
+          "budget_exceeded": 0,
+          "switched_count": 0,
+          "total_time_s": 35.16877365112305,
+          "median_conflicts": 1774.5,
+          "total_conflicts_solved": 16155
+        },
+        "rows": [
+          {
+            "status": "SAT",
+            "time_s": 5.127522230148315,
+            "decisions": 2853,
+            "propagations": 74024,
+            "conflicts": 2303,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.684324793747286,
+            "verified": true,
+            "label": "seed0"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 5.609432935714722,
+            "decisions": 2357,
+            "propagations": 62286,
+            "conflicts": 1995,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.642427281845537,
+            "verified": null,
+            "label": "seed1"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.6157989501953125,
+            "decisions": 1797,
+            "propagations": 49299,
+            "conflicts": 1549,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.297157622739018,
+            "verified": null,
+            "label": "seed2"
+          },
+          {
+            "status": "SAT",
+            "time_s": 0.9930486679077148,
+            "decisions": 969,
+            "propagations": 25475,
+            "conflicts": 789,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.760456273764259,
+            "verified": true,
+            "label": "seed3"
+          },
+          {
+            "status": "SAT",
+            "time_s": 3.908172130584717,
+            "decisions": 1631,
+            "propagations": 41975,
+            "conflicts": 1361,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.631153563556209,
+            "verified": true,
+            "label": "seed4"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 2.7030725479125977,
+            "decisions": 1875,
+            "propagations": 46858,
+            "conflicts": 1554,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 5.0553766902768835,
+            "verified": null,
+            "label": "seed5"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 6.112165927886963,
+            "decisions": 3670,
+            "propagations": 100636,
+            "conflicts": 3106,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.393880837359098,
+            "verified": null,
+            "label": "seed6"
+          },
+          {
+            "status": "UNSAT",
+            "time_s": 8.099560260772705,
+            "decisions": 4111,
+            "propagations": 110794,
+            "conflicts": 3498,
+            "switched": false,
+            "switch_at": null,
+            "mean_lbd": 6.630254503860452,
+            "verified": null,
+            "label": "seed7"
+          }
+        ]
+      }
+    }
+  },
+  "brute_force_verification": {
+    "instances": 11,
+    "sat": 5,
+    "unsat": 6,
+    "all_configurations_agree": true
+  },
+  "verdict": {
+    "ordering_natural": {
+      "static_solved": 3,
+      "vsids_solved": 2,
+      "hybrid_solved": 3,
+      "blind_switch_solved": 3,
+      "signal_switch_solved": 3,
+      "routed_to": "vsids",
+      "pure_sign_fraction": 0.16,
+      "static_beats_vsids": true,
+      "hybrid_meets_better_parent": true,
+      "blind_meets_better_parent": true,
+      "signal_meets_better_parent": true,
+      "signal_switched_count": 1
+    },
+    "ordering_perm_n9": {
+      "static_solved": 8,
+      "vsids_solved": 8,
+      "hybrid_solved": 8,
+      "blind_switch_solved": 8,
+      "signal_switch_solved": 8,
+      "routed_to": "vsids",
+      "pure_sign_fraction": 0.2547,
+      "static_beats_vsids": false,
+      "hybrid_meets_better_parent": true,
+      "blind_meets_better_parent": true,
+      "signal_meets_better_parent": true,
+      "signal_switched_count": 0
+    },
+    "seqphp_9_8": {
+      "static_solved": 8,
+      "vsids_solved": 1,
+      "hybrid_solved": 0,
+      "blind_switch_solved": 6,
+      "signal_switch_solved": 6,
+      "routed_to": "vsids",
+      "pure_sign_fraction": 0.4922,
+      "static_beats_vsids": true,
+      "hybrid_meets_better_parent": false,
+      "blind_meets_better_parent": false,
+      "signal_meets_better_parent": false,
+      "signal_switched_count": 6
+    },
+    "seqphp_10_9": {
+      "static_solved": 0,
+      "vsids_solved": 0,
+      "hybrid_solved": 0,
+      "blind_switch_solved": 0,
+      "signal_switch_solved": 0,
+      "routed_to": "vsids",
+      "pure_sign_fraction": 0.459,
+      "static_beats_vsids": false,
+      "hybrid_meets_better_parent": true,
+      "blind_meets_better_parent": true,
+      "signal_meets_better_parent": true,
+      "signal_switched_count": 0
+    },
+    "random_3sat_n150": {
+      "static_solved": 7,
+      "vsids_solved": 8,
+      "hybrid_solved": 8,
+      "blind_switch_solved": 7,
+      "signal_switch_solved": 8,
+      "routed_to": "vsids",
+      "pure_sign_fraction": 0.225,
+      "static_beats_vsids": false,
+      "hybrid_meets_better_parent": true,
+      "blind_meets_better_parent": false,
+      "signal_meets_better_parent": true,
+      "signal_switched_count": 0
+    }
+  }
+}
