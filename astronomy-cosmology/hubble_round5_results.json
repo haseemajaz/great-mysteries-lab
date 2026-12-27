@@ -1,0 +1,179 @@
+{
+  "inputs": {
+    "M_I": -4.047,
+    "M_I_stat": 0.022,
+    "M_I_sys": 0.039,
+    "M_I_total_sigma": 0.045,
+    "M_F090W": -4.336,
+    "M_F090W_total_sigma": 0.038,
+    "ngc4258_anchor_sigma_mag": 0.032,
+    "anchor_sigma_h0_units_at_70.39": 1.04
+  },
+  "required_shifts": [
+    {
+      "from": "CCHP TRGB HST+JWST",
+      "h0_from": 70.39,
+      "to": "Planck 2018",
+      "h0_to": 67.36,
+      "required_trgb_zero_point_shift_mag": -0.096,
+      "implied_M_I_if_shifted": -4.143,
+      "shift_in_M_I_total_sigmas": 2.13,
+      "shift_in_M_I_sys_sigmas": 2.45,
+      "single_calibrator_error_needed_mag": 2.29,
+      "six_calibrators_each_mag": 0.382
+    },
+    {
+      "from": "CCHP TRGB HST+JWST",
+      "h0_from": 70.39,
+      "to": "SH0ES 2022",
+      "h0_to": 73.04,
+      "required_trgb_zero_point_shift_mag": 0.08,
+      "implied_M_I_if_shifted": -3.967,
+      "shift_in_M_I_total_sigmas": 1.79,
+      "shift_in_M_I_sys_sigmas": 2.06,
+      "single_calibrator_error_needed_mag": 1.93,
+      "six_calibrators_each_mag": 0.321
+    },
+    {
+      "from": "CCHP TRGB HST+JWST",
+      "h0_from": 70.39,
+      "to": "H0DN 2026",
+      "h0_to": 73.5,
+      "required_trgb_zero_point_shift_mag": 0.094,
+      "implied_M_I_if_shifted": -3.953,
+      "shift_in_M_I_total_sigmas": 2.1,
+      "shift_in_M_I_sys_sigmas": 2.41,
+      "single_calibrator_error_needed_mag": 2.25,
+      "six_calibrators_each_mag": 0.376
+    },
+    {
+      "from": "CCHP TRGB JWST only",
+      "h0_from": 68.81,
+      "to": "Planck 2018",
+      "h0_to": 67.36,
+      "required_trgb_zero_point_shift_mag": -0.046,
+      "implied_M_I_if_shifted": -4.093,
+      "shift_in_M_I_total_sigmas": 1.03,
+      "shift_in_M_I_sys_sigmas": 1.19,
+      "single_calibrator_error_needed_mag": 0.51,
+      "six_calibrators_each_mag": 0.085
+    },
+    {
+      "from": "CCHP TRGB JWST only",
+      "h0_from": 68.81,
+      "to": "SH0ES 2022",
+      "h0_to": 73.04,
+      "required_trgb_zero_point_shift_mag": 0.13,
+      "implied_M_I_if_shifted": -3.917,
+      "shift_in_M_I_total_sigmas": 2.89,
+      "shift_in_M_I_sys_sigmas": 3.32,
+      "single_calibrator_error_needed_mag": 1.43,
+      "six_calibrators_each_mag": 0.238
+    },
+    {
+      "from": "CCHP TRGB JWST only",
+      "h0_from": 68.81,
+      "to": "H0DN 2026",
+      "h0_to": 73.5,
+      "required_trgb_zero_point_shift_mag": 0.143,
+      "implied_M_I_if_shifted": -3.904,
+      "shift_in_M_I_total_sigmas": 3.2,
+      "shift_in_M_I_sys_sigmas": 3.67,
+      "single_calibrator_error_needed_mag": 1.57,
+      "six_calibrators_each_mag": 0.262
+    },
+    {
+      "from": "CCHP JAGB JWST only",
+      "h0_from": 67.8,
+      "to": "Planck 2018",
+      "h0_to": 67.36,
+      "required_trgb_zero_point_shift_mag": -0.014,
+      "implied_M_I_if_shifted": -4.061,
+      "shift_in_M_I_total_sigmas": 0.32,
+      "shift_in_M_I_sys_sigmas": 0.36,
+      "single_calibrator_error_needed_mag": 0.16,
+      "six_calibrators_each_mag": 0.026
+    },
+    {
+      "from": "CCHP JAGB JWST only",
+      "h0_from": 67.8,
+      "to": "SH0ES 2022",
+      "h0_to": 73.04,
+      "required_trgb_zero_point_shift_mag": 0.162,
+      "implied_M_I_if_shifted": -3.885,
+      "shift_in_M_I_total_sigmas": 3.61,
+      "shift_in_M_I_sys_sigmas": 4.15,
+      "single_calibrator_error_needed_mag": 1.78,
+      "six_calibrators_each_mag": 0.296
+    },
+    {
+      "from": "CCHP JAGB JWST only",
+      "h0_from": 67.8,
+      "to": "H0DN 2026",
+      "h0_to": 73.5,
+      "required_trgb_zero_point_shift_mag": 0.175,
+      "implied_M_I_if_shifted": -3.872,
+      "shift_in_M_I_total_sigmas": 3.91,
+      "shift_in_M_I_sys_sigmas": 4.49,
+      "single_calibrator_error_needed_mag": 1.93,
+      "six_calibrators_each_mag": 0.321
+    }
+  ],
+  "sensitivity": [
+    {
+      "zero_point_shift_mag": 0.01,
+      "h0_factor": 1.0046,
+      "h0_pct": 0.46,
+      "h0_units_at_70.39": 0.32
+    },
+    {
+      "zero_point_shift_mag": 0.02,
+      "h0_factor": 1.0093,
+      "h0_pct": 0.93,
+      "h0_units_at_70.39": 0.65
+    },
+    {
+      "zero_point_shift_mag": 0.032,
+      "h0_factor": 1.0148,
+      "h0_pct": 1.48,
+      "h0_units_at_70.39": 1.04
+    },
+    {
+      "zero_point_shift_mag": 0.04,
+      "h0_factor": 1.0186,
+      "h0_pct": 1.86,
+      "h0_units_at_70.39": 1.31
+    },
+    {
+      "zero_point_shift_mag": 0.05,
+      "h0_factor": 1.0233,
+      "h0_pct": 2.33,
+      "h0_units_at_70.39": 1.64
+    },
+    {
+      "zero_point_shift_mag": 0.08,
+      "h0_factor": 1.0375,
+      "h0_pct": 3.75,
+      "h0_units_at_70.39": 2.64
+    },
+    {
+      "zero_point_shift_mag": 0.1,
+      "h0_factor": 1.0471,
+      "h0_pct": 4.71,
+      "h0_units_at_70.39": 3.32
+    },
+    {
+      "zero_point_shift_mag": 0.11,
+      "h0_factor": 1.052,
+      "h0_pct": 5.2,
+      "h0_units_at_70.39": 3.66
+    }
+  ],
+  "sn_scatter_check": {
+    "sigma_sn_h0_units": 0.7,
+    "n_calibrators": 24,
+    "mean_mag_equivalent": 0.0215,
+    "implied_per_sn_scatter_mag": 0.105
+  },
+  "verdict": "Moving CCHP TRGB HST+JWST 70.39 to SH0ES 73.04 needs the TRGB zero point fainter by 0.080 mag, about 1.8 total M_I sigmas; to Planck 67.36 needs it brighter by 0.096 mag, about 2.1 sigmas. No single calibrator can do it, that needs a 1.9 mag error in one of 24 hosts. Arithmetic only, no camp claim."
+}

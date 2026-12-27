@@ -1,0 +1,70 @@
+{
+  "data": "SYNTHETIC harder curves, same seed 20261227 as rounds three and four, no discovery claim",
+  "seconds": 928.9,
+  "round4_gp_tls": {
+    "recovered_sde7": 44,
+    "false_positives_sde7": 1,
+    "shallow_400_800": "3/16"
+  },
+  "stage1_reproduction_check": {
+    "recovered_sde7": 44,
+    "false_positives_sde7": 1
+  },
+  "null_joint_score_median": 5.581517572766801,
+  "null_joint_score_max": 7.504186243070225,
+  "joint_at_thr99": {
+    "threshold_label": "99th percentile of nulls",
+    "threshold": 7.000476860317808,
+    "false_positives": 1,
+    "recovered": 51,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered": 7,
+        "oracle_above_thr": 7,
+        "candidate_has_true": 13
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered": 12,
+        "oracle_above_thr": 11,
+        "candidate_has_true": 12
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered": 32,
+        "oracle_above_thr": 32,
+        "candidate_has_true": 32
+      }
+    }
+  },
+  "joint_at_matched_fp1": {
+    "threshold_label": "midpoint of two largest null scores, exactly 1/60 null FP",
+    "threshold": 7.077313884805467,
+    "false_positives": 1,
+    "recovered": 51,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered": 7,
+        "oracle_above_thr": 7,
+        "candidate_has_true": 13
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered": 12,
+        "oracle_above_thr": 11,
+        "candidate_has_true": 12
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered": 32,
+        "oracle_above_thr": 32,
+        "candidate_has_true": 32
+      }
+    }
+  },
+  "joint_recovered_any_score": 53,
+  "candidate_list_has_true_period_total": 57,
+  "oracle_above_thr99_total": 50
+}

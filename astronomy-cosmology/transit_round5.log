@@ -1,0 +1,190 @@
+null 0 joint 5.40 stage1sde 4.98
+null 1 joint 5.11 stage1sde 3.82
+null 2 joint 5.46 stage1sde 4.75
+null 3 joint 5.05 stage1sde 3.77
+null 4 joint 5.56 stage1sde 5.90
+null 5 joint 5.62 stage1sde 4.79
+null 6 joint 4.79 stage1sde 5.14
+null 7 joint 4.83 stage1sde 4.61
+null 8 joint 6.33 stage1sde 4.75
+null 9 joint 5.33 stage1sde 6.65
+null 10 joint 5.47 stage1sde 4.84
+null 11 joint 5.89 stage1sde 4.40
+null 12 joint 5.60 stage1sde 4.03
+null 13 joint 5.43 stage1sde 4.07
+null 14 joint 4.83 stage1sde 3.92
+null 15 joint 5.96 stage1sde 4.52
+null 16 joint 4.77 stage1sde 4.43
+null 17 joint 6.14 stage1sde 5.36
+null 18 joint 5.81 stage1sde 5.61
+null 19 joint 5.16 stage1sde 4.24
+null 20 joint 5.25 stage1sde 3.75
+null 21 joint 5.58 stage1sde 4.69
+null 22 joint 4.93 stage1sde 3.88
+null 23 joint 5.45 stage1sde 4.43
+null 24 joint 6.51 stage1sde 5.73
+null 25 joint 5.77 stage1sde 4.32
+null 26 joint 5.54 stage1sde 4.14
+null 27 joint 5.93 stage1sde 4.84
+null 28 joint 5.60 stage1sde 6.05
+null 29 joint 5.98 stage1sde 4.12
+null 30 joint 4.93 stage1sde 3.99
+null 31 joint 5.89 stage1sde 4.78
+null 32 joint 5.20 stage1sde 4.08
+null 33 joint 5.20 stage1sde 4.10
+null 34 joint 5.45 stage1sde 4.07
+null 35 joint 6.55 stage1sde 5.76
+null 36 joint 5.50 stage1sde 4.06
+null 37 joint 5.90 stage1sde 5.46
+null 38 joint 5.46 stage1sde 3.89
+null 39 joint 5.00 stage1sde 3.88
+null 40 joint 6.22 stage1sde 4.96
+null 41 joint 6.31 stage1sde 5.88
+null 42 joint 6.40 stage1sde 6.79
+null 43 joint 5.36 stage1sde 3.81
+null 44 joint 6.08 stage1sde 4.42
+null 45 joint 4.82 stage1sde 5.44
+null 46 joint 5.79 stage1sde 5.70
+null 47 joint 7.50 stage1sde 7.34
+null 48 joint 5.80 stage1sde 5.73
+null 49 joint 5.58 stage1sde 5.69
+null 50 joint 6.29 stage1sde 5.00
+null 51 joint 5.42 stage1sde 4.49
+null 52 joint 6.65 stage1sde 5.87
+null 53 joint 5.68 stage1sde 3.89
+null 54 joint 5.69 stage1sde 3.55
+null 55 joint 5.05 stage1sde 4.54
+null 56 joint 5.41 stage1sde 3.75
+null 57 joint 6.00 stage1sde 4.20
+null 58 joint 6.57 stage1sde 6.00
+null 59 joint 5.96 stage1sde 4.76
+inj 0 depth 1069 joint 11.67 rec True oracle 11.17 cand True
+inj 1 depth 2947 joint 45.43 rec True oracle 45.49 cand True
+inj 2 depth 1718 joint 29.99 rec True oracle 28.10 cand True
+inj 3 depth 1690 joint 20.83 rec True oracle 20.13 cand True
+inj 4 depth 2910 joint 34.10 rec True oracle 35.54 cand True
+inj 5 depth 721 joint 9.08 rec True oracle 8.64 cand True
+inj 6 depth 2873 joint 28.54 rec True oracle 28.83 cand True
+inj 7 depth 2212 joint 36.86 rec True oracle 37.13 cand True
+inj 8 depth 1071 joint 13.09 rec True oracle 13.23 cand True
+inj 9 depth 565 joint 10.43 rec True oracle 10.14 cand True
+inj 10 depth 1345 joint 25.56 rec True oracle 24.58 cand True
+inj 11 depth 2542 joint 23.34 rec True oracle 25.77 cand True
+inj 12 depth 2837 joint 46.85 rec True oracle 43.66 cand True
+inj 13 depth 1978 joint 37.17 rec True oracle 34.64 cand True
+inj 14 depth 2945 joint 24.51 rec True oracle 26.94 cand True
+inj 15 depth 471 joint 6.72 rec False oracle 5.95 cand False
+inj 16 depth 1652 joint 20.94 rec True oracle 20.47 cand True
+inj 17 depth 909 joint 11.43 rec True oracle 11.19 cand True
+inj 18 depth 804 joint 12.95 rec True oracle 12.96 cand True
+inj 19 depth 2752 joint 44.77 rec True oracle 44.54 cand True
+inj 20 depth 1828 joint 18.20 rec True oracle 17.95 cand True
+inj 21 depth 732 joint 8.25 rec True oracle 9.09 cand True
+inj 22 depth 732 joint 6.45 rec False oracle 5.86 cand False
+inj 23 depth 2815 joint 23.50 rec True oracle 25.26 cand True
+inj 24 depth 687 joint 9.02 rec True oracle 10.05 cand True
+inj 25 depth 442 joint 6.24 rec False oracle 6.39 cand True
+inj 26 depth 2899 joint 39.05 rec True oracle 40.09 cand True
+inj 27 depth 691 joint 6.78 rec False oracle 6.69 cand True
+inj 28 depth 427 joint 5.32 rec True oracle 4.83 cand True
+inj 29 depth 2671 joint 32.25 rec True oracle 30.59 cand True
+inj 30 depth 2033 joint 27.62 rec True oracle 28.08 cand True
+inj 31 depth 1041 joint 7.08 rec True oracle 6.78 cand True
+inj 32 depth 2023 joint 15.91 rec True oracle 17.56 cand True
+inj 33 depth 2439 joint 29.97 rec True oracle 29.38 cand True
+inj 34 depth 423 joint 6.08 rec False oracle 4.58 cand True
+inj 35 depth 563 joint 6.57 rec True oracle 6.47 cand True
+inj 36 depth 659 joint 7.73 rec True oracle 6.79 cand True
+inj 37 depth 1081 joint 11.56 rec True oracle 13.73 cand True
+inj 38 depth 1642 joint 28.70 rec True oracle 27.05 cand True
+inj 39 depth 784 joint 7.57 rec False oracle 8.18 cand False
+inj 40 depth 2376 joint 36.79 rec True oracle 35.56 cand True
+inj 41 depth 1547 joint 19.08 rec True oracle 18.12 cand True
+inj 42 depth 873 joint 9.64 rec True oracle 9.39 cand True
+inj 43 depth 2468 joint 21.75 rec True oracle 21.54 cand True
+inj 44 depth 1294 joint 16.97 rec True oracle 15.98 cand True
+inj 45 depth 1854 joint 31.48 rec True oracle 31.85 cand True
+inj 46 depth 1473 joint 17.48 rec True oracle 17.62 cand True
+inj 47 depth 2639 joint 35.71 rec True oracle 34.04 cand True
+inj 48 depth 2664 joint 22.42 rec True oracle 21.94 cand True
+inj 49 depth 1255 joint 19.80 rec True oracle 19.31 cand True
+inj 50 depth 1459 joint 26.19 rec True oracle 23.72 cand True
+inj 51 depth 521 joint 11.92 rec True oracle 11.49 cand True
+inj 52 depth 476 joint 6.16 rec False oracle 5.57 cand True
+inj 53 depth 2592 joint 35.19 rec True oracle 34.62 cand True
+inj 54 depth 1894 joint 29.34 rec True oracle 27.98 cand True
+inj 55 depth 1764 joint 18.80 rec True oracle 20.25 cand True
+inj 56 depth 489 joint 10.41 rec True oracle 10.01 cand True
+inj 57 depth 1812 joint 30.92 rec True oracle 29.07 cand True
+inj 58 depth 2918 joint 41.06 rec True oracle 41.71 cand True
+inj 59 depth 2986 joint 23.71 rec True oracle 24.99 cand True
+{
+  "data": "SYNTHETIC harder curves, same seed 20261227 as rounds three and four, no discovery claim",
+  "seconds": 928.9,
+  "round4_gp_tls": {
+    "recovered_sde7": 44,
+    "false_positives_sde7": 1,
+    "shallow_400_800": "3/16"
+  },
+  "stage1_reproduction_check": {
+    "recovered_sde7": 44,
+    "false_positives_sde7": 1
+  },
+  "null_joint_score_median": 5.581517572766801,
+  "null_joint_score_max": 7.504186243070225,
+  "joint_at_thr99": {
+    "threshold_label": "99th percentile of nulls",
+    "threshold": 7.000476860317808,
+    "false_positives": 1,
+    "recovered": 51,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered": 7,
+        "oracle_above_thr": 7,
+        "candidate_has_true": 13
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered": 12,
+        "oracle_above_thr": 11,
+        "candidate_has_true": 12
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered": 32,
+        "oracle_above_thr": 32,
+        "candidate_has_true": 32
+      }
+    }
+  },
+  "joint_at_matched_fp1": {
+    "threshold_label": "at most 1/60 null FP",
+    "threshold": 6.6504415265407095,
+    "false_positives": 2,
+    "recovered": 51,
+    "by_depth": {
+      "400-800ppm": {
+        "n": 16,
+        "recovered": 7,
+        "oracle_above_thr": 9,
+        "candidate_has_true": 13
+      },
+      "800-1500ppm": {
+        "n": 12,
+        "recovered": 12,
+        "oracle_above_thr": 12,
+        "candidate_has_true": 12
+      },
+      "1500-3000ppm": {
+        "n": 32,
+        "recovered": 32,
+        "oracle_above_thr": 32,
+        "candidate_has_true": 32
+      }
+    }
+  },
+  "joint_recovered_any_score": 53,
+  "candidate_list_has_true_period_total": 57,
+  "oracle_above_thr99_total": 50
+}

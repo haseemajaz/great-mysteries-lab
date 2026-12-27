@@ -1,0 +1,150 @@
+{
+  "data": {
+    "openings_months": 291,
+    "openings_range": [
+      "2000-12",
+      "2025-02"
+    ],
+    "theta_months": 291,
+    "theta_range": [
+      "2000-12",
+      "2025-02"
+    ],
+    "theta_min": [
+      "2009-07",
+      0.153
+    ],
+    "theta_max": [
+      "2022-03",
+      2.018
+    ],
+    "annual_theta_years": [
+      2001,
+      2024
+    ],
+    "annual_theta_2021_2024": {
+      "2021": 1.205,
+      "2022": 1.867,
+      "2023": 1.531,
+      "2024": 1.155
+    }
+  },
+  "annual": {
+    "h1": {
+      "ar1": 0.7211,
+      "ar1_theta": 0.8515,
+      "ar1_hinge1": 0.6684,
+      "ar1_theta_hinge1": 0.7787,
+      "ar1_log_theta": 0.8442,
+      "n_origins": 9,
+      "origins": [
+        2011,
+        2019
+      ]
+    },
+    "h2": {
+      "ar1": 1.1168,
+      "ar1_theta": 1.1803,
+      "ar1_hinge1": 1.1168,
+      "ar1_theta_hinge1": 1.1803,
+      "ar1_log_theta": 1.1784,
+      "n_origins": 8,
+      "origins": [
+        2012,
+        2019
+      ]
+    }
+  },
+  "monthly_yoy": {
+    "h12": {
+      "ar1": 0.8629,
+      "ar1_theta": 1.1512,
+      "ar1_hinge1": 0.8995,
+      "ar1_theta_hinge1": 1.1953,
+      "ar1_log_theta": 1.2492,
+      "n_origins": 120,
+      "origins": [
+        120,
+        239
+      ]
+    },
+    "h24": {
+      "ar1": 1.0606,
+      "ar1_theta": 1.2944,
+      "ar1_hinge1": 1.0606,
+      "ar1_theta_hinge1": 1.2944,
+      "ar1_log_theta": 1.4026,
+      "n_origins": 120,
+      "origins": [
+        120,
+        239
+      ]
+    }
+  },
+  "in_sample_phillips": {
+    "theta": {
+      "beta": [
+        0.7466,
+        2.5404
+      ],
+      "t": [
+        4.8,
+        13.67
+      ],
+      "r2": 0.3926,
+      "n": 291
+    },
+    "theta_hinge1": {
+      "beta": [
+        1.853,
+        0.2907,
+        5.448
+      ],
+      "t": [
+        9.65,
+        0.92,
+        8.38
+      ],
+      "r2": 0.5117,
+      "n": 291
+    },
+    "hinge1_only": {
+      "beta": [
+        2.0137,
+        5.9556
+      ],
+      "t": [
+        25.22,
+        17.35
+      ],
+      "r2": 0.5103,
+      "n": 291
+    },
+    "annual_theta_hinge1": {
+      "beta": [
+        1.9677,
+        0.0883,
+        5.9219
+      ],
+      "t": [
+        3.15,
+        0.08,
+        2.69
+      ],
+      "r2": 0.5726,
+      "n": 24,
+      "years": [
+        2001,
+        2024
+      ]
+    }
+  },
+  "criterion": {
+    "fixed_ar1_mae_h1": 0.942,
+    "fixed_ar1_mae_h2": 1.242,
+    "annual_same_origin_ar1_h1": 0.7211,
+    "annual_same_origin_ar1_h2": 1.1168,
+    "best_nonlinear_h1": 0.6684,
+    "best_nonlinear_h2": 1.1168
+  }
+}
