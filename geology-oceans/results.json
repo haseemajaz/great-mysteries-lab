@@ -1,0 +1,189 @@
+{
+  "source": "datasets/earthquakes data/earthquakes-per-year.csv, USGS ANSS ComCat M6+ since 1900, public domain, blob b0982eeba42bd67fe40140d1f23c5baa1e347908",
+  "complete_years": [
+    1900,
+    2025
+  ],
+  "eras": [
+    {
+      "years": [
+        1900,
+        1949
+      ],
+      "n_years": 50,
+      "m6_mean": 87.0,
+      "m6_total": 4350,
+      "m7_mean": 13.84,
+      "m7_total": 692,
+      "m8_mean": 0.92,
+      "m8_total": 46,
+      "b_6_to_7": 0.7983831624978796,
+      "b_7_to_8": 1.1773482627751837,
+      "b_6_to_8": 0.9878657126365316
+    },
+    {
+      "years": [
+        1950,
+        1999
+      ],
+      "n_years": 50,
+      "m6_mean": 135.86,
+      "m6_total": 6793,
+      "m7_mean": 12.5,
+      "m7_total": 625,
+      "m8_mean": 0.68,
+      "m8_total": 34,
+      "b_6_to_7": 1.0361815972466517,
+      "b_7_to_8": 1.26440110030182,
+      "b_6_to_8": 1.1502913487742359
+    },
+    {
+      "years": [
+        1973,
+        2025
+      ],
+      "n_years": 53,
+      "m6_mean": 138.30188679245282,
+      "m6_total": 7330,
+      "m7_mean": 13.754716981132075,
+      "m7_total": 729,
+      "m8_mean": 0.7547169811320755,
+      "m8_total": 40,
+      "b_6_to_7": 1.0023764463231533,
+      "b_7_to_8": 1.2606675369900122,
+      "b_6_to_8": 1.1315219916565828
+    },
+    {
+      "years": [
+        2000,
+        2025
+      ],
+      "n_years": 26,
+      "m6_mean": 149.1153846153846,
+      "m6_total": 3877,
+      "m7_mean": 14.884615384615385,
+      "m7_total": 387,
+      "m8_mean": 1.0769230769230769,
+      "m8_total": 28,
+      "b_6_to_7": 1.0007848359882985,
+      "b_7_to_8": 1.1405529336766922,
+      "b_6_to_8": 1.0706688848324954
+    }
+  ],
+  "trends": [
+    {
+      "key": "m7",
+      "years": [
+        1900,
+        2025
+      ],
+      "mean": 13.523809523809524,
+      "var_over_mean": 1.2407323943661972,
+      "slope_per_decade": 0.05009373828271466,
+      "slope_se_per_decade": 0.10063469840099258,
+      "t": 0.4977779938596266
+    },
+    {
+      "key": "m7",
+      "years": [
+        1973,
+        2025
+      ],
+      "mean": 13.754716981132075,
+      "var_over_mean": 1.084678695789807,
+      "slope_per_decade": 0.8772778584099339,
+      "slope_se_per_decade": 0.3279740996280055,
+      "t": 2.6748388345450427
+    },
+    {
+      "key": "m6",
+      "years": [
+        1973,
+        2025
+      ],
+      "mean": 138.30188679245282,
+      "var_over_mean": 6.468176094028755,
+      "slope_per_decade": 8.280922431865829,
+      "slope_se_per_decade": 2.4515073132427307,
+      "t": 3.377890160528316
+    }
+  ],
+  "forecasts": [
+    {
+      "key": "m7",
+      "first_forecast_year": 1970,
+      "train_start": 1900,
+      "n_forecasts": 56,
+      "interval90_coverage_expanding": 0.9107142857142857,
+      "expanding_mean": {
+        "mae": 3.1634200186537025,
+        "mean_logscore": -2.7601442196537724
+      },
+      "last10_mean": {
+        "mae": 3.144642857142857,
+        "mean_logscore": -2.7899517225328765
+      },
+      "persistence": {
+        "mae": 4.0,
+        "mean_logscore": -3.1383483900710423
+      }
+    },
+    {
+      "key": "m7",
+      "first_forecast_year": 2000,
+      "train_start": 1973,
+      "n_forecasts": 26,
+      "interval90_coverage_expanding": 0.8846153846153846,
+      "expanding_mean": {
+        "mae": 3.72310411420878,
+        "mean_logscore": -2.9086957150337094
+      },
+      "last10_mean": {
+        "mae": 3.4692307692307693,
+        "mean_logscore": -2.9084365193449453
+      },
+      "persistence": {
+        "mae": 5.153846153846154,
+        "mean_logscore": -3.559163626497498
+      }
+    },
+    {
+      "key": "m8",
+      "first_forecast_year": 1970,
+      "train_start": 1900,
+      "n_forecasts": 56,
+      "interval90_coverage_expanding": 0.9642857142857143,
+      "expanding_mean": {
+        "mae": 0.6995119610107393,
+        "mean_logscore": -1.1730957564944966
+      },
+      "last10_mean": {
+        "mae": 0.6910714285714287,
+        "mean_logscore": -1.1699775426108125
+      },
+      "persistence": {
+        "mae": 0.7767857142857143,
+        "mean_logscore": -1.2214515197352758
+      }
+    }
+  ],
+  "event_segment": {
+    "n_events": 1001,
+    "years": [
+      1965,
+      1968
+    ],
+    "mc": 5.5,
+    "n_above_mc": 1001,
+    "mean_mag": 6.02972027972028,
+    "b_aki_mle": 0.7491448843445717,
+    "b_se_approx": 0.0236782051756315,
+    "max_mag": 8.7,
+    "counts_by_rounded_mag": {
+      "6": 883,
+      "7": 103,
+      "8": 14,
+      "9": 1
+    }
+  }
+}

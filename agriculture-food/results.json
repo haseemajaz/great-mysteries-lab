@@ -1,0 +1,163 @@
+{
+  "countries": 151,
+  "benchmark": {
+    "h1": {
+      "n_forecasts_per_model": 2716,
+      "mae_t_per_ha": {
+        "persistence": 0.2769,
+        "mean5": 0.3285,
+        "linear_trend": 0.4516,
+        "damped_trend": 0.2754,
+        "log_trend": 0.5155,
+        "ar1_diff": 0.2639
+      },
+      "mape_pct": {
+        "persistence": 11.41,
+        "mean5": 12.32,
+        "linear_trend": 16.54,
+        "damped_trend": 11.4,
+        "log_trend": 17.7,
+        "ar1_diff": 10.7
+      },
+      "countries_where_persistence_best_mae": 31,
+      "countries_scored": 151,
+      "selected_country_mae": {
+        "Pakistan": {
+          "persistence": 0.1189,
+          "mean5": 0.1474,
+          "linear_trend": 0.1216,
+          "damped_trend": 0.1171,
+          "log_trend": 0.1445,
+          "ar1_diff": 0.0885
+        },
+        "India": {
+          "persistence": 0.1036,
+          "mean5": 0.1546,
+          "linear_trend": 0.1027,
+          "damped_trend": 0.0964,
+          "log_trend": 0.182,
+          "ar1_diff": 0.087
+        },
+        "Bangladesh": {
+          "persistence": 0.0907,
+          "mean5": 0.2689,
+          "linear_trend": 0.4927,
+          "damped_trend": 0.0715,
+          "log_trend": 0.3364,
+          "ar1_diff": 0.0621
+        },
+        "China": {
+          "persistence": 0.0847,
+          "mean5": 0.1989,
+          "linear_trend": 0.2936,
+          "damped_trend": 0.0648,
+          "log_trend": 1.2065,
+          "ar1_diff": 0.0725
+        }
+      }
+    },
+    "h5": {
+      "n_forecasts_per_model": 2112,
+      "mae_t_per_ha": {
+        "persistence": 0.4807,
+        "mean5": 0.5261,
+        "linear_trend": 0.5781,
+        "damped_trend": 0.457,
+        "log_trend": 0.6791,
+        "ar1_diff": 0.4433
+      },
+      "mape_pct": {
+        "persistence": 17.49,
+        "mean5": 17.93,
+        "linear_trend": 20.52,
+        "damped_trend": 17.16,
+        "log_trend": 22.64,
+        "ar1_diff": 16.88
+      },
+      "countries_where_persistence_best_mae": 12,
+      "countries_scored": 151,
+      "selected_country_mae": {
+        "Pakistan": {
+          "persistence": 0.2594,
+          "mean5": 0.366,
+          "linear_trend": 0.1841,
+          "damped_trend": 0.1844,
+          "log_trend": 0.1728,
+          "ar1_diff": 0.1171
+        },
+        "India": {
+          "persistence": 0.2558,
+          "mean5": 0.3491,
+          "linear_trend": 0.1187,
+          "damped_trend": 0.1686,
+          "log_trend": 0.2531,
+          "ar1_diff": 0.1139
+        },
+        "Bangladesh": {
+          "persistence": 0.4421,
+          "mean5": 0.6578,
+          "linear_trend": 0.6944,
+          "damped_trend": 0.3254,
+          "log_trend": 0.4659,
+          "ar1_diff": 0.2133
+        },
+        "China": {
+          "persistence": 0.3844,
+          "mean5": 0.5104,
+          "linear_trend": 0.3591,
+          "damped_trend": 0.1584,
+          "log_trend": 1.6963,
+          "ar1_diff": 0.1175
+        }
+      }
+    }
+  },
+  "descriptive": {
+    "Pakistan": {
+      "1961": 0.8564,
+      "1990": 1.7664000000000002,
+      "2018": 3.1244,
+      "slope_1961_1990_t_ha_yr": 0.0355,
+      "slope_1991_2018_t_ha_yr": 0.0509,
+      "fert_kg_ha_latest": [
+        2017,
+        107.71
+      ]
+    },
+    "India": {
+      "1961": 0.9473,
+      "1990": 1.8912,
+      "2018": 3.2479,
+      "slope_1961_1990_t_ha_yr": 0.0324,
+      "slope_1991_2018_t_ha_yr": 0.0437,
+      "fert_kg_ha_latest": [
+        2017,
+        100.08
+      ]
+    },
+    "Bangladesh": {
+      "1961": 1.6811,
+      "1990": 2.4906,
+      "2018": 4.7907,
+      "slope_1961_1990_t_ha_yr": 0.0275,
+      "slope_1991_2018_t_ha_yr": 0.0938,
+      "fert_kg_ha_latest": [
+        2017,
+        144.45
+      ]
+    },
+    "China": {
+      "1961": 1.211,
+      "1990": 4.3247,
+      "2018": 6.0814,
+      "slope_1961_1990_t_ha_yr": 0.1037,
+      "slope_1991_2018_t_ha_yr": 0.0656,
+      "fert_kg_ha_latest": [
+        2017,
+        219.56
+      ]
+    },
+    "p95_country_yield_2018": 7.751,
+    "pakistan_ratio_to_p95_2018": 0.403
+  }
+}

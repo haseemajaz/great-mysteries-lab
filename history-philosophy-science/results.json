@@ -1,0 +1,224 @@
+{
+ "source_blob": "2661d7e73abd94ce0e1d8edcfea0789d12d7dae5",
+ "csv_sha256": "e0d748a3c25b5ccee6f0dfd6aac5340d3a14c91bc1928ec0c7ae7eb746fa692f",
+ "rows_total": 911,
+ "year_min": 1901,
+ "year_max": 2016,
+ "individuals_with_age": 879,
+ "science_individuals": 588,
+ "all": {
+  "n": 879,
+  "mean_age": 59.46,
+  "median_age": 60,
+  "share_age_ge_60": 0.5108,
+  "share_age_lt_40": 0.0569
+ },
+ "science": {
+  "n": 588,
+  "mean_age": 57.1,
+  "median_age": 56.0,
+  "share_age_ge_60": 0.4167,
+  "share_age_lt_40": 0.0731
+ },
+ "by_category": {
+  "Chemistry": {
+   "n": 174,
+   "mean_age": 58.04,
+   "median_age": 57.0,
+   "share_age_ge_60": 0.4368,
+   "share_age_lt_40": 0.0402,
+   "trend": {
+    "slope_years_per_decade": 1.865,
+    "se_per_decade": 0.223,
+    "n": 174
+   }
+  },
+  "Economics": {
+   "n": 78,
+   "mean_age": 67.08,
+   "median_age": 67.0,
+   "share_age_ge_60": 0.8462,
+   "share_age_lt_40": 0.0,
+   "trend": {
+    "slope_years_per_decade": 0.312,
+    "se_per_decade": 0.661,
+    "n": 78
+   }
+  },
+  "Literature": {
+   "n": 113,
+   "mean_age": 64.67,
+   "median_age": 67,
+   "share_age_ge_60": 0.6726,
+   "share_age_lt_40": 0.0,
+   "trend": {
+    "slope_years_per_decade": 0.862,
+    "se_per_decade": 0.274,
+    "n": 113
+   }
+  },
+  "Medicine": {
+   "n": 211,
+   "mean_age": 57.97,
+   "median_age": 57,
+   "share_age_ge_60": 0.4408,
+   "share_age_lt_40": 0.0569,
+   "trend": {
+    "slope_years_per_decade": 1.272,
+    "se_per_decade": 0.248,
+    "n": 211
+   }
+  },
+  "Peace": {
+   "n": 100,
+   "mean_age": 61.54,
+   "median_age": 62.5,
+   "share_age_ge_60": 0.62,
+   "share_age_lt_40": 0.07,
+   "trend": {
+    "slope_years_per_decade": -0.974,
+    "se_per_decade": 0.349,
+    "n": 100
+   }
+  },
+  "Physics": {
+   "n": 203,
+   "mean_age": 55.37,
+   "median_age": 54,
+   "share_age_ge_60": 0.3744,
+   "share_age_lt_40": 0.1182,
+   "trend": {
+    "slope_years_per_decade": 2.108,
+    "se_per_decade": 0.255,
+    "n": 203
+   }
+  }
+ },
+ "by_decade_science": {
+  "1900": {
+   "n": 33,
+   "mean_age": 51.97,
+   "median_age": 52,
+   "share_age_ge_60": 0.2424,
+   "share_age_lt_40": 0.1212
+  },
+  "1910": {
+   "n": 24,
+   "mean_age": 48.67,
+   "median_age": 47.0,
+   "share_age_ge_60": 0.2083,
+   "share_age_lt_40": 0.1667
+  },
+  "1920": {
+   "n": 33,
+   "mean_age": 50.39,
+   "median_age": 50,
+   "share_age_ge_60": 0.2121,
+   "share_age_lt_40": 0.2424
+  },
+  "1930": {
+   "n": 38,
+   "mean_age": 47.84,
+   "median_age": 46.5,
+   "share_age_ge_60": 0.1579,
+   "share_age_lt_40": 0.2368
+  },
+  "1940": {
+   "n": 30,
+   "mean_age": 54.4,
+   "median_age": 54.5,
+   "share_age_ge_60": 0.2667,
+   "share_age_lt_40": 0.0333
+  },
+  "1950": {
+   "n": 54,
+   "mean_age": 51.37,
+   "median_age": 52.0,
+   "share_age_ge_60": 0.2222,
+   "share_age_lt_40": 0.1481
+  },
+  "1960": {
+   "n": 57,
+   "mean_age": 53.79,
+   "median_age": 53,
+   "share_age_ge_60": 0.3509,
+   "share_age_lt_40": 0.0526
+  },
+  "1970": {
+   "n": 65,
+   "mean_age": 56.77,
+   "median_age": 56,
+   "share_age_ge_60": 0.3538,
+   "share_age_lt_40": 0.0308
+  },
+  "1980": {
+   "n": 66,
+   "mean_age": 58.86,
+   "median_age": 58.0,
+   "share_age_ge_60": 0.4848,
+   "share_age_lt_40": 0.0455
+  },
+  "1990": {
+   "n": 60,
+   "mean_age": 61.1,
+   "median_age": 60.5,
+   "share_age_ge_60": 0.5167,
+   "share_age_lt_40": 0.0
+  },
+  "2000": {
+   "n": 78,
+   "mean_age": 65.86,
+   "median_age": 65.5,
+   "share_age_ge_60": 0.7308,
+   "share_age_lt_40": 0.0
+  },
+  "2010": {
+   "n": 50,
+   "mean_age": 67.16,
+   "median_age": 69.0,
+   "share_age_ge_60": 0.72,
+   "share_age_lt_40": 0.02
+  }
+ },
+ "science_trend": {
+  "slope_years_per_decade": 1.759,
+  "se_per_decade": 0.142,
+  "n": 588
+ },
+ "science_early_1901_1949": {
+  "n": 158,
+  "mean_age": 50.61,
+  "median_age": 50.0,
+  "share_age_ge_60": 0.2152,
+  "share_age_lt_40": 0.1646
+ },
+ "science_late_1980_2016": {
+  "n": 254,
+  "mean_age": 63.17,
+  "median_age": 63.0,
+  "share_age_ge_60": 0.6142,
+  "share_age_lt_40": 0.0157
+ },
+ "science_shared_early": 0.3987,
+ "science_shared_late": 0.9173,
+ "women_1901_1949": {
+  "n": 243,
+  "share_female": 0.0494
+ },
+ "women_1980_2016": {
+  "n": 389,
+  "share_female": 0.0746
+ },
+ "youngest_science": {
+  "full_name": "William Lawrence Bragg",
+  "year": "1915",
+  "category": "Physics",
+  "age": 25
+ },
+ "oldest_science": {
+  "full_name": "Raymond Davis Jr.",
+  "year": "2002",
+  "category": "Physics",
+  "age": 88
+ }
+}

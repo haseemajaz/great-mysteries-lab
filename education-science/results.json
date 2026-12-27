@@ -1,0 +1,184 @@
+{
+ "true": {
+  "d": 1.0,
+  "scale": 9.0,
+  "a": 2.5,
+  "b": 0.35
+ },
+ "exact_recovery": {
+  "d_hat": 0.999999999999964,
+  "scale_hat": 8.99999999999967,
+  "sse": 3.9797820816106163e-28,
+  "max_abs_err": 5.689893001203927e-15,
+  "exp_best_h_over_S": 9.5833740234375,
+  "exp_sse": 0.15244625326768274,
+  "exp_rmse": 0.04666694352654514
+ },
+ "tail_discrimination": {
+  "all": {
+   "n": 200000,
+   "power_logloss": 0.42238977134429295,
+   "exp_logloss": 0.4289463796765209,
+   "mean_outcome": 0.79274
+  },
+  "t_over_S_gt_3": {
+   "n": 61787,
+   "power_logloss": 0.6385566662552276,
+   "exp_logloss": 0.6592299563578349,
+   "mean_outcome": 0.5773706443102918
+  },
+  "t_over_S_gt_10": {
+   "n": 13411,
+   "power_logloss": 0.6320586031859338,
+   "exp_logloss": 0.7178486813614874,
+   "mean_outcome": 0.3558273059428827
+  },
+  "t_over_S_lt_1": {
+   "n": 67813,
+   "power_logloss": 0.20547691010859645,
+   "exp_logloss": 0.2057654700060684,
+   "mean_outcome": 0.9451580080515536
+  }
+ },
+ "fitted": {
+  "d": 1.0026382225993542,
+  "scale": 9.137362537514202,
+  "exp_h": 7.167785831745699,
+  "n_train": 40000,
+  "n_test": 16000
+ },
+ "models": {
+  "power_fitted": {
+   "logloss": 0.3381500331096899,
+   "rmse": 0.31583460013225945,
+   "mean_pred": 0.873335595247775,
+   "mean_outcome": 0.87575
+  },
+  "power_true": {
+   "logloss": 0.3381870782695736,
+   "rmse": 0.31585340121457633,
+   "mean_pred": 0.8720945045962133,
+   "mean_outcome": 0.87575
+  },
+  "exp_fitted": {
+   "logloss": 0.3387066578893913,
+   "rmse": 0.31613374414891665,
+   "mean_pred": 0.8744468008706676,
+   "mean_outcome": 0.87575
+  },
+  "constant_train_mean": {
+   "logloss": 0.3753306714430559,
+   "rmse": 0.32987404888078115,
+   "mean_pred": 0.8735250000000003,
+   "mean_outcome": 0.87575
+  },
+  "power_median_S": {
+   "logloss": 0.5044284218626673,
+   "rmse": 0.39533605291039475,
+   "mean_pred": 0.7953079860390618,
+   "mean_outcome": 0.87575
+  }
+ },
+ "scheduler": {
+  "fixed1": {
+   "reviews_per_item": 180.0,
+   "final_retention_all": 0.9495620635820973,
+   "final_retention_alive": 0.9495620635820973,
+   "alive_frac": 1.0,
+   "median_final_S": 13.959126098644573
+  },
+  "fixed3": {
+   "reviews_per_item": 60.0,
+   "final_retention_all": 0.8500650560565738,
+   "final_retention_alive": 0.8500650560565738,
+   "alive_frac": 1.0,
+   "median_final_S": 11.478937119336539
+  },
+  "fixed7": {
+   "reviews_per_item": 26.0,
+   "final_retention_all": 0.7137615945367676,
+   "final_retention_alive": 0.7137615945367676,
+   "alive_frac": 1.0,
+   "median_final_S": 4.5014053070933855
+  },
+  "fixed14": {
+   "reviews_per_item": 13.0,
+   "final_retention_all": 0.48708749781705807,
+   "final_retention_alive": 0.48708749781705807,
+   "alive_frac": 1.0,
+   "median_final_S": 0.4417597430907525
+  },
+  "R0.95": {
+   "reviews_per_item": 82.27833333333334,
+   "final_retention_all": 0.9316487681385814,
+   "final_retention_alive": 0.9316487681385814,
+   "alive_frac": 1.0,
+   "median_final_S": 12.221752160103922
+  },
+  "R0.9": {
+   "reviews_per_item": 63.349666666666664,
+   "final_retention_all": 0.9086463831140509,
+   "final_retention_alive": 0.9086463831140509,
+   "alive_frac": 1.0,
+   "median_final_S": 9.783993177078813
+  },
+  "R0.85": {
+   "reviews_per_item": 53.824,
+   "final_retention_all": 0.8848670055894114,
+   "final_retention_alive": 0.8848670055894114,
+   "alive_frac": 1.0,
+   "median_final_S": 7.990510993406511
+  },
+  "R0.8": {
+   "reviews_per_item": 46.3,
+   "final_retention_all": 0.8540903730009756,
+   "final_retention_alive": 0.8540903730009756,
+   "alive_frac": 1.0,
+   "median_final_S": 6.279954656014285
+  },
+  "R0.7": {
+   "reviews_per_item": 31.792666666666666,
+   "final_retention_all": 0.7918679788962412,
+   "final_retention_alive": 0.7918679788962412,
+   "alive_frac": 1.0,
+   "median_final_S": 4.005261761578959
+  }
+ },
+ "scheduler_dropout_0p005": {
+  "fixed3": {
+   "reviews_per_item": 39.58733333333333,
+   "final_retention_all": 0.5523302718848654,
+   "final_retention_alive": 0.8529128000886299,
+   "alive_frac": 0.411,
+   "median_final_S": 6.361610514757042
+  },
+  "fixed7": {
+   "reviews_per_item": 17.30666666666667,
+   "final_retention_all": 0.46712788979586023,
+   "final_retention_alive": 0.7227999589858928,
+   "alive_frac": 0.411,
+   "median_final_S": 3.592834884013765
+  },
+  "R0.9": {
+   "reviews_per_item": 43.480666666666664,
+   "final_retention_all": 0.5800668864836045,
+   "final_retention_alive": 0.9060142008790648,
+   "alive_frac": 0.4216666666666667,
+   "median_final_S": 6.239466937232078
+  },
+  "R0.8": {
+   "reviews_per_item": 30.459333333333333,
+   "final_retention_all": 0.5271503898494029,
+   "final_retention_alive": 0.8589423261759858,
+   "alive_frac": 0.404,
+   "median_final_S": 4.664205224872221
+  },
+  "R0.7": {
+   "reviews_per_item": 21.096333333333334,
+   "final_retention_all": 0.47603944845277224,
+   "final_retention_alive": 0.7879347719938988,
+   "alive_frac": 0.41333333333333333,
+   "median_final_S": 3.0682275163220565
+  }
+ }
+}
