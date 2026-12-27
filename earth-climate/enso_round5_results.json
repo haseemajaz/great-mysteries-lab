@@ -1,0 +1,735 @@
+{
+ "target": "NOAA ONI via datasets/el-nino-oni seasons.csv",
+ "predictors": "SOI and trade wind as round four; WWV anomaly NOAA PMEL via hausfath/climate-dashboard enso_warm_water_volume.csv blob c65f5cbabebe818dc0cb4f5fbf3aa537c5c9f724, file dated 2026-12-20, source wwv.dat, public domain source data",
+ "wwv_range": [
+  "1980-01",
+  "2026-11"
+ ],
+ "wwv_months": 563,
+ "origins_from": "2000-01",
+ "protocol": "fixed monthly origins, direct OLS per lead, expanding training pairs with target at or before origin, same origins as round four",
+ "criterion_fixed_round4": "WWV model lead 6 ACC above 0.5 overall and spring origin lead 6 ACC above 0.4",
+ "criterion": {
+  "wwv_only": {
+   "lead6_acc": 0.2917,
+   "spring_lead6_acc": 0.3263,
+   "met": false
+  },
+  "ar_wwv": {
+   "lead6_acc": 0.4274,
+   "spring_lead6_acc": 0.3961,
+   "met": false
+  },
+  "oni_tend_wwv": {
+   "lead6_acc": 0.456,
+   "spring_lead6_acc": 0.4558,
+   "met": false
+  },
+  "full_wwv": {
+   "lead6_acc": 0.4392,
+   "spring_lead6_acc": 0.4,
+   "met": false
+  },
+  "full_wwv_tend": {
+   "lead6_acc": 0.4774,
+   "spring_lead6_acc": 0.4438,
+   "met": false
+  }
+ },
+ "leads": {
+  "1": {
+   "n": 321,
+   "persistence": {
+    "acc": 0.9715,
+    "mae": 0.159
+   },
+   "full": {
+    "acc": 0.9862,
+    "mae": 0.1106
+   },
+   "wwv_only": {
+    "acc": 0.328,
+    "mae": 0.6037
+   },
+   "ar_wwv": {
+    "acc": 0.9798,
+    "mae": 0.1333
+   },
+   "oni_tend_wwv": {
+    "acc": 0.9858,
+    "mae": 0.1114
+   },
+   "full_wwv": {
+    "acc": 0.986,
+    "mae": 0.1109
+   },
+   "full_wwv_tend": {
+    "acc": 0.9891,
+    "mae": 0.096
+   }
+  },
+  "2": {
+   "n": 320,
+   "persistence": {
+    "acc": 0.8931,
+    "mae": 0.3043
+   },
+   "full": {
+    "acc": 0.9389,
+    "mae": 0.23
+   },
+   "wwv_only": {
+    "acc": 0.3827,
+    "mae": 0.5963
+   },
+   "ar_wwv": {
+    "acc": 0.9201,
+    "mae": 0.2598
+   },
+   "oni_tend_wwv": {
+    "acc": 0.937,
+    "mae": 0.2311
+   },
+   "full_wwv": {
+    "acc": 0.9377,
+    "mae": 0.2305
+   },
+   "full_wwv_tend": {
+    "acc": 0.9496,
+    "mae": 0.2058
+   }
+  },
+  "3": {
+   "n": 319,
+   "persistence": {
+    "acc": 0.7786,
+    "mae": 0.4324
+   },
+   "full": {
+    "acc": 0.8567,
+    "mae": 0.3387
+   },
+   "wwv_only": {
+    "acc": 0.3993,
+    "mae": 0.5967
+   },
+   "ar_wwv": {
+    "acc": 0.8257,
+    "mae": 0.3715
+   },
+   "oni_tend_wwv": {
+    "acc": 0.8527,
+    "mae": 0.3434
+   },
+   "full_wwv": {
+    "acc": 0.853,
+    "mae": 0.342
+   },
+   "full_wwv_tend": {
+    "acc": 0.8752,
+    "mae": 0.3174
+   }
+  },
+  "4": {
+   "n": 318,
+   "persistence": {
+    "acc": 0.645,
+    "mae": 0.5405
+   },
+   "full": {
+    "acc": 0.7462,
+    "mae": 0.4315
+   },
+   "wwv_only": {
+    "acc": 0.3834,
+    "mae": 0.606
+   },
+   "ar_wwv": {
+    "acc": 0.7063,
+    "mae": 0.4641
+   },
+   "oni_tend_wwv": {
+    "acc": 0.7405,
+    "mae": 0.4404
+   },
+   "full_wwv": {
+    "acc": 0.7379,
+    "mae": 0.4407
+   },
+   "full_wwv_tend": {
+    "acc": 0.7688,
+    "mae": 0.418
+   }
+  },
+  "5": {
+   "n": 317,
+   "persistence": {
+    "acc": 0.5046,
+    "mae": 0.6286
+   },
+   "full": {
+    "acc": 0.6128,
+    "mae": 0.5136
+   },
+   "wwv_only": {
+    "acc": 0.3434,
+    "mae": 0.6182
+   },
+   "ar_wwv": {
+    "acc": 0.5698,
+    "mae": 0.5362
+   },
+   "oni_tend_wwv": {
+    "acc": 0.6052,
+    "mae": 0.5201
+   },
+   "full_wwv": {
+    "acc": 0.5973,
+    "mae": 0.5238
+   },
+   "full_wwv_tend": {
+    "acc": 0.6333,
+    "mae": 0.5052
+   }
+  },
+  "6": {
+   "n": 316,
+   "persistence": {
+    "acc": 0.3685,
+    "mae": 0.7026
+   },
+   "full": {
+    "acc": 0.4627,
+    "mae": 0.5812
+   },
+   "wwv_only": {
+    "acc": 0.2917,
+    "mae": 0.6282
+   },
+   "ar_wwv": {
+    "acc": 0.4274,
+    "mae": 0.5873
+   },
+   "oni_tend_wwv": {
+    "acc": 0.456,
+    "mae": 0.5808
+   },
+   "full_wwv": {
+    "acc": 0.4392,
+    "mae": 0.5875
+   },
+   "full_wwv_tend": {
+    "acc": 0.4774,
+    "mae": 0.5724
+   }
+  },
+  "7": {
+   "n": 315,
+   "persistence": {
+    "acc": 0.2474,
+    "mae": 0.756
+   },
+   "full": {
+    "acc": 0.3057,
+    "mae": 0.6241
+   },
+   "wwv_only": {
+    "acc": 0.2389,
+    "mae": 0.6396
+   },
+   "ar_wwv": {
+    "acc": 0.2938,
+    "mae": 0.6233
+   },
+   "oni_tend_wwv": {
+    "acc": 0.3073,
+    "mae": 0.6246
+   },
+   "full_wwv": {
+    "acc": 0.2783,
+    "mae": 0.6315
+   },
+   "full_wwv_tend": {
+    "acc": 0.3126,
+    "mae": 0.6188
+   }
+  },
+  "8": {
+   "n": 314,
+   "persistence": {
+    "acc": 0.146,
+    "mae": 0.795
+   },
+   "full": {
+    "acc": 0.1512,
+    "mae": 0.6539
+   },
+   "wwv_only": {
+    "acc": 0.1935,
+    "mae": 0.6478
+   },
+   "ar_wwv": {
+    "acc": 0.1876,
+    "mae": 0.649
+   },
+   "oni_tend_wwv": {
+    "acc": 0.1819,
+    "mae": 0.6513
+   },
+   "full_wwv": {
+    "acc": 0.1427,
+    "mae": 0.6573
+   },
+   "full_wwv_tend": {
+    "acc": 0.1686,
+    "mae": 0.6491
+   }
+  },
+  "9": {
+   "n": 313,
+   "persistence": {
+    "acc": 0.0673,
+    "mae": 0.8203
+   },
+   "full": {
+    "acc": 0.0128,
+    "mae": 0.6708
+   },
+   "wwv_only": {
+    "acc": 0.1586,
+    "mae": 0.65
+   },
+   "ar_wwv": {
+    "acc": 0.1227,
+    "mae": 0.6617
+   },
+   "oni_tend_wwv": {
+    "acc": 0.1151,
+    "mae": 0.6595
+   },
+   "full_wwv": {
+    "acc": 0.0677,
+    "mae": 0.6679
+   },
+   "full_wwv_tend": {
+    "acc": 0.0795,
+    "mae": 0.6652
+   }
+  },
+  "10": {
+   "n": 312,
+   "persistence": {
+    "acc": 0.011,
+    "mae": 0.8462
+   },
+   "full": {
+    "acc": -0.0971,
+    "mae": 0.6765
+   },
+   "wwv_only": {
+    "acc": 0.136,
+    "mae": 0.6492
+   },
+   "ar_wwv": {
+    "acc": 0.0977,
+    "mae": 0.6657
+   },
+   "oni_tend_wwv": {
+    "acc": 0.1144,
+    "mae": 0.656
+   },
+   "full_wwv": {
+    "acc": 0.0618,
+    "mae": 0.6654
+   },
+   "full_wwv_tend": {
+    "acc": 0.0637,
+    "mae": 0.666
+   }
+  },
+  "11": {
+   "n": 311,
+   "persistence": {
+    "acc": -0.0237,
+    "mae": 0.87
+   },
+   "full": {
+    "acc": -0.1578,
+    "mae": 0.6754
+   },
+   "wwv_only": {
+    "acc": 0.1237,
+    "mae": 0.6452
+   },
+   "ar_wwv": {
+    "acc": 0.096,
+    "mae": 0.6661
+   },
+   "oni_tend_wwv": {
+    "acc": 0.1382,
+    "mae": 0.6512
+   },
+   "full_wwv": {
+    "acc": 0.0859,
+    "mae": 0.6626
+   },
+   "full_wwv_tend": {
+    "acc": 0.0832,
+    "mae": 0.6639
+   }
+  },
+  "12": {
+   "n": 310,
+   "persistence": {
+    "acc": -0.0414,
+    "mae": 0.8884
+   },
+   "full": {
+    "acc": -0.1609,
+    "mae": 0.6755
+   },
+   "wwv_only": {
+    "acc": 0.12,
+    "mae": 0.6381
+   },
+   "ar_wwv": {
+    "acc": 0.1034,
+    "mae": 0.6657
+   },
+   "oni_tend_wwv": {
+    "acc": 0.155,
+    "mae": 0.6503
+   },
+   "full_wwv": {
+    "acc": 0.1086,
+    "mae": 0.6626
+   },
+   "full_wwv_tend": {
+    "acc": 0.1043,
+    "mae": 0.665
+   }
+  }
+ },
+ "spring_barrier_split": {
+  "5": {
+   "spring_origins_feb_apr": {
+    "n": 81,
+    "persistence": {
+     "acc": 0.1368,
+     "mae": 0.7726
+    },
+    "full": {
+     "acc": 0.4477,
+     "mae": 0.5202
+    },
+    "wwv_only": {
+     "acc": 0.3062,
+     "mae": 0.5664
+    },
+    "ar_wwv": {
+     "acc": 0.3727,
+     "mae": 0.5376
+    },
+    "oni_tend_wwv": {
+     "acc": 0.4838,
+     "mae": 0.5106
+    },
+    "full_wwv": {
+     "acc": 0.4509,
+     "mae": 0.5181
+    },
+    "full_wwv_tend": {
+     "acc": 0.4982,
+     "mae": 0.5149
+    }
+   },
+   "other_origins": {
+    "n": 236,
+    "persistence": {
+     "acc": 0.6083,
+     "mae": 0.5792
+    },
+    "full": {
+     "acc": 0.6514,
+     "mae": 0.5114
+    },
+    "wwv_only": {
+     "acc": 0.3565,
+     "mae": 0.6359
+    },
+    "ar_wwv": {
+     "acc": 0.6158,
+     "mae": 0.5357
+    },
+    "oni_tend_wwv": {
+     "acc": 0.6373,
+     "mae": 0.5234
+    },
+    "full_wwv": {
+     "acc": 0.633,
+     "mae": 0.5258
+    },
+    "full_wwv_tend": {
+     "acc": 0.6666,
+     "mae": 0.5018
+    }
+   }
+  },
+  "6": {
+   "spring_origins_feb_apr": {
+    "n": 81,
+    "persistence": {
+     "acc": 0.0982,
+     "mae": 0.8704
+    },
+    "full": {
+     "acc": 0.3866,
+     "mae": 0.654
+    },
+    "wwv_only": {
+     "acc": 0.3263,
+     "mae": 0.6647
+    },
+    "ar_wwv": {
+     "acc": 0.3961,
+     "mae": 0.6399
+    },
+    "oni_tend_wwv": {
+     "acc": 0.4558,
+     "mae": 0.6323
+    },
+    "full_wwv": {
+     "acc": 0.4,
+     "mae": 0.6408
+    },
+    "full_wwv_tend": {
+     "acc": 0.4438,
+     "mae": 0.6351
+    }
+   },
+   "other_origins": {
+    "n": 235,
+    "persistence": {
+     "acc": 0.4676,
+     "mae": 0.6447
+    },
+    "full": {
+     "acc": 0.4977,
+     "mae": 0.5561
+    },
+    "wwv_only": {
+     "acc": 0.282,
+     "mae": 0.6156
+    },
+    "ar_wwv": {
+     "acc": 0.452,
+     "mae": 0.5692
+    },
+    "oni_tend_wwv": {
+     "acc": 0.4754,
+     "mae": 0.5631
+    },
+    "full_wwv": {
+     "acc": 0.4651,
+     "mae": 0.5691
+    },
+    "full_wwv_tend": {
+     "acc": 0.5004,
+     "mae": 0.5507
+    }
+   }
+  },
+  "7": {
+   "spring_origins_feb_apr": {
+    "n": 80,
+    "persistence": {
+     "acc": 0.0686,
+     "mae": 0.94
+    },
+    "full": {
+     "acc": 0.2553,
+     "mae": 0.7814
+    },
+    "wwv_only": {
+     "acc": 0.291,
+     "mae": 0.7611
+    },
+    "ar_wwv": {
+     "acc": 0.34,
+     "mae": 0.7446
+    },
+    "oni_tend_wwv": {
+     "acc": 0.3495,
+     "mae": 0.753
+    },
+    "full_wwv": {
+     "acc": 0.2695,
+     "mae": 0.764
+    },
+    "full_wwv_tend": {
+     "acc": 0.3011,
+     "mae": 0.7581
+    }
+   },
+   "other_origins": {
+    "n": 235,
+    "persistence": {
+     "acc": 0.3254,
+     "mae": 0.6933
+    },
+    "full": {
+     "acc": 0.3372,
+     "mae": 0.5706
+    },
+    "wwv_only": {
+     "acc": 0.2218,
+     "mae": 0.5982
+    },
+    "ar_wwv": {
+     "acc": 0.2967,
+     "mae": 0.582
+    },
+    "oni_tend_wwv": {
+     "acc": 0.3121,
+     "mae": 0.5809
+    },
+    "full_wwv": {
+     "acc": 0.2949,
+     "mae": 0.5864
+    },
+    "full_wwv_tend": {
+     "acc": 0.3294,
+     "mae": 0.5713
+    }
+   }
+  },
+  "8": {
+   "spring_origins_feb_apr": {
+    "n": 79,
+    "persistence": {
+     "acc": 0.0599,
+     "mae": 0.977
+    },
+    "full": {
+     "acc": 0.14,
+     "mae": 0.8806
+    },
+    "wwv_only": {
+     "acc": 0.2667,
+     "mae": 0.8384
+    },
+    "ar_wwv": {
+     "acc": 0.2631,
+     "mae": 0.8356
+    },
+    "oni_tend_wwv": {
+     "acc": 0.2482,
+     "mae": 0.8391
+    },
+    "full_wwv": {
+     "acc": 0.1701,
+     "mae": 0.8482
+    },
+    "full_wwv_tend": {
+     "acc": 0.1894,
+     "mae": 0.8507
+    }
+   },
+   "other_origins": {
+    "n": 235,
+    "persistence": {
+     "acc": 0.1886,
+     "mae": 0.7339
+    },
+    "full": {
+     "acc": 0.1646,
+     "mae": 0.5777
+    },
+    "wwv_only": {
+     "acc": 0.1651,
+     "mae": 0.5837
+    },
+    "ar_wwv": {
+     "acc": 0.1657,
+     "mae": 0.5862
+    },
+    "oni_tend_wwv": {
+     "acc": 0.1635,
+     "mae": 0.5882
+    },
+    "full_wwv": {
+     "acc": 0.1371,
+     "mae": 0.5931
+    },
+    "full_wwv_tend": {
+     "acc": 0.1648,
+     "mae": 0.5813
+    }
+   }
+  },
+  "9": {
+   "spring_origins_feb_apr": {
+    "n": 78,
+    "persistence": {
+     "acc": 0.0776,
+     "mae": 0.9495
+    },
+    "full": {
+     "acc": 0.0635,
+     "mae": 0.9133
+    },
+    "wwv_only": {
+     "acc": 0.2431,
+     "mae": 0.8513
+    },
+    "ar_wwv": {
+     "acc": 0.1865,
+     "mae": 0.8682
+    },
+    "oni_tend_wwv": {
+     "acc": 0.1687,
+     "mae": 0.864
+    },
+    "full_wwv": {
+     "acc": 0.1107,
+     "mae": 0.8759
+    },
+    "full_wwv_tend": {
+     "acc": 0.1178,
+     "mae": 0.8804
+    }
+   },
+   "other_origins": {
+    "n": 235,
+    "persistence": {
+     "acc": 0.0642,
+     "mae": 0.7774
+    },
+    "full": {
+     "acc": -0.0053,
+     "mae": 0.5904
+    },
+    "wwv_only": {
+     "acc": 0.1226,
+     "mae": 0.5832
+    },
+    "ar_wwv": {
+     "acc": 0.0923,
+     "mae": 0.5931
+    },
+    "oni_tend_wwv": {
+     "acc": 0.0892,
+     "mae": 0.5917
+    },
+    "full_wwv": {
+     "acc": 0.0482,
+     "mae": 0.5989
+    },
+    "full_wwv_tend": {
+     "acc": 0.061,
+     "mae": 0.5937
+    }
+   }
+  }
+ }
+}

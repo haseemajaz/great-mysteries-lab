@@ -1,0 +1,366 @@
+{
+  "protocol": "4-fold cluster-hash outer OOF, nested inner selection",
+  "labelled": 217,
+  "labels": [
+    "ATPase",
+    "dehydrogenase",
+    "kinase",
+    "membrane",
+    "mitochondrial",
+    "nuclear",
+    "phosphatase",
+    "ribosomal",
+    "synthase",
+    "transcription",
+    "transferase",
+    "transporter"
+  ],
+  "round4_reference_oof_f1": 0.4237,
+  "solver_max_abs_diff": 0.0006207019224118149,
+  "models": {
+    "round4_blend_log3_w0.7_k5": {
+      "oof_micro_f1_at_0.30": 0.4237,
+      "macro": 0.318,
+      "precision": 0.4348,
+      "recall": 0.4132,
+      "per_label_f1": {
+        "ATPase": 0.125,
+        "dehydrogenase": 0.0,
+        "kinase": 0.2308,
+        "membrane": 0.2609,
+        "mitochondrial": 0.6596,
+        "nuclear": 0.0,
+        "phosphatase": 0.0,
+        "ribosomal": 0.6429,
+        "synthase": 0.2609,
+        "transcription": 0.5091,
+        "transferase": 0.4127,
+        "transporter": 0.7143
+      }
+    },
+    "blend_log10_w0.6_k5": {
+      "oof_micro_f1_at_0.30": 0.4367,
+      "macro": 0.3322,
+      "precision": 0.4315,
+      "recall": 0.4421,
+      "per_label_f1": {
+        "ATPase": 0.125,
+        "dehydrogenase": 0.0,
+        "kinase": 0.2456,
+        "membrane": 0.2727,
+        "mitochondrial": 0.72,
+        "nuclear": 0.08,
+        "phosphatase": 0.0909,
+        "ribosomal": 0.6207,
+        "synthase": 0.2857,
+        "transcription": 0.4762,
+        "transferase": 0.3548,
+        "transporter": 0.7143
+      }
+    },
+    "blend_log10_w0.7_k5": {
+      "oof_micro_f1_at_0.30": 0.4358,
+      "macro": 0.3288,
+      "precision": 0.4297,
+      "recall": 0.4421,
+      "per_label_f1": {
+        "ATPase": 0.1333,
+        "dehydrogenase": 0.0,
+        "kinase": 0.2545,
+        "membrane": 0.2609,
+        "mitochondrial": 0.6931,
+        "nuclear": 0.0741,
+        "phosphatase": 0.0,
+        "ribosomal": 0.6429,
+        "synthase": 0.2727,
+        "transcription": 0.5,
+        "transferase": 0.4,
+        "transporter": 0.7143
+      }
+    },
+    "logistic_lam10_only": {
+      "oof_micro_f1_at_0.30": 0.4206,
+      "macro": 0.3277,
+      "precision": 0.4046,
+      "recall": 0.438,
+      "per_label_f1": {
+        "ATPase": 0.25,
+        "dehydrogenase": 0.0,
+        "kinase": 0.2373,
+        "membrane": 0.25,
+        "mitochondrial": 0.6535,
+        "nuclear": 0.0667,
+        "phosphatase": 0.0,
+        "ribosomal": 0.6429,
+        "synthase": 0.16,
+        "transcription": 0.5283,
+        "transferase": 0.4167,
+        "transporter": 0.7273
+      }
+    },
+    "nested_fixed_0.30": {
+      "oof_micro_f1": 0.4234,
+      "macro": 0.3184,
+      "precision": 0.4134,
+      "recall": 0.4339,
+      "chosen_per_outer_fold": [
+        {
+          "outer_fold": 0,
+          "lam": 10.0,
+          "w": 1.0,
+          "k": 5,
+          "inner_oof_f1": 0.3914,
+          "thresholds": {
+            "ATPase": 0.35,
+            "dehydrogenase": 0.1,
+            "kinase": 0.2,
+            "membrane": 0.05,
+            "mitochondrial": 0.15,
+            "nuclear": 0.1,
+            "phosphatase": 0.05,
+            "ribosomal": 0.15,
+            "synthase": 0.35,
+            "transcription": 0.3,
+            "transferase": 0.15,
+            "transporter": 0.65
+          }
+        },
+        {
+          "outer_fold": 1,
+          "lam": 10.0,
+          "w": 0.6,
+          "k": 5,
+          "inner_oof_f1": 0.4088,
+          "thresholds": {
+            "ATPase": 0.15,
+            "dehydrogenase": 0.05,
+            "kinase": 0.05,
+            "membrane": 0.3,
+            "mitochondrial": 0.25,
+            "nuclear": 0.1,
+            "phosphatase": 0.1,
+            "ribosomal": 0.5,
+            "synthase": 0.25,
+            "transcription": 0.45,
+            "transferase": 0.25,
+            "transporter": 0.6
+          }
+        },
+        {
+          "outer_fold": 2,
+          "lam": 3.0,
+          "w": 1.0,
+          "k": 5,
+          "inner_oof_f1": 0.4011,
+          "thresholds": {
+            "ATPase": 0.3,
+            "dehydrogenase": 0.05,
+            "kinase": 0.15,
+            "membrane": 0.2,
+            "mitochondrial": 0.3,
+            "nuclear": 0.05,
+            "phosphatase": 0.15,
+            "ribosomal": 0.25,
+            "synthase": 0.05,
+            "transcription": 0.3,
+            "transferase": 0.25,
+            "transporter": 0.4
+          }
+        },
+        {
+          "outer_fold": 3,
+          "lam": 10.0,
+          "w": 0.7,
+          "k": 5,
+          "inner_oof_f1": 0.3889,
+          "thresholds": {
+            "ATPase": 0.25,
+            "dehydrogenase": 0.05,
+            "kinase": 0.05,
+            "membrane": 0.2,
+            "mitochondrial": 0.3,
+            "nuclear": 0.05,
+            "phosphatase": 0.15,
+            "ribosomal": 0.25,
+            "synthase": 0.05,
+            "transcription": 0.25,
+            "transferase": 0.15,
+            "transporter": 0.35
+          }
+        }
+      ],
+      "per_label_f1": {
+        "ATPase": 0.25,
+        "dehydrogenase": 0.0,
+        "kinase": 0.2105,
+        "membrane": 0.2609,
+        "mitochondrial": 0.7,
+        "nuclear": 0.0,
+        "phosphatase": 0.0,
+        "ribosomal": 0.6207,
+        "synthase": 0.1818,
+        "transcription": 0.5,
+        "transferase": 0.3824,
+        "transporter": 0.7143
+      }
+    },
+    "nested_per_label_thresholds": {
+      "oof_micro_f1": 0.3588,
+      "macro": 0.3363,
+      "precision": 0.2636,
+      "recall": 0.562,
+      "chosen_per_outer_fold": [
+        {
+          "outer_fold": 0,
+          "lam": 10.0,
+          "w": 1.0,
+          "k": 5,
+          "inner_oof_f1": 0.3914,
+          "thresholds": {
+            "ATPase": 0.35,
+            "dehydrogenase": 0.1,
+            "kinase": 0.2,
+            "membrane": 0.05,
+            "mitochondrial": 0.15,
+            "nuclear": 0.1,
+            "phosphatase": 0.05,
+            "ribosomal": 0.15,
+            "synthase": 0.35,
+            "transcription": 0.3,
+            "transferase": 0.15,
+            "transporter": 0.65
+          }
+        },
+        {
+          "outer_fold": 1,
+          "lam": 10.0,
+          "w": 0.6,
+          "k": 5,
+          "inner_oof_f1": 0.4088,
+          "thresholds": {
+            "ATPase": 0.15,
+            "dehydrogenase": 0.05,
+            "kinase": 0.05,
+            "membrane": 0.3,
+            "mitochondrial": 0.25,
+            "nuclear": 0.1,
+            "phosphatase": 0.1,
+            "ribosomal": 0.5,
+            "synthase": 0.25,
+            "transcription": 0.45,
+            "transferase": 0.25,
+            "transporter": 0.6
+          }
+        },
+        {
+          "outer_fold": 2,
+          "lam": 3.0,
+          "w": 1.0,
+          "k": 5,
+          "inner_oof_f1": 0.4011,
+          "thresholds": {
+            "ATPase": 0.3,
+            "dehydrogenase": 0.05,
+            "kinase": 0.15,
+            "membrane": 0.2,
+            "mitochondrial": 0.3,
+            "nuclear": 0.05,
+            "phosphatase": 0.15,
+            "ribosomal": 0.25,
+            "synthase": 0.05,
+            "transcription": 0.3,
+            "transferase": 0.25,
+            "transporter": 0.4
+          }
+        },
+        {
+          "outer_fold": 3,
+          "lam": 10.0,
+          "w": 0.7,
+          "k": 5,
+          "inner_oof_f1": 0.3889,
+          "thresholds": {
+            "ATPase": 0.25,
+            "dehydrogenase": 0.05,
+            "kinase": 0.05,
+            "membrane": 0.2,
+            "mitochondrial": 0.3,
+            "nuclear": 0.05,
+            "phosphatase": 0.15,
+            "ribosomal": 0.25,
+            "synthase": 0.05,
+            "transcription": 0.25,
+            "transferase": 0.15,
+            "transporter": 0.35
+          }
+        }
+      ],
+      "per_label_f1": {
+        "ATPase": 0.1111,
+        "dehydrogenase": 0.0678,
+        "kinase": 0.2523,
+        "membrane": 0.2051,
+        "mitochondrial": 0.6842,
+        "nuclear": 0.2,
+        "phosphatase": 0.1,
+        "ribosomal": 0.6207,
+        "synthase": 0.1154,
+        "transcription": 0.4912,
+        "transferase": 0.4471,
+        "transporter": 0.7407
+      }
+    }
+  },
+  "expanded_labels_secondary": {
+    "labelled": 270,
+    "labels": [
+      "ATPase",
+      "chaperone",
+      "dehydrogenase",
+      "helicase",
+      "hydrolase",
+      "isomerase",
+      "kinase",
+      "ligase",
+      "membrane",
+      "mitochondrial",
+      "nuclear",
+      "oxidoreductase",
+      "phosphatase",
+      "polymerase",
+      "protease",
+      "ribosomal",
+      "synthase",
+      "transcription",
+      "transferase",
+      "transporter"
+    ],
+    "label_counts": {
+      "ATPase": 10,
+      "chaperone": 6,
+      "dehydrogenase": 11,
+      "helicase": 8,
+      "hydrolase": 12,
+      "isomerase": 8,
+      "kinase": 21,
+      "ligase": 16,
+      "membrane": 14,
+      "mitochondrial": 48,
+      "nuclear": 15,
+      "oxidoreductase": 13,
+      "phosphatase": 15,
+      "polymerase": 3,
+      "protease": 5,
+      "ribosomal": 15,
+      "synthase": 13,
+      "transcription": 24,
+      "transferase": 35,
+      "transporter": 21
+    },
+    "blend_log10_w0.6_k5_oof_f1_at_0.30": 0.3503,
+    "macro": 0.2137,
+    "precision": 0.3876,
+    "recall": 0.3195,
+    "note": "broader keyword categories from protein names, different task, not comparable with round four 0.4237"
+  }
+}

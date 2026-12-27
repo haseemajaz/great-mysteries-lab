@@ -1,0 +1,265 @@
+xtb additive_number 1 embed 0 gap 0.1357
+xtb additive_number 10 embed 0 gap 0.0945
+xtb additive_number 11 embed 0 gap 0.1391
+xtb additive_number 12 embed 0 gap 0.1572
+xtb additive_number 13 embed 0 gap 0.1339
+xtb additive_number 14 embed 0 gap 0.1193
+xtb additive_number 15 embed 0 gap 0.1255
+xtb additive_number 16 embed 0 gap 0.12
+xtb additive_number 17 embed 0 gap 0.1225
+xtb additive_number 18 embed 0 gap 0.1222
+xtb additive_number 19 embed 0 gap 0.1285
+xtb additive_number 2 embed 0 gap 0.1223
+xtb additive_number 20 embed 0 gap 0.1111
+xtb additive_number 21 embed 0 gap 0.102
+xtb additive_number 22 embed 0 gap 0.0991
+xtb additive_number 23 embed 0 gap 0.1172
+xtb additive_number 3 embed 0 gap 0.13
+xtb additive_number 4 embed 0 gap 0.1185
+xtb additive_number 5 embed 0 gap 0.1552
+xtb additive_number 6 embed 0 gap 0.1262
+xtb additive_number 7 embed 0 gap 0.1186
+xtb additive_number 8 embed 0 gap 0.1574
+xtb additive_number 9 embed 0 gap 0.1268
+xtb aryl_halide_number 1 embed 0 gap 0.1459
+xtb aryl_halide_number 10 embed 0 gap 0.1199
+xtb aryl_halide_number 11 embed 0 gap 0.1176
+xtb aryl_halide_number 12 embed 0 gap 0.1179
+xtb aryl_halide_number 13 embed 0 gap 0.1149
+xtb aryl_halide_number 14 embed 0 gap 0.1135
+xtb aryl_halide_number 15 embed 0 gap 0.1139
+xtb aryl_halide_number 2 embed 0 gap 0.1353
+xtb aryl_halide_number 3 embed 0 gap 0.1351
+xtb aryl_halide_number 4 embed 0 gap 0.1402
+xtb aryl_halide_number 5 embed 0 gap 0.1383
+xtb aryl_halide_number 6 embed 0 gap 0.1394
+xtb aryl_halide_number 7 embed 0 gap 0.1529
+xtb aryl_halide_number 8 embed 0 gap 0.1484
+xtb aryl_halide_number 9 embed 0 gap 0.1494
+xtb base BTMG embed 0 gap 0.1111
+xtb base MTBD embed 0 gap 0.1744
+xtb base P2Et embed 0 gap 0.1224
+xtb ligand AdBrettPhos embed 0 gap 0.08
+xtb ligand XPhos embed 0 gap 0.0991
+xtb ligand t-BuBrettPhos embed 0 gap 0.0785
+xtb ligand t-BuXPhos embed 0 gap 0.0927
+shapes (3955, 645) (3955, 665) (3955, 725)
+published {
+ "residual_selected": {
+  "alpha": 1.0,
+  "weight": 1.0,
+  "inner_loao_r2": 0.6256
+ },
+ "residual_predicted_effects": {
+  "2": 0.019,
+  "10": 0.934,
+  "12": 0.03
+ },
+ "hurdle_selected": {
+  "alpha": 1.0,
+  "weight": 1.0,
+  "inner_loao_r2": 0.6256
+ },
+ "hurdle_predicted_effects": {
+  "2": 0.019,
+  "10": 0.934,
+  "12": 0.03
+ },
+ "pairwise_ridge_a10": {
+  "n_test": 540,
+  "mae": 13.683,
+  "mae_ci95": [
+   12.779,
+   14.62
+  ],
+  "rmse": 17.879,
+  "r2": 0.5624
+ },
+ "pairwise_plus_xtb_additive": {
+  "n_test": 540,
+  "mae": 18.413,
+  "mae_ci95": [
+   17.155,
+   19.632
+  ],
+  "rmse": 24.196,
+  "r2": 0.1986
+ },
+ "pairwise_plus_xtb_all_components": {
+  "n_test": 540,
+  "mae": 18.926,
+  "mae_ci95": [
+   17.562,
+   20.244
+  ],
+  "rmse": 25.258,
+  "r2": 0.1267
+ },
+ "residual_effect_xtb": {
+  "n_test": 540,
+  "mae": 13.972,
+  "mae_ci95": [
+   13.042,
+   14.918
+  ],
+  "rmse": 18.233,
+  "r2": 0.5449
+ },
+ "residual_hurdle_xtb": {
+  "n_test": 540,
+  "mae": 13.972,
+  "mae_ci95": [
+   13.042,
+   14.918
+  ],
+  "rmse": 18.233,
+  "r2": 0.5449
+ },
+ "ensemble_pairwise_xtb_all": {
+  "n_test": 540,
+  "mae": 16.185,
+  "mae_ci95": [
+   15.075,
+   17.276
+  ],
+  "rmse": 21.272,
+  "r2": 0.3806
+ },
+ "n_train": 3415,
+ "n_test": 540,
+ "pairwise_ridge_a10_per_additive": {
+  "2": {
+   "n_test": 180,
+   "mae": 10.437,
+   "mae_ci95": [
+    9.369,
+    11.531
+   ],
+   "rmse": 12.856,
+   "r2": 0.7874
+  },
+  "10": {
+   "n_test": 180,
+   "mae": 20.554,
+   "mae_ci95": [
+    18.63,
+    22.46
+   ],
+   "rmse": 24.533,
+   "r2": -1.0517
+  },
+  "12": {
+   "n_test": 180,
+   "mae": 10.059,
+   "mae_ci95": [
+    8.769,
+    11.425
+   ],
+   "rmse": 13.85,
+   "r2": 0.728
+  }
+ },
+ "pairwise_plus_xtb_all_components_per_additive": {
+  "2": {
+   "n_test": 180,
+   "mae": 11.223,
+   "mae_ci95": [
+    10.04,
+    12.454
+   ],
+   "rmse": 13.866,
+   "r2": 0.7527
+  },
+  "10": {
+   "n_test": 180,
+   "mae": 37.137,
+   "mae_ci95": [
+    35.046,
+    39.23
+   ],
+   "rmse": 39.785,
+   "r2": -4.3959
+  },
+  "12": {
+   "n_test": 180,
+   "mae": 8.418,
+   "mae_ci95": [
+    7.322,
+    9.627
+   ],
+   "rmse": 11.783,
+   "r2": 0.8032
+  }
+ },
+ "residual_effect_xtb_per_additive": {
+  "2": {
+   "n_test": 180,
+   "mae": 10.441,
+   "mae_ci95": [
+    9.373,
+    11.535
+   ],
+   "rmse": 12.859,
+   "r2": 0.7873
+  },
+  "10": {
+   "n_test": 180,
+   "mae": 21.431,
+   "mae_ci95": [
+    19.502,
+    23.352
+   ],
+   "rmse": 25.312,
+   "r2": -1.184
+  },
+  "12": {
+   "n_test": 180,
+   "mae": 10.044,
+   "mae_ci95": [
+    8.756,
+    11.409
+   ],
+   "rmse": 13.832,
+   "r2": 0.7287
+  }
+ },
+ "residual_hurdle_xtb_per_additive": {
+  "2": {
+   "n_test": 180,
+   "mae": 10.441,
+   "mae_ci95": [
+    9.373,
+    11.535
+   ],
+   "rmse": 12.859,
+   "r2": 0.7873
+  },
+  "10": {
+   "n_test": 180,
+   "mae": 21.431,
+   "mae_ci95": [
+    19.502,
+    23.352
+   ],
+   "rmse": 25.312,
+   "r2": -1.184
+  },
+  "12": {
+   "n_test": 180,
+   "mae": 10.044,
+   "mae_ci95": [
+    8.756,
+    11.409
+   ],
+   "rmse": 13.832,
+   "r2": 0.7287
+  }
+ }
+}
+loao 1 1633
+loao 2 1939
+loao 3 2229
+loao 4 2397
+loao 5 2503
+loao 6 2602
+loao 8 2670
