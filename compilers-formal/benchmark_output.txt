@@ -1,0 +1,342 @@
+{
+ "ring_3var_w8": {
+  "raw_node_reduction_pct": 24.73,
+  "raw_cost_reduction_pct": 34.46,
+  "exprs": 2000,
+  "nodes_before": 32509,
+  "nodes_after": 16417,
+  "node_reduction_pct": 49.5,
+  "cost_before": 25320,
+  "cost_after": 11806,
+  "cost_reduction_pct": 53.37,
+  "optimise_seconds": 0.81,
+  "cost_worse_count": 0
+ },
+ "ring_3var_w32": {
+  "raw_node_reduction_pct": 23.62,
+  "raw_cost_reduction_pct": 33.27,
+  "exprs": 2000,
+  "nodes_before": 32509,
+  "nodes_after": 16657,
+  "node_reduction_pct": 48.76,
+  "cost_before": 25320,
+  "cost_after": 12019,
+  "cost_reduction_pct": 52.53,
+  "optimise_seconds": 0.952,
+  "cost_worse_count": 0
+ },
+ "full_2var_w8": {
+  "raw_node_reduction_pct": 27.97,
+  "raw_cost_reduction_pct": 49.49,
+  "exprs": 2000,
+  "nodes_before": 27116,
+  "nodes_after": 11870,
+  "node_reduction_pct": 56.23,
+  "cost_before": 25700,
+  "cost_after": 9298,
+  "cost_reduction_pct": 63.82,
+  "optimise_seconds": 0.342,
+  "cost_worse_count": 0
+ },
+ "full_2var_w32": {
+  "raw_node_reduction_pct": 26.23,
+  "raw_cost_reduction_pct": 48.45,
+  "exprs": 2000,
+  "nodes_before": 27116,
+  "nodes_after": 12151,
+  "node_reduction_pct": 55.19,
+  "cost_before": 25700,
+  "cost_after": 9486,
+  "cost_reduction_pct": 63.09,
+  "optimise_seconds": 0.304,
+  "cost_worse_count": 0
+ },
+ "full_3var_w8": {
+  "raw_node_reduction_pct": 26.62,
+  "raw_cost_reduction_pct": 48.63,
+  "exprs": 2000,
+  "nodes_before": 27785,
+  "nodes_after": 12673,
+  "node_reduction_pct": 54.39,
+  "cost_before": 25865,
+  "cost_after": 9599,
+  "cost_reduction_pct": 62.89,
+  "optimise_seconds": 0.236,
+  "cost_worse_count": 0
+ },
+ "full_3var_w32": {
+  "raw_node_reduction_pct": 24.95,
+  "raw_cost_reduction_pct": 47.52,
+  "exprs": 2000,
+  "nodes_before": 27785,
+  "nodes_after": 12958,
+  "node_reduction_pct": 53.36,
+  "cost_before": 25865,
+  "cost_after": 9804,
+  "cost_reduction_pct": 62.1,
+  "optimise_seconds": 0.243,
+  "cost_worse_count": 0
+ }
+}
+{
+ "exhaustive8_2var": {
+  "checked": 300,
+  "mismatches": 0,
+  "seconds": 0.2
+ },
+ "exhaustive8_3var_ring": {
+  "checked": 20,
+  "mismatches": 0,
+  "seconds": 1.6
+ },
+ "normal_form_ring": {
+  "proved": 1755,
+  "left_fragment_shift_introduced": 2245,
+  "failed": 0
+ },
+ "random32_differential": {
+  "checked": 2000,
+  "mismatches": 0,
+  "trials_each_plus_edges": 200
+ },
+ "numpy_vs_swar": {
+  "agree": 134,
+  "disagree": 0
+ }
+}
+{
+ "wrong_rewrites": [
+  {
+   "claim": "(x << 1) >> 1 = x",
+   "equal": false,
+   "counterexample": {
+    "x": 128
+   }
+  },
+  {
+   "claim": "(x + y) >> 1 = (x >> 1) + (y >> 1)",
+   "equal": false,
+   "counterexample": {
+    "y": 1,
+    "x": 1
+   }
+  },
+  {
+   "claim": "x * 2 / 2 = x (width 8 overflow)",
+   "equal": false,
+   "counterexample": {
+    "x": 128
+   }
+  },
+  {
+   "claim": "(x >> 1) << 1 = x",
+   "equal": false,
+   "counterexample": {
+    "x": 1
+   }
+  },
+  {
+   "claim": "x - y = -(y - x) is true, but x - y = y - x is not",
+   "equal": false,
+   "counterexample": {
+    "y": 1,
+    "x": 0
+   }
+  },
+  {
+   "claim": "(x & y) | x = y (absorption misapplied)",
+   "equal": false,
+   "counterexample": {
+    "y": 1,
+    "x": 0
+   }
+  },
+  {
+   "claim": "x / 3 = x >> 1 (rounding)",
+   "equal": false,
+   "counterexample": {
+    "x": 2
+   }
+  },
+  {
+   "claim": "(x % 8) + (x / 8) = x",
+   "equal": false,
+   "counterexample": {
+    "x": 8
+   }
+  }
+ ],
+ "true_rewrites": [
+  {
+   "claim": "(x ^ y) + 2*(x & y) = x + y",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  },
+  {
+   "claim": "(x | y) + (x & y) = x + y",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  },
+  {
+   "claim": "x + ~x = 255 at width 8",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  },
+  {
+   "claim": "128*x*(x-1) = 0 at width 8, normal form cannot prove it",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  },
+  {
+   "claim": "(x << 3) >> 3 = x & 31 at width 8",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  },
+  {
+   "claim": "x ^ (x >> 4) ^ (x >> 4) = x",
+   "equal_exhaustive8": true,
+   "normal_form_verdict": null
+  }
+ ]
+}
+{
+ "numpy_2var_seconds": 0.0001,
+ "numpy_3var_seconds": 0.4338,
+ "swar_2var_seconds": 0.2859,
+ "scalar_2var_seconds": 0.2949,
+ "scalar_matches_numpy": true
+}
+{
+ "original": {
+  "seconds_50_exprs_x_20000_inputs": 1.761,
+  "checksum_mod": 911335
+ },
+ "optimised": {
+  "seconds_50_exprs_x_20000_inputs": 1.231,
+  "checksum_mod": 911335
+ }
+}
+superopt size 2: 11 new, 21 total, 0.0s
+superopt size 3: 92 new, 113 total, 0.1s
+superopt size 4: 211 new, 324 total, 0.0s
+superopt size 5: 2043 new, 2367 total, 0.0s
+superopt size 6: 7157 new, 9524 total, 0.4s
+superopt size 7: 65117 new, 74641 total, 4.1s
+superopt size 8: 285644 new, 360285 total, 16.6s
+{
+ "grammar_max_size": 8,
+ "distinct_functions_by_size": {
+  "1": 10,
+  "2": 11,
+  "3": 92,
+  "4": 211,
+  "5": 2043,
+  "6": 7157,
+  "7": 65117,
+  "8": 285644
+ },
+ "distinct_functions_total": 360285,
+ "targets": [
+  {
+   "target": "10 * x",
+   "target_nodes": 3,
+   "optimal_in_grammar": "x * (2 + 8)",
+   "optimal_nodes": 5,
+   "optimiser_output": "10 * x",
+   "optimiser_nodes": 3,
+   "optimal_cost": 4,
+   "optimiser_cost": 3
+  },
+  {
+   "target": "7 * x",
+   "target_nodes": 3,
+   "optimal_in_grammar": "7 * x",
+   "optimal_nodes": 3,
+   "optimiser_output": "(x << 3) - x",
+   "optimiser_nodes": 5,
+   "optimal_cost": 3,
+   "optimiser_cost": 2
+  },
+  {
+   "target": "100 * x",
+   "target_nodes": 3,
+   "optimal_in_grammar": "x * (8 - ~16) << 2",
+   "optimal_nodes": 8,
+   "optimiser_output": "100 * x",
+   "optimiser_nodes": 3,
+   "optimal_cost": 6,
+   "optimiser_cost": 3
+  },
+  {
+   "target": "255 * x",
+   "target_nodes": 3,
+   "optimal_in_grammar": "-x",
+   "optimal_nodes": 2,
+   "optimiser_output": "-x",
+   "optimiser_nodes": 2,
+   "optimal_cost": 1,
+   "optimiser_cost": 1
+  },
+  {
+   "target": "x & 15 | x << 4",
+   "target_nodes": 7,
+   "optimal_in_grammar": "-(~16 * (15 & x))",
+   "optimal_nodes": 7,
+   "optimiser_output": "x & 15 | x << 4",
+   "optimiser_nodes": 7,
+   "optimal_cost": 6,
+   "optimiser_cost": 3
+  },
+  {
+   "target": "x ^ x >> 4",
+   "target_nodes": 5,
+   "optimal_in_grammar": "x ^ x >> 4",
+   "optimal_nodes": 5,
+   "optimiser_output": "x ^ x >> 4",
+   "optimiser_nodes": 5,
+   "optimal_cost": 2,
+   "optimiser_cost": 2
+  },
+  {
+   "target": "x - (x >> 1)",
+   "target_nodes": 5,
+   "optimal_in_grammar": "x - (x >> 1)",
+   "optimal_nodes": 5,
+   "optimiser_output": "x - (x >> 1)",
+   "optimiser_nodes": 5,
+   "optimal_cost": 2,
+   "optimiser_cost": 2
+  },
+  {
+   "target": "x & x - 1",
+   "target_nodes": 5,
+   "optimal_in_grammar": "x & ~-x",
+   "optimal_nodes": 5,
+   "optimiser_output": "x & x - 1",
+   "optimiser_nodes": 5,
+   "optimal_cost": 3,
+   "optimiser_cost": 2
+  },
+  {
+   "target": "x + (x << 2)",
+   "target_nodes": 5,
+   "optimal_in_grammar": "x + (x << 2)",
+   "optimal_nodes": 5,
+   "optimiser_output": "x + (x << 2)",
+   "optimiser_nodes": 5,
+   "optimal_cost": 2,
+   "optimiser_cost": 2
+  },
+  {
+   "target": "x * x",
+   "target_nodes": 3,
+   "optimal_in_grammar": "x * x",
+   "optimal_nodes": 3,
+   "optimiser_output": "x * x",
+   "optimiser_nodes": 3,
+   "optimal_cost": 3,
+   "optimiser_cost": 3
+  }
+ ]
+}
+wrote results.json

@@ -1,0 +1,18 @@
+fn gcd(a, b) cost 3000 {
+  while b != 0 max 100 {
+    let t = a % b;
+    a = b;
+    b = t;
+  }
+  return a;
+}
+fn main() ! {io} cost 700000 {
+  let s = 0;
+  let i = 1;
+  while i <= 100 max 200 {
+    s = s + gcd(i, 36);
+    i = i + 1;
+  }
+  emit s;
+  return s;
+}

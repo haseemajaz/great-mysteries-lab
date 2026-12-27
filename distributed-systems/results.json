@@ -1,0 +1,127 @@
+{
+  "benchmarks": {
+    "gcounter_merge": {
+      "10": {
+        "merge_seconds_median": 2.394000034655619e-06
+      },
+      "100": {
+        "merge_seconds_median": 1.1857999993480917e-05
+      },
+      "1000": {
+        "merge_seconds_median": 0.00012006999997993262
+      }
+    },
+    "orset_churn": {
+      "cycles": 1000,
+      "live_elements": 0,
+      "retained_tags": 1000,
+      "state_bytes": 15810,
+      "tombstones": 1000
+    },
+    "orset_merge": {
+      "100": {
+        "live_elements": 100,
+        "merge_seconds_median": 0.0001319479999892792,
+        "state_bytes": 1503
+      },
+      "1000": {
+        "live_elements": 1000,
+        "merge_seconds_median": 0.0017718499999546111,
+        "state_bytes": 16803
+      },
+      "10000": {
+        "live_elements": 10000,
+        "merge_seconds_median": 0.055097239000019727,
+        "state_bytes": 187803
+      }
+    },
+    "rga_materialise": {
+      "100": {
+        "materialise_seconds_median": 6.067100002837833e-05,
+        "state_bytes": 2711,
+        "tombstones": 34,
+        "visible_chars": 66
+      },
+      "1000": {
+        "materialise_seconds_median": 0.0006516989999454381,
+        "state_bytes": 29113,
+        "tombstones": 334,
+        "visible_chars": 666
+      },
+      "5000": {
+        "materialise_seconds_median": 0.003264521000005516,
+        "state_bytes": 155776,
+        "tombstones": 1667,
+        "visible_chars": 3333
+      }
+    }
+  },
+  "convergence": {
+    "all_converged_exact": true,
+    "max_heal_rounds": 5,
+    "median_bytes_sent": 52837.0,
+    "median_heal_rounds": 3.0,
+    "median_messages": 52.0,
+    "oracle_checked": true,
+    "runs_5_replicas": 100,
+    "scaling": {
+      "17": {
+        "median_bytes_sent": 551037,
+        "median_final_state_bytes": 3607,
+        "median_heal_rounds": 5,
+        "median_messages": 270
+      },
+      "3": {
+        "median_bytes_sent": 8118,
+        "median_final_state_bytes": 817,
+        "median_heal_rounds": 2,
+        "median_messages": 16
+      },
+      "33": {
+        "median_bytes_sent": 2020957,
+        "median_final_state_bytes": 6659,
+        "median_heal_rounds": 6,
+        "median_messages": 542
+      },
+      "5": {
+        "median_bytes_sent": 32213,
+        "median_final_state_bytes": 1168,
+        "median_heal_rounds": 3,
+        "median_messages": 52
+      },
+      "9": {
+        "median_bytes_sent": 118721,
+        "median_final_state_bytes": 1805,
+        "median_heal_rounds": 4,
+        "median_messages": 118
+      }
+    }
+  },
+  "merge_laws": {
+    "exact_checks": 1200,
+    "failures": 0,
+    "trials": 150
+  },
+  "naive_failures": {
+    "lww_concurrent_writes_5_survivors": 1,
+    "lww_survivor": "value4",
+    "naive_max_counter_median_lost_increments": 78.0,
+    "naive_union_set_remove_resurrected": true,
+    "orset_concurrent_add_wins": true,
+    "orset_observed_remove_honoured": true
+  },
+  "paxos": {
+    "dueling": {
+      "chosen_after_one_stops": "valueA",
+      "dueling_cycles_no_choice": 50
+    },
+    "eventual_3_proposers_drop_dup_reorder_runs": 150,
+    "eventual_chosen": 150,
+    "eventual_median_tick": 14.0,
+    "safety_violations": 0,
+    "three_down_chosen": 0,
+    "three_of_five_down_runs": 25,
+    "two_down_chosen": 50,
+    "two_of_five_acceptors_down_runs": 50
+  }
+}

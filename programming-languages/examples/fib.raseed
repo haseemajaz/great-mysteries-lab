@@ -1,0 +1,17 @@
+// Iterative fib. Pure helper, io only in main, every loop bounded.
+fn fib(n) cost 5000 {
+  let a = 0;
+  let b = 1;
+  let i = 0;
+  while i < n max 100 {
+    let t = a + b;
+    a = b;
+    b = t;
+    i = i + 1;
+  }
+  return a;
+}
+fn main() ! {io} cost 20000 {
+  emit fib(20);
+  return fib(20);
+}

@@ -1,0 +1,366 @@
+{
+ "cereal": {
+  "n": 2838,
+  "countries": 182,
+  "year_min": 2002,
+  "year_max": 2017,
+  "plain": {
+   "0.1": {
+    "theoretical_coverage": 0.9002347417840377,
+    "coverage": 0.8998532863849765,
+    "coverage_naive_quantile": 0.8986854460093897,
+    "coverage_gaussian": 0.9234389671361503,
+    "mean_width": 4.088882876204067,
+    "width_gaussian": 4.43343875687384,
+    "coverage_sd_across_splits": 0.013587138302854837,
+    "coverage_min": 0.8591549295774648,
+    "coverage_max": 0.9366197183098591,
+    "n_cal": 851
+   },
+   "0.05": {
+    "theoretical_coverage": 0.9507042253521125,
+    "coverage": 0.9502758215962441,
+    "coverage_naive_quantile": 0.9492018779342724,
+    "coverage_gaussian": 0.953556338028169,
+    "mean_width": 5.156332065367842,
+    "width_gaussian": 5.2827681130760675,
+    "coverage_sd_across_splits": 0.010865640043750787,
+    "coverage_min": 0.92018779342723,
+    "coverage_max": 0.9753521126760564,
+    "n_cal": 851
+   }
+  },
+  "normalized": {
+   "0.1": {
+    "theoretical_coverage": 0.9002347417840377,
+    "coverage": 0.9001701877934274,
+    "coverage_naive_quantile": 0.8989788732394366,
+    "coverage_gaussian": 0.9234389671361503,
+    "mean_width": 4.126126051544908,
+    "width_gaussian": 4.43343875687384,
+    "coverage_sd_across_splits": 0.01400564654828592,
+    "coverage_min": 0.857981220657277,
+    "coverage_max": 0.9448356807511737,
+    "n_cal": 851
+   },
+   "0.05": {
+    "theoretical_coverage": 0.9507042253521125,
+    "coverage": 0.950487089201878,
+    "coverage_naive_quantile": 0.9493075117370892,
+    "coverage_gaussian": 0.953556338028169,
+    "mean_width": 4.9062995356679755,
+    "width_gaussian": 5.2827681130760675,
+    "coverage_sd_across_splits": 0.010281232906741076,
+    "coverage_min": 0.9213615023474179,
+    "coverage_max": 0.9730046948356808,
+    "n_cal": 851
+   }
+  },
+  "conditional_fertilizer_quartile_plain": {
+   "0": {
+    "coverage": 0.9765709198256877,
+    "n": 42682
+   },
+   "1": {
+    "coverage": 0.9474972924612705,
+    "n": 42474
+   },
+   "2": {
+    "coverage": 0.9050396256143733,
+    "n": 42523
+   },
+   "3": {
+    "coverage": 0.7706748437536575,
+    "n": 42721
+   }
+  },
+  "conditional_fertilizer_quartile_normalized": {
+   "0": {
+    "coverage": 0.8807225528325758,
+    "n": 42682
+   },
+   "1": {
+    "coverage": 0.9194330649338419,
+    "n": 42474
+   },
+   "2": {
+    "coverage": 0.933118547609529,
+    "n": 42523
+   },
+   "3": {
+    "coverage": 0.8676529107464713,
+    "n": 42721
+   }
+  },
+  "country_blocked": {
+   "0.1": {
+    "coverage": 0.892321581650858,
+    "coverage_sd": 0.04525888448257386,
+    "mean_width": 4.125846255478527
+   },
+   "0.05": {
+    "coverage": 0.9454826995457957,
+    "coverage_sd": 0.030665343446069564,
+    "mean_width": 5.199550251425763
+   }
+  }
+ },
+ "life_expectancy": {
+  "n": 13853,
+  "countries": 217,
+  "random_split": {
+   "0.1": {
+    "theoretical_coverage": 0.9001443695861405,
+    "coverage": 0.8996090930959827,
+    "coverage_naive_quantile": 0.8993577098869376,
+    "coverage_gaussian": 0.9763038248737069,
+    "mean_width": 1.4620445814078409,
+    "width_gaussian": 4.524075470230187,
+    "coverage_sd_across_splits": 0.0067607925991287725,
+    "coverage_min": 0.8775559297570363,
+    "coverage_max": 0.9165263411113784,
+    "n_cal": 4155
+   },
+   "0.05": {
+    "theoretical_coverage": 0.9501924927815204,
+    "coverage": 0.949521289391388,
+    "coverage_naive_quantile": 0.9492903536203994,
+    "coverage_gaussian": 0.9817175847967283,
+    "mean_width": 2.597934200506878,
+    "width_gaussian": 5.390768418358407,
+    "coverage_sd_across_splits": 0.0051050168582349184,
+    "coverage_min": 0.9352898725042098,
+    "coverage_max": 0.9610295886456579,
+    "n_cal": 4155
+   }
+  },
+  "chronological": {
+   "0.1": {
+    "k": 1954,
+    "n_cal": 2170,
+    "theoretical_coverage": 0.9000460617227084,
+    "coverage": 0.8428328886732962,
+    "coverage_naive_quantile": 0.8428328886732962,
+    "coverage_gaussian": 0.9667717681300024,
+    "mean_width": 1.342759697153653,
+    "width_gaussian": 4.568239729946192
+   },
+   "0.05": {
+    "k": 2063,
+    "n_cal": 2170,
+    "theoretical_coverage": 0.9502533394748963,
+    "coverage": 0.9168081494057725,
+    "coverage_naive_quantile": 0.9153528983749697,
+    "coverage_gaussian": 0.9767159835071549,
+    "mean_width": 2.3080251618623038,
+    "width_gaussian": 5.443393379649139
+   }
+  },
+  "chronological_sizes": {
+   "train": 7560,
+   "cal": 2170,
+   "test": 4123
+  },
+  "chronological_test_to_2019": {
+   "0.1": {
+    "k": 1954,
+    "n_cal": 2170,
+    "theoretical_coverage": 0.9000460617227084,
+    "coverage": 0.9298880842659645,
+    "coverage_naive_quantile": 0.9298880842659645,
+    "coverage_gaussian": 0.989466754443713,
+    "mean_width": 1.342759697153653,
+    "width_gaussian": 4.568239729946192
+   },
+   "0.05": {
+    "k": 2063,
+    "n_cal": 2170,
+    "theoretical_coverage": 0.9502533394748963,
+    "coverage": 0.9723502304147466,
+    "coverage_naive_quantile": 0.9720210664911125,
+    "coverage_gaussian": 0.9914417379855168,
+    "mean_width": 2.3080251618623038,
+    "width_gaussian": 5.443393379649139
+   }
+  }
+ },
+ "co2": {
+  "n": 825,
+  "chronological": {
+   "0.1": {
+    "k": 187,
+    "n_cal": 206,
+    "theoretical_coverage": 0.9033816425120773,
+    "coverage": 0.014492753623188406,
+    "coverage_naive_quantile": 0.00966183574879227,
+    "coverage_gaussian": 0.0,
+    "mean_width": 10.40168161464533,
+    "width_gaussian": 1.76086375050333
+   },
+   "0.05": {
+    "k": 197,
+    "n_cal": 206,
+    "theoretical_coverage": 0.9516908212560387,
+    "coverage": 0.024154589371980676,
+    "coverage_naive_quantile": 0.024154589371980676,
+    "coverage_gaussian": 0.0,
+    "mean_width": 11.059536463647648,
+    "width_gaussian": 2.0981985728815684
+   }
+  },
+  "chronological_years": {
+   "train_end": 1992.4583,
+   "cal_end": 2009.625,
+   "test_end": 2026.875
+  },
+  "random_split": {
+   "0.1": {
+    "theoretical_coverage": 0.9032258064516127,
+    "coverage": 0.9044959677419354,
+    "coverage_naive_quantile": 0.9002620967741936,
+    "coverage_gaussian": 0.9066129032258065,
+    "mean_width": 2.6837619620633713,
+    "width_gaussian": 2.675386647108694,
+    "coverage_sd_across_splits": 0.025488137339382363,
+    "coverage_min": 0.8104838709677419,
+    "coverage_max": 0.9596774193548387,
+    "n_cal": 247
+   },
+   "0.05": {
+    "theoretical_coverage": 0.9516129032258062,
+    "coverage": 0.9536693548387096,
+    "coverage_naive_quantile": 0.9495362903225807,
+    "coverage_gaussian": 0.9464516129032257,
+    "mean_width": 3.3012093288980457,
+    "width_gaussian": 3.187919816774745,
+    "coverage_sd_across_splits": 0.018942988772134888,
+    "coverage_min": 0.8951612903225806,
+    "coverage_max": 0.9959677419354839,
+    "n_cal": 247
+   }
+  },
+  "chronological_linear_only": {
+   "0.1": {
+    "k": 187,
+    "n_cal": 206,
+    "theoretical_coverage": 0.9033816425120773,
+    "coverage": 0.0,
+    "coverage_naive_quantile": 0.0,
+    "coverage_gaussian": 0.0,
+    "mean_width": 21.472857632042867,
+    "width_gaussian": 5.820831037195834
+   },
+   "0.05": {
+    "k": 197,
+    "n_cal": 206,
+    "theoretical_coverage": 0.9516908212560387,
+    "coverage": 0.00966183574879227,
+    "coverage_naive_quantile": 0.00966183574879227,
+    "coverage_gaussian": 0.0,
+    "mean_width": 22.913917170404712,
+    "width_gaussian": 6.9359479810621165
+   }
+  },
+  "growth_chronological": {
+   "0.1": {
+    "k": 181,
+    "n_cal": 200,
+    "theoretical_coverage": 0.900497512437811,
+    "coverage": 0.7412935323383084,
+    "coverage_naive_quantile": 0.7412935323383084,
+    "coverage_gaussian": 0.7064676616915423,
+    "mean_width": 1.4071333258139767,
+    "width_gaussian": 1.266615895678279
+   },
+   "0.05": {
+    "k": 191,
+    "n_cal": 200,
+    "theoretical_coverage": 0.9502487562189055,
+    "coverage": 0.8756218905472637,
+    "coverage_naive_quantile": 0.8756218905472637,
+    "coverage_gaussian": 0.7761194029850746,
+    "mean_width": 1.7558372513638458,
+    "width_gaussian": 1.5092659292586468
+   }
+  },
+  "growth_random_split": {
+   "0.1": {
+    "theoretical_coverage": 0.9004149377593363,
+    "coverage": 0.9003941908713695,
+    "coverage_naive_quantile": 0.9003941908713695,
+    "coverage_gaussian": 0.8891908713692948,
+    "mean_width": 1.4283529204194838,
+    "width_gaussian": 1.3845770988841923,
+    "coverage_sd_across_splits": 0.025145698953456308,
+    "coverage_min": 0.8174273858921162,
+    "coverage_max": 0.9626556016597511,
+    "n_cal": 240
+   },
+   "0.05": {
+    "theoretical_coverage": 0.9502074688796681,
+    "coverage": 0.948941908713693,
+    "coverage_naive_quantile": 0.948941908713693,
+    "coverage_gaussian": 0.9467634854771785,
+    "mean_width": 1.6708612722969038,
+    "width_gaussian": 1.6498253724019865,
+    "coverage_sd_across_splits": 0.01858067703830526,
+    "coverage_min": 0.8921161825726142,
+    "coverage_max": 0.991701244813278,
+    "n_cal": 240
+   }
+  },
+  "growth_n": 801
+ },
+ "calibration_lottery": {
+  "n19_alpha0.1": {
+   "k": 18,
+   "mean_coverage": 0.9,
+   "sd_conditional_coverage": 0.06546536707079771
+  },
+  "n19_alpha0.05": {
+   "k": 19,
+   "mean_coverage": 0.95,
+   "sd_conditional_coverage": 0.04755948656056709
+  },
+  "n49_alpha0.1": {
+   "k": 45,
+   "mean_coverage": 0.9,
+   "sd_conditional_coverage": 0.042008402520840295
+  },
+  "n49_alpha0.05": {
+   "k": 48,
+   "mean_coverage": 0.96,
+   "sd_conditional_coverage": 0.027439773622801415
+  },
+  "n99_alpha0.1": {
+   "k": 90,
+   "mean_coverage": 0.9,
+   "sd_conditional_coverage": 0.029851115706299676
+  },
+  "n99_alpha0.05": {
+   "k": 95,
+   "mean_coverage": 0.95,
+   "sd_conditional_coverage": 0.02168633278595001
+  },
+  "n499_alpha0.1": {
+   "k": 450,
+   "mean_coverage": 0.9,
+   "sd_conditional_coverage": 0.013403011548263108
+  },
+  "n499_alpha0.05": {
+   "k": 475,
+   "mean_coverage": 0.95,
+   "sd_conditional_coverage": 0.009737062146331252
+  },
+  "n1999_alpha0.1": {
+   "k": 1800,
+   "mean_coverage": 0.9,
+   "sd_conditional_coverage": 0.006706527510148439
+  },
+  "n1999_alpha0.05": {
+   "k": 1900,
+   "mean_coverage": 0.95,
+   "sd_conditional_coverage": 0.004872179279802082
+  }
+ }
+}

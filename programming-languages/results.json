@@ -1,0 +1,56 @@
+{
+  "fib20": {
+    "result": 6765,
+    "raseed_median_ms": 0.5089739999988296,
+    "python_median_ms": 0.0007810000113295246,
+    "raseed_lines": 16,
+    "certificate": {
+      "fib": {
+        "declared_effects": [],
+        "inferred_effects": [],
+        "declared_cost": 5000,
+        "worst_case_cost": 1609
+      },
+      "main": {
+        "declared_effects": [
+          "io"
+        ],
+        "inferred_effects": [
+          "io"
+        ],
+        "declared_cost": 20000,
+        "worst_case_cost": 3225
+      }
+    },
+    "fuel_declared": 20000,
+    "fuel_remaining": 19329,
+    "slowdown_x": 651.6952530287225
+  },
+  "gcd_sum": {
+    "result": 450,
+    "raseed_median_ms": 6.691215999993005,
+    "python_median_ms": 0.0076110000009066425,
+    "raseed_lines": 18,
+    "certificate": {
+      "gcd": {
+        "declared_effects": [],
+        "inferred_effects": [],
+        "declared_cost": 3000,
+        "worst_case_cost": 1203
+      },
+      "main": {
+        "declared_effects": [
+          "io"
+        ],
+        "inferred_effects": [
+          "io"
+        ],
+        "declared_cost": 700000,
+        "worst_case_cost": 243410
+      }
+    },
+    "fuel_declared": 700000,
+    "fuel_remaining": 693667,
+    "slowdown_x": 879.150702824324
+  }
+}
