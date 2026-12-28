@@ -1,0 +1,328 @@
+{
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "ai_declared": true,
+    "posted": false
+  },
+  "model": {
+    "name": "HPP lattice gas, 4x4 torus, 4 velocity channels",
+    "particles_P": 6,
+    "slots_per_half": 32,
+    "macrostate": "nL = particles in left half",
+    "entropy": "S(nL) = ln[C(32,nL) C(32,P-nL)] nats",
+    "conditioning": "nL = 6 at t=0, uniform over macrostate",
+    "conditioned_histories": 906192,
+    "S0_nats": 13.717006483102935,
+    "S_max_nats": 17.018322039437948,
+    "omega_by_nL": [
+      906192,
+      6444032,
+      17836160,
+      24601600,
+      17836160,
+      6444032,
+      906192
+    ],
+    "S_by_nL": [
+      13.717006483102935,
+      15.678664989126387,
+      16.696738415310485,
+      17.018322039437948,
+      16.696738415310485,
+      15.678664989126387,
+      13.717006483102935
+    ]
+  },
+  "checks": {
+    "conditioned_count_equals_C32_6": true,
+    "all_conditioned_nL_equals_P": true,
+    "all_conditioned_total_equals_P": true,
+    "inverse_of_step_is_identity": true,
+    "step_of_inverse_is_identity": true,
+    "collide_is_involution": true,
+    "step_image_all_distinct": true
+  },
+  "equilibrium_counting": {
+    "total_microstates_P6": 74974368,
+    "conditioned_fraction_of_all": 0.012086690747429841,
+    "uniform_fraction_S_above_S0": 0.9758266185051403,
+    "uniform_mean_S": 16.555224154540085
+  },
+  "by_t": [
+    {
+      "t": 1,
+      "forward_rise_count": 771568,
+      "forward_rise_fraction": 0.8514398714621184,
+      "backward_rise_count": 771568,
+      "backward_rise_fraction": 0.8514398714621184,
+      "both_rise_count": 638792,
+      "both_rise_fraction": 0.7049190458534174,
+      "exactly_one_rise_count": 265552,
+      "neither_rise_count": 1848,
+      "forward_mean_S": 15.910768453883506,
+      "backward_mean_S": 15.910768453883511,
+      "forward_mean_nL": 4.5,
+      "backward_mean_nL": 4.5,
+      "forward_nL_distribution": [
+        28,
+        1344,
+        19320,
+        113344,
+        297528,
+        340032,
+        134596
+      ],
+      "backward_nL_distribution": [
+        28,
+        1344,
+        19320,
+        113344,
+        297528,
+        340032,
+        134596
+      ]
+    },
+    {
+      "t": 2,
+      "forward_rise_count": 896392,
+      "forward_rise_fraction": 0.989185514769497,
+      "backward_rise_count": 896392,
+      "backward_rise_fraction": 0.989185514769497,
+      "both_rise_count": 888864,
+      "both_rise_fraction": 0.9808782244822289,
+      "exactly_one_rise_count": 15056,
+      "neither_rise_count": 2272,
+      "forward_mean_S": 16.654179021841113,
+      "backward_mean_S": 16.654179021841117,
+      "forward_mean_nL": 2.7903225806451615,
+      "backward_mean_nL": 2.7903225806451615,
+      "forward_nL_distribution": [
+        8008,
+        80808,
+        260988,
+        338744,
+        180460,
+        35392,
+        1792
+      ],
+      "backward_nL_distribution": [
+        8008,
+        80808,
+        260988,
+        338744,
+        180460,
+        35392,
+        1792
+      ]
+    },
+    {
+      "t": 3,
+      "forward_rise_count": 849940,
+      "forward_rise_fraction": 0.9379248547769126,
+      "backward_rise_count": 849940,
+      "backward_rise_fraction": 0.9379248547769126,
+      "both_rise_count": 794464,
+      "both_rise_fraction": 0.8767060402210569,
+      "exactly_one_rise_count": 110952,
+      "neither_rise_count": 776,
+      "forward_mean_S": 16.373213342463156,
+      "backward_mean_S": 16.373213342463156,
+      "forward_mean_nL": 3.625492169429878,
+      "backward_mean_nL": 3.625492169429878,
+      "forward_nL_distribution": [
+        3696,
+        33400,
+        125176,
+        247152,
+        276212,
+        168000,
+        52556
+      ],
+      "backward_nL_distribution": [
+        3696,
+        33400,
+        125176,
+        247152,
+        276212,
+        168000,
+        52556
+      ]
+    },
+    {
+      "t": 4,
+      "forward_rise_count": 512360,
+      "forward_rise_fraction": 0.5653989441531154,
+      "backward_rise_count": 512360,
+      "backward_rise_fraction": 0.5653989441531154,
+      "both_rise_count": 512216,
+      "both_rise_fraction": 0.5652400374313611,
+      "exactly_one_rise_count": 288,
+      "neither_rise_count": 393688,
+      "forward_mean_S": 15.381167531756542,
+      "backward_mean_S": 15.381167531756542,
+      "forward_mean_nL": 4.681444991789819,
+      "backward_mean_nL": 4.681444991789819,
+      "forward_nL_distribution": [
+        1080,
+        6280,
+        60084,
+        53632,
+        363388,
+        28976,
+        392752
+      ],
+      "backward_nL_distribution": [
+        1080,
+        6280,
+        60084,
+        53632,
+        363388,
+        28976,
+        392752
+      ]
+    },
+    {
+      "t": 5,
+      "forward_rise_count": 846184,
+      "forward_rise_fraction": 0.9337800377844871,
+      "backward_rise_count": 846184,
+      "backward_rise_fraction": 0.9337800377844871,
+      "both_rise_count": 786936,
+      "both_rise_fraction": 0.8683987499337888,
+      "exactly_one_rise_count": 118496,
+      "neither_rise_count": 760,
+      "forward_mean_S": 16.318477489341227,
+      "backward_mean_S": 16.318477489341234,
+      "forward_mean_nL": 3.768993767325247,
+      "backward_mean_nL": 3.768993767325247,
+      "forward_nL_distribution": [
+        3084,
+        27368,
+        104628,
+        223904,
+        285868,
+        204416,
+        56924
+      ],
+      "backward_nL_distribution": [
+        3084,
+        27368,
+        104628,
+        223904,
+        285868,
+        204416,
+        56924
+      ]
+    },
+    {
+      "t": 6,
+      "forward_rise_count": 877880,
+      "forward_rise_fraction": 0.968757172872857,
+      "backward_rise_count": 877880,
+      "backward_rise_fraction": 0.968757172872857,
+      "both_rise_count": 863104,
+      "both_rise_fraction": 0.9524515775906209,
+      "exactly_one_rise_count": 29552,
+      "neither_rise_count": 13536,
+      "forward_mean_S": 16.52296528371846,
+      "backward_mean_S": 16.522965283718456,
+      "forward_mean_nL": 2.971405618235429,
+      "backward_mean_nL": 2.971405618235429,
+      "forward_nL_distribution": [
+        12064,
+        84344,
+        225576,
+        291800,
+        196520,
+        79640,
+        16248
+      ],
+      "backward_nL_distribution": [
+        12064,
+        84344,
+        225576,
+        291800,
+        196520,
+        79640,
+        16248
+      ]
+    },
+    {
+      "t": 7,
+      "forward_rise_count": 778884,
+      "forward_rise_fraction": 0.8595132157423593,
+      "backward_rise_count": 778884,
+      "backward_rise_fraction": 0.8595132157423593,
+      "both_rise_count": 660224,
+      "both_rise_fraction": 0.7285696629411869,
+      "exactly_one_rise_count": 237320,
+      "neither_rise_count": 8648,
+      "forward_mean_S": 15.993007711042525,
+      "backward_mean_S": 15.993007711042528,
+      "forward_mean_nL": 4.2461906527535005,
+      "backward_mean_nL": 4.2461906527535005,
+      "forward_nL_distribution": [
+        1464,
+        13880,
+        59076,
+        150336,
+        268200,
+        287392,
+        125844
+      ],
+      "backward_nL_distribution": [
+        1464,
+        13880,
+        59076,
+        150336,
+        268200,
+        287392,
+        125844
+      ]
+    },
+    {
+      "t": 8,
+      "forward_rise_count": 275328,
+      "forward_rise_fraction": 0.30382965199427936,
+      "backward_rise_count": 275328,
+      "backward_rise_fraction": 0.30382965199427936,
+      "both_rise_count": 251960,
+      "both_rise_fraction": 0.278042622314035,
+      "exactly_one_rise_count": 46736,
+      "neither_rise_count": 607496,
+      "forward_mean_S": 14.559399557484701,
+      "backward_mean_S": 14.559399557484706,
+      "forward_mean_nL": 5.3816321485954415,
+      "backward_mean_nL": 5.3816321485954415,
+      "forward_nL_distribution": [
+        96,
+        976,
+        12912,
+        51776,
+        138264,
+        71400,
+        630768
+      ],
+      "backward_nL_distribution": [
+        96,
+        976,
+        12912,
+        51776,
+        138264,
+        71400,
+        630768
+      ]
+    }
+  ],
+  "rise_both_arms_at_t1_and_t2_count": 626136,
+  "rise_both_arms_at_t1_and_t2_fraction": 0.6909529106414535,
+  "criterion": {
+    "statement": "At t=2, forward and backward rise fractions each above 0.90, joint both-directions fraction above 0.90, and mean macro entropy gain above 2 nats in each direction.",
+    "passed": true,
+    "note": "Criterion stated for this run after model choice; next run criterion is fixed in REPORT.md before running."
+  },
+  "falsifier": "Typical conditioned histories fail to rise away from the low-entropy boundary in one or both directions."
+}

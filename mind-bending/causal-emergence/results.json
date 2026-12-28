@@ -1,0 +1,2214 @@
+{
+  "accounting": "solved 0, claims 0, spent $0, earned $0, AI help declared",
+  "definition": "EI = I(X_t; X_{t+1}) in bits under uniform intervention; macro TPM M = D^-1 S^T T S for a partition of micro states",
+  "analytic_checks_abs_error": {
+    "and3_p0_ei_micro_equals_h_1_over_8": 0.0,
+    "majority3_p0_ei_micro_equals_1": 0.0,
+    "copy2_p0_ei_micro_equals_1": 0.0,
+    "identity8_ei_micro_equals_3": 0.0,
+    "constant4_ei_micro_equals_0": 0.0
+  },
+  "theorem_checks": {
+    "max_best_equal_size_delta_structured": 2.220446049250313e-16,
+    "max_size_weighted_delta_structured": 1.3322676295501878e-15,
+    "statement": "Equal-size partitions and the size-weighted intervention both reproduce the micro-uniform intervention, so raw macro EI cannot exceed micro EI (data processing). Exhaustive search confirms delta <= 0 up to 1e-9."
+  },
+  "systems": {
+    "majority3_p0.0": {
+      "ei_micro": 1.0,
+      "effectiveness_micro": 0.3333333333333333,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.0": {
+      "ei_micro": 0.5435644431995964,
+      "effectiveness_micro": 0.1811881477331988,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.21169647172547124,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          7,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 1.0,
+        "delta": 0.4564355568004036,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 0.5435644431995964,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.2935644431995964,
+        "delta": -0.25,
+        "effectiveness_macro": 0.1467822215997982,
+        "ei_macro_size_weighted": 0.2935644431995964,
+        "delta_size_weighted": -0.25
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          7,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 1.0,
+        "delta": 0.4564355568004036,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 0.5435644431995964,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "majority3_p0.05": {
+      "ei_micro": 0.9574151107679588,
+      "effectiveness_micro": 0.3191383702559863,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2,
+          3,
+          2,
+          4,
+          5
+        ],
+        "blocks": 6,
+        "sizes": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.9574151107679589,
+        "delta": 1.1102230246251565e-16,
+        "effectiveness_macro": 0.3703787232893545,
+        "ei_macro_size_weighted": 0.9574151107679586,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.947940923029355,
+        "delta": -0.009474187738603868,
+        "effectiveness_macro": 0.4739704615146775,
+        "ei_macro_size_weighted": 0.947940923029355,
+        "delta_size_weighted": -0.009474187738603868
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.9380468948970035,
+        "delta": -0.019368215870955274,
+        "effectiveness_macro": 0.9380468948970035,
+        "ei_macro_size_weighted": 0.9380468948970035,
+        "delta_size_weighted": -0.019368215870955274
+      },
+      "max_delta_size_weighted_control": 2.220446049250313e-16,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.05": {
+      "ei_micro": 0.5150213572288259,
+      "effectiveness_micro": 0.17167378574294198,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.2109714838086032,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.8715064815881258,
+        "delta": 0.3564851243592999,
+        "effectiveness_macro": 0.5498593696643241,
+        "ei_macro_size_weighted": 0.5125759928768965,
+        "delta_size_weighted": -0.0024453643519294355
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.2689442137255489,
+        "delta": -0.24607714350327703,
+        "effectiveness_macro": 0.13447210686277444,
+        "ei_macro_size_weighted": 0.2689442137255489,
+        "delta_size_weighted": -0.24607714350327703
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          7,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.6888654414339589,
+        "delta": 0.17384408420513298,
+        "effectiveness_macro": 0.6888654414339589,
+        "ei_macro_size_weighted": 0.41620056138411643,
+        "delta_size_weighted": -0.09882079584470949
+      },
+      "max_delta_size_weighted_control": 3.3306690738754696e-16,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "majority3_p0.1": {
+      "ei_micro": 0.8624177306350449,
+      "effectiveness_micro": 0.2874725768783483,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          3,
+          4,
+          5
+        ],
+        "blocks": 6,
+        "sizes": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.8624177306350445,
+        "delta": -4.440892098500626e-16,
+        "effectiveness_macro": 0.33362872010500966,
+        "ei_macro_size_weighted": 0.8624177306350447,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.8376666517036471,
+        "delta": -0.02475107893139783,
+        "effectiveness_macro": 0.41883332585182353,
+        "ei_macro_size_weighted": 0.8376666517036471,
+        "delta_size_weighted": -0.02475107893139783
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.815739406660345,
+        "delta": -0.04667832397469995,
+        "effectiveness_macro": 0.815739406660345,
+        "ei_macro_size_weighted": 0.815739406660345,
+        "delta_size_weighted": -0.04667832397469995
+      },
+      "max_delta_size_weighted_control": -2.220446049250313e-16,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.1": {
+      "ei_micro": 0.4562408059655876,
+      "effectiveness_micro": 0.15208026865519586,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.20347994200096664,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.773281797260596,
+        "delta": 0.3170409912950084,
+        "effectiveness_macro": 0.48788649378692156,
+        "ei_macro_size_weighted": 0.45024500605887674,
+        "delta_size_weighted": -0.005995799906710841
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.224531756745862,
+        "delta": -0.23170904921972557,
+        "effectiveness_macro": 0.112265878372931,
+        "ei_macro_size_weighted": 0.224531756745862,
+        "delta_size_weighted": -0.23170904921972557
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          7,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.5196036126640372,
+        "delta": 0.06336280669844963,
+        "effectiveness_macro": 0.5196036126640372,
+        "ei_macro_size_weighted": 0.3277667806868062,
+        "delta_size_weighted": -0.12847402527878138
+      },
+      "max_delta_size_weighted_control": 2.220446049250313e-16,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "majority3_p0.2": {
+      "ei_micro": 0.5938432516792695,
+      "effectiveness_micro": 0.19794775055975652,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          5
+        ],
+        "blocks": 6,
+        "sizes": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.59384325167927,
+        "delta": 4.440892098500626e-16,
+        "effectiveness_macro": 0.22972992896941402,
+        "ei_macro_size_weighted": 0.5938432516792698,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5495082775858136,
+        "delta": -0.04433497409345599,
+        "effectiveness_macro": 0.2747541387929068,
+        "ei_macro_size_weighted": 0.5495082775858136,
+        "delta_size_weighted": -0.04433497409345599
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5184514561881999,
+        "delta": -0.07539179549106967,
+        "effectiveness_macro": 0.5184514561881999,
+        "ei_macro_size_weighted": 0.5184514561881999,
+        "delta_size_weighted": -0.07539179549106967
+      },
+      "max_delta_size_weighted_control": 4.440892098500626e-16,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.2": {
+      "ei_micro": 0.3001989305518742,
+      "effectiveness_micro": 0.10006631018395806,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.16481391976800386,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.5136925192765402,
+        "delta": 0.21349358872466606,
+        "effectiveness_macro": 0.3241038945986487,
+        "ei_macro_size_weighted": 0.2899615326336342,
+        "delta_size_weighted": -0.010237397918239965
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          3,
+          3,
+          2
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1295306185827303,
+        "delta": -0.1706683119691439,
+        "effectiveness_macro": 0.06476530929136515,
+        "ei_macro_size_weighted": 0.1295306185827303,
+        "delta_size_weighted": -0.1706683119691439
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.5136925192765402,
+        "delta": 0.21349358872466606,
+        "effectiveness_macro": 0.3241038945986487,
+        "ei_macro_size_weighted": 0.2899615326336342,
+        "delta_size_weighted": -0.010237397918239965
+      },
+      "max_delta_size_weighted_control": 6.661338147750939e-16,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "majority3_p0.3": {
+      "ei_micro": 0.30532577044931575,
+      "effectiveness_micro": 0.10177525681643858,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2,
+          3,
+          2,
+          4,
+          5
+        ],
+        "blocks": 6,
+        "sizes": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.30532577044931664,
+        "delta": 8.881784197001252e-16,
+        "effectiveness_macro": 0.11811613141936739,
+        "ei_macro_size_weighted": 0.30532577044931575,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.26872991889537734,
+        "delta": -0.03659585155393841,
+        "effectiveness_macro": 0.13436495944768867,
+        "ei_macro_size_weighted": 0.26872991889537734,
+        "delta_size_weighted": -0.03659585155393841
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.24720393359154524,
+        "delta": -0.058121836857770504,
+        "effectiveness_macro": 0.24720393359154524,
+        "ei_macro_size_weighted": 0.24720393359154524,
+        "delta_size_weighted": -0.058121836857770504
+      },
+      "max_delta_size_weighted_control": 8.881784197001252e-16,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.3": {
+      "ei_micro": 0.14519825741748216,
+      "effectiveness_micro": 0.04839941913916072,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.14233929434509424,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.25391169337879815,
+        "delta": 0.108713435961316,
+        "effectiveness_macro": 0.1602004421323966,
+        "ei_macro_size_weighted": 0.13653208709588116,
+        "delta_size_weighted": -0.008666170321600997
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.056305398314755895,
+        "delta": -0.08889285910272626,
+        "effectiveness_macro": 0.028152699157377947,
+        "ei_macro_size_weighted": 0.056305398314755895,
+        "delta_size_weighted": -0.08889285910272626
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.25391169337879815,
+        "delta": 0.108713435961316,
+        "effectiveness_macro": 0.1602004421323966,
+        "ei_macro_size_weighted": 0.13653208709588116,
+        "delta_size_weighted": -0.008666170321600997
+      },
+      "max_delta_size_weighted_control": 1.3322676295501878e-15,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "majority3_p0.5": {
+      "ei_micro": 0.0,
+      "effectiveness_micro": 0.0,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 2.220446049250313e-16,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 1.4009454786722165e-16,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": 0.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 2.220446049250313e-16,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 1.4009454786722165e-16,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 2.220446049250313e-16,
+      "note": "3-bit voter: next state is all-majority bits, bit flips p"
+    },
+    "and3_p0.5": {
+      "ei_micro": 0.0,
+      "effectiveness_micro": 0.0,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 2.220446049250313e-16,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 1.4009454786722165e-16,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          4,
+          4
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": 0.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          4,
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 2.220446049250313e-16,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 1.4009454786722165e-16,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 2.220446049250313e-16,
+      "note": "3-bit AND-copy: next state 111 only from 111, else 000, bit flips p"
+    },
+    "copy2_p0.0": {
+      "ei_micro": 1.0,
+      "effectiveness_micro": 0.5,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "2-bit copy of first bit to both bits, bit flips p"
+    },
+    "xor2_p0.0": {
+      "ei_micro": 1.0,
+      "effectiveness_micro": 0.5,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.9182958340544896,
+        "delta": -0.08170416594551044,
+        "effectiveness_macro": 0.579380164285695,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": -1.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": -1.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.9182958340544896,
+        "delta": -0.08170416594551044,
+        "effectiveness_macro": 0.579380164285695,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "2-bit XOR-copy to both bits, bit flips p"
+    },
+    "copy2_p0.05": {
+      "ei_micro": 0.880148633955371,
+      "effectiveness_micro": 0.4400743169776855,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.7136030428840439,
+        "delta": -0.16654559107132716,
+        "effectiveness_macro": 0.7136030428840439,
+        "ei_macro_size_weighted": 0.7136030428840439,
+        "delta_size_weighted": -0.16654559107132716
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.7136030428840439,
+        "delta": -0.16654559107132716,
+        "effectiveness_macro": 0.7136030428840439,
+        "ei_macro_size_weighted": 0.7136030428840439,
+        "delta_size_weighted": -0.16654559107132716
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.7136030428840439,
+        "delta": -0.16654559107132716,
+        "effectiveness_macro": 0.7136030428840439,
+        "ei_macro_size_weighted": 0.7136030428840439,
+        "delta_size_weighted": -0.16654559107132716
+      },
+      "max_delta_size_weighted_control": -0.08327279553566358,
+      "note": "2-bit copy of first bit to both bits, bit flips p"
+    },
+    "xor2_p0.05": {
+      "ei_micro": 0.8801486339553712,
+      "effectiveness_micro": 0.4400743169776856,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.807037207411555,
+        "delta": -0.0731114265438162,
+        "effectiveness_macro": 0.5091837863951696,
+        "ei_macro_size_weighted": 0.880148633955371,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": -0.8801486339553712,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": -0.8801486339553712
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.807037207411555,
+        "delta": -0.0731114265438162,
+        "effectiveness_macro": 0.5091837863951696,
+        "ei_macro_size_weighted": 0.880148633955371,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "max_delta_size_weighted_control": -2.220446049250313e-16,
+      "note": "2-bit XOR-copy to both bits, bit flips p"
+    },
+    "copy2_p0.1": {
+      "ei_micro": 0.7420858585497176,
+      "effectiveness_micro": 0.3710429292748588,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          2,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.5555451536807487,
+        "delta": -0.1865407048689689,
+        "effectiveness_macro": 0.3505099669096123,
+        "ei_macro_size_weighted": 0.6365451324802183,
+        "delta_size_weighted": -0.10554072606949938
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5310044064107188,
+        "delta": -0.21108145213899887,
+        "effectiveness_macro": 0.5310044064107188,
+        "ei_macro_size_weighted": 0.5310044064107188,
+        "delta_size_weighted": -0.21108145213899887
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5310044064107188,
+        "delta": -0.21108145213899887,
+        "effectiveness_macro": 0.5310044064107188,
+        "ei_macro_size_weighted": 0.5310044064107188,
+        "delta_size_weighted": -0.21108145213899887
+      },
+      "max_delta_size_weighted_control": -0.10554072606949938,
+      "note": "2-bit copy of first bit to both bits, bit flips p"
+    },
+    "xor2_p0.1": {
+      "ei_micro": 0.7420858585497176,
+      "effectiveness_micro": 0.3710429292748588,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.6783778797896929,
+        "delta": -0.06370797876002476,
+        "effectiveness_macro": 0.42800878852403873,
+        "ei_macro_size_weighted": 0.7420858585497174,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": -0.7420858585497176,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": -0.7420858585497176
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.6783778797896929,
+        "delta": -0.06370797876002476,
+        "effectiveness_macro": 0.42800878852403873,
+        "ei_macro_size_weighted": 0.7420858585497174,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "max_delta_size_weighted_control": -2.220446049250313e-16,
+      "note": "2-bit XOR-copy to both bits, bit flips p"
+    },
+    "copy2_p0.2": {
+      "ei_micro": 0.4605252679497691,
+      "effectiveness_micro": 0.23026263397488456,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          1,
+          2
+        ],
+        "equal_size": false,
+        "ei_macro": 0.31785008779958956,
+        "delta": -0.14267518015017955,
+        "effectiveness_macro": 0.20054107756806117,
+        "ei_macro_size_weighted": 0.3692985865312035,
+        "delta_size_weighted": -0.0912266814185656
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.2780719051126376,
+        "delta": -0.18245336283713154,
+        "effectiveness_macro": 0.2780719051126376,
+        "ei_macro_size_weighted": 0.2780719051126376,
+        "delta_size_weighted": -0.18245336283713154
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.2780719051126376,
+        "delta": -0.18245336283713154,
+        "effectiveness_macro": 0.2780719051126376,
+        "ei_macro_size_weighted": 0.2780719051126376,
+        "delta_size_weighted": -0.18245336283713154
+      },
+      "max_delta_size_weighted_control": -0.0912266814185656,
+      "note": "2-bit copy of first bit to both bits, bit flips p"
+    },
+    "xor2_p0.2": {
+      "ei_micro": 0.4605252679497691,
+      "effectiveness_micro": 0.23026263397488456,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.4174590876265116,
+        "delta": -0.043066180323257486,
+        "effectiveness_macro": 0.26338735928236046,
+        "ei_macro_size_weighted": 0.46052526794976933,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": -0.4605252679497691,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": -0.4605252679497691
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.4174590876265116,
+        "delta": -0.043066180323257486,
+        "effectiveness_macro": 0.26338735928236046,
+        "ei_macro_size_weighted": 0.46052526794976933,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "max_delta_size_weighted_control": 2.220446049250313e-16,
+      "note": "2-bit XOR-copy to both bits, bit flips p"
+    },
+    "copy2_p0.3": {
+      "ei_micro": 0.21887209657226836,
+      "effectiveness_micro": 0.10943604828613418,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.14591473104817876,
+        "delta": -0.0729573655240896,
+        "effectiveness_macro": 0.09206194530267292,
+        "ei_macro_size_weighted": 0.10943604828613407,
+        "delta_size_weighted": -0.10943604828613429
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1187091007693073,
+        "delta": -0.10016299580296106,
+        "effectiveness_macro": 0.1187091007693073,
+        "ei_macro_size_weighted": 0.1187091007693073,
+        "delta_size_weighted": -0.10016299580296106
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1187091007693073,
+        "delta": -0.10016299580296106,
+        "effectiveness_macro": 0.1187091007693073,
+        "ei_macro_size_weighted": 0.1187091007693073,
+        "delta_size_weighted": -0.10016299580296106
+      },
+      "max_delta_size_weighted_control": -0.05008149790148031,
+      "note": "2-bit copy of first bit to both bits, bit flips p"
+    },
+    "xor2_p0.3": {
+      "ei_micro": 0.21887209657226814,
+      "effectiveness_micro": 0.10943604828613407,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.19656284647921884,
+        "delta": -0.022309250093049293,
+        "effectiveness_macro": 0.12401734829043777,
+        "ei_macro_size_weighted": 0.21887209657226792,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": -0.21887209657226814,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": -0.21887209657226814
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          1,
+          2,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.19656284647921884,
+        "delta": -0.022309250093049293,
+        "effectiveness_macro": 0.12401734829043777,
+        "ei_macro_size_weighted": 0.21887209657226792,
+        "delta_size_weighted": -2.220446049250313e-16
+      },
+      "max_delta_size_weighted_control": -2.220446049250313e-16,
+      "note": "2-bit XOR-copy to both bits, bit flips p"
+    },
+    "cluster4_eps0.0": {
+      "ei_micro": 1.0,
+      "effectiveness_micro": 0.5,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": 0.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "2-cluster Markov chain, switch prob eps, uniform within cluster"
+    },
+    "cluster4_eps0.1": {
+      "ei_micro": 0.5310044064107187,
+      "effectiveness_micro": 0.26550220320535933,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5310044064107188,
+        "delta": 1.1102230246251565e-16,
+        "effectiveness_macro": 0.5310044064107188,
+        "ei_macro_size_weighted": 0.5310044064107188,
+        "delta_size_weighted": 1.1102230246251565e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5310044064107188,
+        "delta": 1.1102230246251565e-16,
+        "effectiveness_macro": 0.5310044064107188,
+        "ei_macro_size_weighted": 0.5310044064107188,
+        "delta_size_weighted": 1.1102230246251565e-16
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.5310044064107188,
+        "delta": 1.1102230246251565e-16,
+        "effectiveness_macro": 0.5310044064107188,
+        "ei_macro_size_weighted": 0.5310044064107188,
+        "delta_size_weighted": 1.1102230246251565e-16
+      },
+      "max_delta_size_weighted_control": 1.1102230246251565e-16,
+      "note": "2-cluster Markov chain, switch prob eps, uniform within cluster"
+    },
+    "cluster4_eps0.3": {
+      "ei_micro": 0.11870910076930707,
+      "effectiveness_micro": 0.05935455038465354,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1187091007693073,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 0.1187091007693073,
+        "ei_macro_size_weighted": 0.1187091007693073,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1187091007693073,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 0.1187091007693073,
+        "ei_macro_size_weighted": 0.1187091007693073,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.1187091007693073,
+        "delta": 2.220446049250313e-16,
+        "effectiveness_macro": 0.1187091007693073,
+        "ei_macro_size_weighted": 0.1187091007693073,
+        "delta_size_weighted": 2.220446049250313e-16
+      },
+      "max_delta_size_weighted_control": 4.440892098500626e-16,
+      "note": "2-cluster Markov chain, switch prob eps, uniform within cluster"
+    },
+    "cluster4_eps0.5": {
+      "ei_micro": 0.0,
+      "effectiveness_micro": 0.0,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.0,
+        "delta": 0.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 0.0,
+        "delta": 0.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 0.0,
+        "delta": 0.0,
+        "effectiveness_macro": 0.0,
+        "ei_macro_size_weighted": 0.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "2-cluster Markov chain, switch prob eps, uniform within cluster"
+    },
+    "identity4": {
+      "ei_micro": 2.0,
+      "effectiveness_micro": 1.0,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "blocks": 3,
+        "sizes": [
+          2,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 1.584962500721156,
+        "delta": -0.4150374992788439,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.5,
+        "delta_size_weighted": -0.5
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 1.0,
+        "delta": -1.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 1.0,
+        "delta_size_weighted": -1.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 1.0,
+        "delta": -1.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 0.8112781244591328,
+        "delta_size_weighted": -1.188721875540867
+      },
+      "max_delta_size_weighted_control": -0.5,
+      "note": "perfect memory, 4 states"
+    },
+    "identity8": {
+      "ei_micro": 3.0,
+      "effectiveness_micro": 1.0,
+      "partitions_searched": 4138,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blocks": 7,
+        "sizes": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 2.807354922057604,
+        "delta": -0.19264507794239583,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 2.75,
+        "delta_size_weighted": -0.25
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "blocks": 4,
+        "sizes": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": 2.0,
+        "delta": -1.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 2.0,
+        "delta_size_weighted": -1.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          7,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": 1.0,
+        "delta": -2.0,
+        "effectiveness_macro": 1.0,
+        "ei_macro_size_weighted": 0.5435644431995964,
+        "delta_size_weighted": -2.4564355568004035
+      },
+      "max_delta_size_weighted_control": -0.25,
+      "note": "perfect memory, 8 states"
+    },
+    "constant4": {
+      "ei_micro": -0.0,
+      "effectiveness_micro": -0.0,
+      "partitions_searched": 13,
+      "fraction_partitions_beating_micro_raw": 0.0,
+      "best_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": -0.0,
+        "delta": 0.0,
+        "effectiveness_macro": -0.0,
+        "ei_macro_size_weighted": -0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_equal_size_macro": {
+        "partition": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          2,
+          2
+        ],
+        "equal_size": true,
+        "ei_macro": -0.0,
+        "delta": 0.0,
+        "effectiveness_macro": -0.0,
+        "ei_macro_size_weighted": -0.0,
+        "delta_size_weighted": 0.0
+      },
+      "best_effectiveness_macro": {
+        "partition": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "blocks": 2,
+        "sizes": [
+          3,
+          1
+        ],
+        "equal_size": false,
+        "ei_macro": -0.0,
+        "delta": 0.0,
+        "effectiveness_macro": -0.0,
+        "ei_macro_size_weighted": -0.0,
+        "delta_size_weighted": 0.0
+      },
+      "max_delta_size_weighted_control": 0.0,
+      "note": "every state goes to state 0"
+    }
+  },
+  "random_ensembles": {
+    "dirichlet_alpha0.3_n6": {
+      "systems": 100,
+      "partitions_per_system": 201,
+      "mean_best_delta": -0.07011098049318575,
+      "median_best_delta": -0.07539276161517439,
+      "max_best_delta": 0.08943974152231426,
+      "fraction_systems_any_partition_beats_micro": 0.09,
+      "mean_fraction_partitions_beating_micro": 0.0007462686567164178,
+      "max_best_equal_size_delta": -0.2514201089787912
+    },
+    "dirichlet_alpha1.0_n6": {
+      "systems": 100,
+      "partitions_per_system": 201,
+      "mean_best_delta": -0.032474703093379194,
+      "median_best_delta": -0.02960779032447336,
+      "max_best_delta": 0.031243713489863323,
+      "fraction_systems_any_partition_beats_micro": 0.1,
+      "mean_fraction_partitions_beating_micro": 0.0005970149253731343,
+      "max_best_equal_size_delta": -0.08110881151435789
+    },
+    "dirichlet_alpha3.0_n6": {
+      "systems": 100,
+      "partitions_per_system": 201,
+      "mean_best_delta": -0.011335168367610005,
+      "median_best_delta": -0.010396225608097387,
+      "max_best_delta": 0.01195081832664524,
+      "fraction_systems_any_partition_beats_micro": 0.11,
+      "mean_fraction_partitions_beating_micro": 0.0007462686567164178,
+      "max_best_equal_size_delta": -0.04636417583235364
+    }
+  },
+  "finite_sample_control": {
+    "and3_p0.1_natural": {
+      "exact_ei_micro": 0.4562408059655876,
+      "exact_ei_macro_natural": 0.5196036126640372,
+      "exact_delta": 0.06336280669844963,
+      "plugin": [
+        {
+          "n_per_state": 50,
+          "reps": 2000,
+          "mean_delta_plugin": -0.013317751376413327,
+          "sd_delta_plugin": 0.06331563332782845,
+          "fraction_delta_positive": 0.408
+        },
+        {
+          "n_per_state": 200,
+          "reps": 2000,
+          "mean_delta_plugin": 0.042568731491348495,
+          "sd_delta_plugin": 0.03144003471306719,
+          "fraction_delta_positive": 0.914
+        },
+        {
+          "n_per_state": 1000,
+          "reps": 2000,
+          "mean_delta_plugin": 0.05849793113045629,
+          "sd_delta_plugin": 0.013763607618524661,
+          "fraction_delta_positive": 1.0
+        }
+      ]
+    },
+    "majority3_p0.1_natural": {
+      "exact_ei_micro": 0.8624177306350449,
+      "exact_ei_macro_natural": 0.815739406660345,
+      "exact_delta": -0.04667832397469995,
+      "plugin": [
+        {
+          "n_per_state": 50,
+          "reps": 2000,
+          "mean_delta_plugin": -0.1247407700126983,
+          "sd_delta_plugin": 0.023650185071702065,
+          "fraction_delta_positive": 0.0
+        },
+        {
+          "n_per_state": 200,
+          "reps": 2000,
+          "mean_delta_plugin": -0.06867966454645062,
+          "sd_delta_plugin": 0.00868504385049884,
+          "fraction_delta_positive": 0.0
+        },
+        {
+          "n_per_state": 1000,
+          "reps": 2000,
+          "mean_delta_plugin": -0.05111615751068095,
+          "sd_delta_plugin": 0.00375636232137508,
+          "fraction_delta_positive": 0.0
+        }
+      ]
+    }
+  }
+}

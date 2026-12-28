@@ -1,0 +1,279 @@
+{
+ "preregistration_sha256": "9523c8bd24e7dc423def586a72ecaf7605c5191ef5f3b11e4cd3b74b7ef8daea",
+ "csv_sha256": "e0d748a3c25b5ccee6f0dfd6aac5340d3a14c91bc1928ec0c7ae7eb746fa692f",
+ "science_n": 588,
+ "eras": {
+  "early_1901_1949": {
+   "n": 158,
+   "mean_age": 50.61,
+   "median_age": 50.0,
+   "sd_age": 10.28,
+   "q1": 43.0,
+   "q3": 58.0,
+   "iqr": 15.0,
+   "share_lt_40": 0.1646,
+   "share_ge_60": 0.2152,
+   "share_ge_70": 0.0443,
+   "share_shared": 0.3987,
+   "share_female": 0.0253
+  },
+  "mid_1950_1979": {
+   "n": 176,
+   "mean_age": 54.15,
+   "median_age": 54.0,
+   "sd_age": 10.88,
+   "q1": 46.75,
+   "q3": 61.0,
+   "iqr": 14.25,
+   "share_lt_40": 0.0739,
+   "share_ge_60": 0.3125,
+   "share_ge_70": 0.0852,
+   "share_shared": 0.8125,
+   "share_female": 0.017
+  },
+  "late_1980_2016": {
+   "n": 254,
+   "mean_age": 63.17,
+   "median_age": 63.0,
+   "sd_age": 11.81,
+   "q1": 54.0,
+   "q3": 72.0,
+   "iqr": 18.0,
+   "share_lt_40": 0.0157,
+   "share_ge_60": 0.6142,
+   "share_ge_70": 0.315,
+   "share_shared": 0.9173,
+   "share_female": 0.0433
+  }
+ },
+ "era_by_category": {
+  "early_1901_1949": {
+   "Physics": {
+    "n": 53,
+    "mean_age": 46.79,
+    "median_age": 45,
+    "sd_age": 10.25,
+    "q1": 38.0,
+    "q3": 55.0,
+    "iqr": 17.0,
+    "share_lt_40": 0.283,
+    "share_ge_60": 0.1132,
+    "share_ge_70": 0.0189,
+    "share_shared": 0.3585,
+    "share_female": 0.0189
+   },
+   "Chemistry": {
+    "n": 49,
+    "mean_age": 50.24,
+    "median_age": 50,
+    "sd_age": 8.03,
+    "q1": 44.0,
+    "q3": 56.0,
+    "iqr": 12.0,
+    "share_lt_40": 0.102,
+    "share_ge_60": 0.1224,
+    "share_ge_70": 0.0204,
+    "share_shared": 0.3061,
+    "share_female": 0.0408
+   },
+   "Medicine": {
+    "n": 56,
+    "mean_age": 54.54,
+    "median_age": 54.5,
+    "sd_age": 10.79,
+    "q1": 46.75,
+    "q3": 63.0,
+    "iqr": 16.25,
+    "share_lt_40": 0.1071,
+    "share_ge_60": 0.3929,
+    "share_ge_70": 0.0893,
+    "share_shared": 0.5179,
+    "share_female": 0.0179
+   }
+  },
+  "mid_1950_1979": {
+   "Physics": {
+    "n": 62,
+    "mean_age": 51.5,
+    "median_age": 49.0,
+    "sd_age": 11.22,
+    "q1": 44.25,
+    "q3": 57.75,
+    "iqr": 13.5,
+    "share_lt_40": 0.0968,
+    "share_ge_60": 0.2258,
+    "share_ge_70": 0.0806,
+    "share_shared": 0.8548,
+    "share_female": 0.0161
+   },
+   "Chemistry": {
+    "n": 44,
+    "mean_age": 57,
+    "median_age": 57.5,
+    "sd_age": 10.6,
+    "q1": 49.5,
+    "q3": 65.0,
+    "iqr": 15.5,
+    "share_lt_40": 0.0455,
+    "share_ge_60": 0.4091,
+    "share_ge_70": 0.1364,
+    "share_shared": 0.5909,
+    "share_female": 0.0227
+   },
+   "Medicine": {
+    "n": 70,
+    "mean_age": 54.7,
+    "median_age": 54.0,
+    "sd_age": 10.35,
+    "q1": 49.0,
+    "q3": 61.0,
+    "iqr": 12.0,
+    "share_lt_40": 0.0714,
+    "share_ge_60": 0.3286,
+    "share_ge_70": 0.0571,
+    "share_shared": 0.9143,
+    "share_female": 0.0143
+   }
+  },
+  "late_1980_2016": {
+   "Physics": {
+    "n": 88,
+    "mean_age": 63.27,
+    "median_age": 64.0,
+    "sd_age": 12.87,
+    "q1": 53.0,
+    "q3": 72.25,
+    "iqr": 19.25,
+    "share_lt_40": 0.0341,
+    "share_ge_60": 0.6364,
+    "share_ge_70": 0.3182,
+    "share_shared": 0.9545,
+    "share_female": 0.0
+   },
+   "Chemistry": {
+    "n": 81,
+    "mean_age": 63.32,
+    "median_age": 63,
+    "sd_age": 10.89,
+    "q1": 56.0,
+    "q3": 70.0,
+    "iqr": 14.0,
+    "share_lt_40": 0.0,
+    "share_ge_60": 0.642,
+    "share_ge_70": 0.2716,
+    "share_shared": 0.8642,
+    "share_female": 0.0123
+   },
+   "Medicine": {
+    "n": 85,
+    "mean_age": 62.93,
+    "median_age": 62,
+    "sd_age": 11.64,
+    "q1": 53.0,
+    "q3": 72.0,
+    "iqr": 19.0,
+    "share_lt_40": 0.0118,
+    "share_ge_60": 0.5647,
+    "share_ge_70": 0.3529,
+    "share_shared": 0.9294,
+    "share_female": 0.1176
+   }
+  }
+ },
+ "era_slopes": {
+  "early_1901_1949": {
+   "slope_years_per_decade": 0.382,
+   "se_per_decade": 0.558,
+   "n": 158
+  },
+  "mid_1950_1979": {
+   "slope_years_per_decade": 2.524,
+   "se_per_decade": 0.925,
+   "n": 176
+  },
+  "late_1980_2016": {
+   "slope_years_per_decade": 3.102,
+   "se_per_decade": 0.668,
+   "n": 254
+  }
+ },
+ "P1_sharing_penalty": {
+  "intercept_at_1950_physics_solo": {
+   "coef": 53.83,
+   "se": 1.129,
+   "ci95": [
+    51.616,
+    56.043
+   ]
+  },
+  "per_decade": {
+   "coef": 1.943,
+   "se": 0.163,
+   "ci95": [
+    1.623,
+    2.263
+   ]
+  },
+  "shared": {
+   "coef": -2.741,
+   "se": 1.221,
+   "ci95": [
+    -5.133,
+    -0.348
+   ]
+  },
+  "chemistry_vs_physics": {
+   "coef": 2.116,
+   "se": 1.145,
+   "ci95": [
+    -0.127,
+    4.359
+   ]
+  },
+  "medicine_vs_physics": {
+   "coef": 2.771,
+   "se": 1.079,
+   "ci95": [
+    0.657,
+    4.886
+   ]
+  },
+  "n": 588,
+  "residual_sd": 10.96,
+  "solo_mean_age_raw": 53.86,
+  "shared_mean_age_raw": 58.19,
+  "n_solo": 149,
+  "n_shared": 439,
+  "verdict": "falsified"
+ },
+ "P2_acceleration": {
+  "mid_slope": 2.524,
+  "late_slope": 3.102,
+  "late_minus_mid": 0.578,
+  "verdict": "supported"
+ },
+ "P3_right_tail": {
+  "early_share_ge_70": 0.0443,
+  "mid_share_ge_70": 0.0852,
+  "late_share_ge_70": 0.315,
+  "late_over_early_ratio": 7.11,
+  "late_minus_early_pp": 27.1,
+  "verdict": "supported"
+ },
+ "P4_category_convergence": {
+  "early_range_years": 7.75,
+  "mid_range_years": 5.5,
+  "late_range_years": 0.39,
+  "early_minus_late": 7.36,
+  "verdict": "supported"
+ },
+ "age_sensitivity_exact_at_10_dec": {
+  "n": 588,
+  "mean_exact_minus_year_diff": -0.053,
+  "share_one_year_younger": 0.0527
+ },
+ "repeat_science_laureates": {
+  "ids_with_2_or_more_science_prizes": 3,
+  "extra_rows_from_repeats": 3
+ }
+}

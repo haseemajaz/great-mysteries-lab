@@ -1,0 +1,348 @@
+{
+  "lane": "mind-bending 15 Wigner friend (IDEAS.md item 4)",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "posted": false
+  },
+  "ai_declared": true,
+  "frauchiger_renner": {
+    "state": "(|H,D>+|T,D>+|T,U>)/sqrt(3)",
+    "ideal_probabilities": {
+      "ok_bar,ok": {
+        "amplitude": 0.28867513459481287,
+        "p": 0.08333333333333333,
+        "p_exact_fraction": "1/12"
+      },
+      "ok_bar,fail": {
+        "amplitude": -0.28867513459481287,
+        "p": 0.08333333333333333,
+        "p_exact_fraction": "1/12"
+      },
+      "fail_bar,ok": {
+        "amplitude": 0.28867513459481287,
+        "p": 0.08333333333333333,
+        "p_exact_fraction": "1/12"
+      },
+      "fail_bar,fail": {
+        "amplitude": 0.8660254037844386,
+        "p": 0.7499999999999999,
+        "p_exact_fraction": "3/4"
+      }
+    },
+    "dephasing_scan": [
+      {
+        "coherence_g": 0.0,
+        "p_ok_ok": 0.25,
+        "p_fail_fail": 0.25,
+        "p_ok_bar_marginal": 0.5,
+        "p_ok_given_ok_bar": 0.5
+      },
+      {
+        "coherence_g": 0.25,
+        "p_ok_ok": 0.20833333333333331,
+        "p_fail_fail": 0.375,
+        "p_ok_bar_marginal": 0.4166666666666667,
+        "p_ok_given_ok_bar": 0.5
+      },
+      {
+        "coherence_g": 0.5,
+        "p_ok_ok": 0.16666666666666666,
+        "p_fail_fail": 0.5,
+        "p_ok_bar_marginal": 0.33333333333333337,
+        "p_ok_given_ok_bar": 0.5
+      },
+      {
+        "coherence_g": 0.75,
+        "p_ok_ok": 0.125,
+        "p_fail_fail": 0.6249999999999999,
+        "p_ok_bar_marginal": 0.25,
+        "p_ok_given_ok_bar": 0.5
+      },
+      {
+        "coherence_g": 1.0,
+        "p_ok_ok": 0.08333333333333333,
+        "p_fail_fail": 0.7499999999999998,
+        "p_ok_bar_marginal": 0.16666666666666669,
+        "p_ok_given_ok_bar": 0.5
+      }
+    ],
+    "note": "p(ok,ok)=1/4-g/6; decoherence raises ok-ok, so ok-ok alone does not witness coherence."
+  },
+  "local_friendliness_style_scan": {
+    "inequality": "S=E(A1,B1)+E(A1,B2)+E(A2,B1)-E(A2,B2) <= 2, A1=Z ask friend, A2=X interference, Brukner CHSH form, not a genuine Bong LF facet",
+    "ideal_S": 2.8284271247461903,
+    "ideal_joint_probabilities": {
+      "A1_ask,B1": {
+        "E": 0.7071067811865476,
+        "p_same": 0.42677669529663687,
+        "p_different": 0.0732233047033631
+      },
+      "A1_ask,B2": {
+        "E": 0.7071067811865476,
+        "p_same": 0.42677669529663687,
+        "p_different": 0.0732233047033631
+      },
+      "A2_interfere,B1": {
+        "E": 0.7071067811865475,
+        "p_same": 0.42677669529663687,
+        "p_different": 0.07322330470336313
+      },
+      "A2_interfere,B2": {
+        "E": -0.7071067811865475,
+        "p_same": 0.07322330470336313,
+        "p_different": 0.42677669529663687
+      }
+    },
+    "thresholds": {
+      "g_min_fixed_settings_v1": 0.4142135623730949,
+      "g_min_fixed_exact": "sqrt(2)-1 = 0.41421356",
+      "g_min_optimised_settings_v1": 0.0,
+      "g_min_optimised_note": "any g>0 violates at v=1, margin 2*(sqrt(1+g^2)-1) about g^2",
+      "v_min_white_noise_g1": 0.7071067811865475,
+      "white_noise_max_g1": 0.29289321881345254
+    },
+    "gamma_scan_v1": [
+      {
+        "coherence_g": 0.0,
+        "S_fixed_45deg": 1.4142135623730951,
+        "S_optimised": 2.0,
+        "bob_angle_deg_optimised": 0.0,
+        "margin_optimised": 0.0,
+        "runs_for_5sigma_conservative": null
+      },
+      {
+        "coherence_g": 0.1,
+        "S_fixed_45deg": 1.5556349186104046,
+        "S_optimised": 2.009975124224178,
+        "bob_angle_deg_optimised": 5.710593137499643,
+        "margin_optimised": 0.0099751242241779,
+        "runs_for_5sigma_conservative": 4019976
+      },
+      {
+        "coherence_g": 0.2,
+        "S_fixed_45deg": 1.697056274847714,
+        "S_optimised": 2.039607805437114,
+        "bob_angle_deg_optimised": 11.309932474020215,
+        "margin_optimised": 0.03960780543711406,
+        "runs_for_5sigma_conservative": 254976
+      },
+      {
+        "coherence_g": 0.41421356237309515,
+        "S_fixed_45deg": 2.0,
+        "S_optimised": 2.164784400584788,
+        "bob_angle_deg_optimised": 22.500000000000007,
+        "margin_optimised": 0.16478440058478805,
+        "runs_for_5sigma_conservative": 14731
+      },
+      {
+        "coherence_g": 0.5,
+        "S_fixed_45deg": 2.1213203435596424,
+        "S_optimised": 2.2360679774997894,
+        "bob_angle_deg_optimised": 26.56505117707799,
+        "margin_optimised": 0.23606797749978936,
+        "runs_for_5sigma_conservative": 7178
+      },
+      {
+        "coherence_g": 0.75,
+        "S_fixed_45deg": 2.4748737341529163,
+        "S_optimised": 2.5,
+        "bob_angle_deg_optimised": 36.86989764584402,
+        "margin_optimised": 0.5,
+        "runs_for_5sigma_conservative": 1600
+      },
+      {
+        "coherence_g": 1.0,
+        "S_fixed_45deg": 2.8284271247461903,
+        "S_optimised": 2.8284271247461903,
+        "bob_angle_deg_optimised": 45.0,
+        "margin_optimised": 0.8284271247461903,
+        "runs_for_5sigma_conservative": 583
+      }
+    ],
+    "record_size_scan": [
+      {
+        "eta_per_record_copy": 0.9,
+        "n_max_fixed_settings": 8.365312010069623,
+        "n=1": {
+          "g": 0.9,
+          "S_optimised": 2.6907248094147422,
+          "margin": 0.6907248094147422,
+          "runs_for_5sigma_conservative": 839
+        },
+        "n=10": {
+          "g": 0.3486784401000001,
+          "S_optimised": 2.1180903234664656,
+          "margin": 0.11809032346646564,
+          "runs_for_5sigma_conservative": 28684
+        },
+        "n=100": {
+          "g": 2.6561398887587544e-05,
+          "S_optimised": 2.0000000007055077,
+          "margin": 7.055076522988202e-10,
+          "runs_for_5sigma_conservative": 803630727358123343872
+        },
+        "n=1000": {
+          "g": 1.7478712517226947e-46,
+          "S_optimised": 2.0,
+          "margin": 0.0,
+          "runs_for_5sigma_conservative": null
+        }
+      },
+      {
+        "eta_per_record_copy": 0.95,
+        "n_max_fixed_settings": 17.18301773249841,
+        "n=1": {
+          "g": 0.95,
+          "S_optimised": 2.7586228448267445,
+          "margin": 0.7586228448267445,
+          "runs_for_5sigma_conservative": 696
+        },
+        "n=10": {
+          "g": 0.5987369392383787,
+          "S_optimised": 2.331082085563305,
+          "margin": 0.3310820855633052,
+          "runs_for_5sigma_conservative": 3650
+        },
+        "n=100": {
+          "g": 0.0059205292203339975,
+          "S_optimised": 2.0000350523590815,
+          "margin": 3.5052359081522155e-05,
+          "runs_for_5sigma_conservative": 325555837692
+        },
+        "n=1000": {
+          "g": 5.2918227477448005e-23,
+          "S_optimised": 2.0,
+          "margin": 0.0,
+          "runs_for_5sigma_conservative": null
+        }
+      },
+      {
+        "eta_per_record_copy": 0.99,
+        "n_max_fixed_settings": 87.6959337346403,
+        "n=1": {
+          "g": 0.99,
+          "S_optimised": 2.814320521902223,
+          "margin": 0.8143205219022231,
+          "runs_for_5sigma_conservative": 604
+        },
+        "n=10": {
+          "g": 0.9043820750088044,
+          "S_optimised": 2.696595585249839,
+          "margin": 0.6965955852498391,
+          "runs_for_5sigma_conservative": 825
+        },
+        "n=100": {
+          "g": 0.3660323412732292,
+          "S_optimised": 2.129769635296702,
+          "margin": 0.12976963529670194,
+          "runs_for_5sigma_conservative": 23753
+        },
+        "n=1000": {
+          "g": 4.317124741065786e-05,
+          "S_optimised": 2.0000000018637567,
+          "margin": 1.8637567045232117e-09,
+          "runs_for_5sigma_conservative": 115154669657622298624
+        }
+      },
+      {
+        "eta_per_record_copy": 0.999,
+        "n_max_fixed_settings": 880.9328267414862,
+        "n=1": {
+          "g": 0.999,
+          "S_optimised": 2.8270132649140503,
+          "margin": 0.8270132649140503,
+          "runs_for_5sigma_conservative": 585
+        },
+        "n=10": {
+          "g": 0.9900448802097482,
+          "S_optimised": 2.814383673083352,
+          "margin": 0.814383673083352,
+          "runs_for_5sigma_conservative": 604
+        },
+        "n=100": {
+          "g": 0.9047921471137089,
+          "S_optimised": 2.697145772462909,
+          "margin": 0.6971457724629091,
+          "runs_for_5sigma_conservative": 824
+        },
+        "n=1000": {
+          "g": 0.36769542477096373,
+          "S_optimised": 2.1309152262795434,
+          "margin": 0.13091522627954344,
+          "runs_for_5sigma_conservative": 23339
+        }
+      },
+      {
+        "eta_per_record_copy": 0.9999,
+        "n_max_fixed_settings": 8813.295176057742,
+        "n=1": {
+          "g": 0.9999,
+          "S_optimised": 2.8282857069256635,
+          "margin": 0.8282857069256635,
+          "runs_for_5sigma_conservative": 584
+        },
+        "n=10": {
+          "g": 0.9990004498800211,
+          "S_optimised": 2.8270139008221977,
+          "margin": 0.8270139008221977,
+          "runs_for_5sigma_conservative": 585
+        },
+        "n=100": {
+          "g": 0.9900493386913719,
+          "S_optimised": 2.8143899467154316,
+          "margin": 0.8143899467154316,
+          "runs_for_5sigma_conservative": 604
+        },
+        "n=1000": {
+          "g": 0.9048328935585562,
+          "S_optimised": 2.697200448810247,
+          "margin": 0.6972004488102468,
+          "runs_for_5sigma_conservative": 823
+        }
+      }
+    ],
+    "white_noise_thresholds": [
+      {
+        "coherence_g": 0.2,
+        "v_min_fixed": 1.1785113019775793,
+        "v_min_optimised": 0.9805806756909201,
+        "white_noise_max_optimised": 0.01941932430907989
+      },
+      {
+        "coherence_g": 0.4142135623730951,
+        "v_min_fixed": 0.9999999999999998,
+        "v_min_optimised": 0.9238795325112867,
+        "white_noise_max_optimised": 0.07612046748871326
+      },
+      {
+        "coherence_g": 0.6,
+        "v_min_fixed": 0.8838834764831842,
+        "v_min_optimised": 0.8574929257125443,
+        "white_noise_max_optimised": 0.14250707428745568
+      },
+      {
+        "coherence_g": 0.8,
+        "v_min_fixed": 0.7856742013183861,
+        "v_min_optimised": 0.7808688094430303,
+        "white_noise_max_optimised": 0.21913119055696972
+      },
+      {
+        "coherence_g": 1.0,
+        "v_min_fixed": 0.7071067811865475,
+        "v_min_optimised": 0.7071067811865475,
+        "white_noise_max_optimised": 0.29289321881345254
+      }
+    ],
+    "checks": [
+      "ideal S = 2*sqrt(2) at fixed and optimised settings",
+      "numeric S matches v*sqrt(2)*(1+g) fixed and 2*v*sqrt(1+g^2) optimised on test grid; rho PSD, trace 1",
+      "single-side marginals zero, no signalling in model"
+    ]
+  },
+  "falsifier": "Inequality never violated in this model class. Not triggered: ideal S=2.828>2. Violation is lost past the stated noise thresholds, which is the quantitative content, not a refutation of the theorems.",
+  "verdict": "Reproduction plus exact threshold map in a stated toy noise model. No paradox solved, no novelty claimed, no observer claim about photons or people.",
+  "next_criterion": "Reproduce one genuine Bong et al LF facet from its published coefficients with LP vertex enumeration of the LF polytope, then repeat the eta**n record-size scan on that facet. Pre-fixed pass: facet bound and quantum maximum match published values to 1e-6 before any threshold is quoted. Failure published either way."
+}
