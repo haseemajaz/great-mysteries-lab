@@ -1,0 +1,129 @@
+{
+  "lane": "Great Mysteries Lab lane 8, DNA storage, in silico only",
+  "ai_declared": true,
+  "wet_lab": false,
+  "solved": 0,
+  "claims": 0,
+  "earnings_usd": 0,
+  "payload_bytes": 512,
+  "payload_sha256": "7c94fd3af0139baae8ab71484ce1aa6b517c662cd38b723d9b18c968e9b5ba6b",
+  "code": {
+    "outer": "Vandermonde erasure code over GF(256), K=8 of N=10 blocks per group, block 16 bytes",
+    "inner": "Hamming(7,4) per nibble plus CRC-16 per strand, indel strands rejected by length",
+    "mapping": "2 bits per base, A=00 C=01 G=10 T=11",
+    "strands": 40,
+    "bases_per_strand": 140,
+    "total_bases": 5600
+  },
+  "density": {
+    "theoretical_max_bits_per_base": 2.0,
+    "raw_mapping_bits_per_base": 2.0,
+    "effective_payload_bits_per_base": 0.7314,
+    "fraction_of_theoretical_max": 0.3657,
+    "gc_fraction": 0.4786,
+    "max_homopolymer_run_in_encoded_pool": 15,
+    "note": "No GC or homopolymer constraint was enforced. Enforcing one would lower density further below the 2 bits per base ceiling."
+  },
+  "clean_round_trip_exact": true,
+  "sweep": [
+    {
+      "level": "clean",
+      "substitution_per_base": 0.0,
+      "indel_per_base": 0.0,
+      "strand_dropout": 0.0,
+      "trials": 300,
+      "exact_recovery_rate": 1.0,
+      "mean_strands_received": 40.0
+    },
+    {
+      "level": "very low",
+      "substitution_per_base": 0.001,
+      "indel_per_base": 0.0005,
+      "strand_dropout": 0.01,
+      "trials": 300,
+      "exact_recovery_rate": 0.8467,
+      "mean_strands_received": 39.56
+    },
+    {
+      "level": "low",
+      "substitution_per_base": 0.005,
+      "indel_per_base": 0.0025,
+      "strand_dropout": 0.05,
+      "trials": 300,
+      "exact_recovery_rate": 0.0033,
+      "mean_strands_received": 38.0
+    },
+    {
+      "level": "moderate",
+      "substitution_per_base": 0.01,
+      "indel_per_base": 0.005,
+      "strand_dropout": 0.1,
+      "trials": 300,
+      "exact_recovery_rate": 0.0,
+      "mean_strands_received": 35.96
+    },
+    {
+      "level": "high",
+      "substitution_per_base": 0.02,
+      "indel_per_base": 0.01,
+      "strand_dropout": 0.2,
+      "trials": 300,
+      "exact_recovery_rate": 0.0,
+      "mean_strands_received": 31.86
+    },
+    {
+      "level": "very high",
+      "substitution_per_base": 0.05,
+      "indel_per_base": 0.025,
+      "strand_dropout": 0.3,
+      "trials": 300,
+      "exact_recovery_rate": 0.0,
+      "mean_strands_received": 27.87
+    },
+    {
+      "level": "extreme",
+      "substitution_per_base": 0.1,
+      "indel_per_base": 0.05,
+      "strand_dropout": 0.4,
+      "trials": 300,
+      "exact_recovery_rate": 0.0,
+      "mean_strands_received": 23.73
+    }
+  ],
+  "ablation_at_moderate_level": [
+    {
+      "condition": "substitution only",
+      "substitution_per_base": 0.01,
+      "indel_per_base": 0.0,
+      "strand_dropout": 0.0,
+      "trials": 300,
+      "exact_recovery_rate": 0.9933
+    },
+    {
+      "condition": "indel only",
+      "substitution_per_base": 0.0,
+      "indel_per_base": 0.005,
+      "strand_dropout": 0.0,
+      "trials": 300,
+      "exact_recovery_rate": 0.0
+    },
+    {
+      "condition": "dropout only",
+      "substitution_per_base": 0.0,
+      "indel_per_base": 0.0,
+      "strand_dropout": 0.1,
+      "trials": 300,
+      "exact_recovery_rate": 0.7533
+    },
+    {
+      "condition": "combined moderate",
+      "substitution_per_base": 0.01,
+      "indel_per_base": 0.005,
+      "strand_dropout": 0.1,
+      "trials": 300,
+      "exact_recovery_rate": 0.0
+    }
+  ],
+  "seed": 20261229,
+  "trials_per_level": 300
+}

@@ -1,0 +1,463 @@
+{
+  "lane": "complexity-science",
+  "date": "2026-12-29",
+  "ai_declared": "Muse (Meta AI), directed by Muhammad Haseem Ajaz",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0
+  },
+  "model": "dx = (mu(t) - x^2) dt + sigma dW, fold (saddle-node) normal form",
+  "parameters": {
+    "seed": 20261229,
+    "n_per_class": 600,
+    "sigma": 0.15,
+    "t_end": 100.0,
+    "dt_sample": 0.1,
+    "window_samples": 150,
+    "step_samples": 5,
+    "t_mu_zero_tipping": 80.0,
+    "alarm_confirmed_by": 75.0,
+    "tau_windows_to": 70.0,
+    "target_calibration_fpr": 0.05,
+    "persistence_windows": 3,
+    "mu_paths": {
+      "tipping": "1.00 to -0.25 linear",
+      "near_miss": "1.00 to 0.20 linear",
+      "stationary": "1.00 constant"
+    }
+  },
+  "roc_auc": {
+    "combined_level_persistence_max_by_t75": {
+      "auc_tipping_vs_pooled_controls": 0.7269430555555556,
+      "auc_bootstrap95": [
+        0.7012622222222222,
+        0.7506153472222222
+      ],
+      "auc_vs_near_miss_only": 0.6690888888888888,
+      "auc_vs_stationary_only": 0.7847972222222223
+    },
+    "variance_level_ratio_by_t75": {
+      "auc_tipping_vs_pooled_controls": 0.7744680555555555
+    },
+    "ac1_level_rise_by_t75": {
+      "auc_tipping_vs_pooled_controls": 0.6611527777777778
+    },
+    "kendall_tau_variance_to_t70": {
+      "auc_tipping_vs_pooled_controls": 0.6884847222222222
+    },
+    "kendall_tau_ac1_to_t70": {
+      "auc_tipping_vs_pooled_controls": 0.6811013888888889
+    },
+    "kendall_tau_combined_to_t70": {
+      "auc_tipping_vs_pooled_controls": 0.6903972222222222,
+      "auc_bootstrap95": [
+        0.6651037847222222,
+        0.7151628819444443
+      ]
+    }
+  },
+  "roc_points_primary_detector": [
+    {
+      "threshold": 2.1668981767837674,
+      "tpr": 0.0016666666666666668,
+      "fpr": 0.0
+    },
+    {
+      "threshold": 1.3905451556830901,
+      "tpr": 0.06166666666666667,
+      "fpr": 0.006666666666666667
+    },
+    {
+      "threshold": 1.2641786115441986,
+      "tpr": 0.11,
+      "fpr": 0.02
+    },
+    {
+      "threshold": 1.1743440874531799,
+      "tpr": 0.15666666666666668,
+      "fpr": 0.034166666666666665
+    },
+    {
+      "threshold": 1.0951327544908849,
+      "tpr": 0.2,
+      "fpr": 0.05
+    },
+    {
+      "threshold": 1.0500537749108774,
+      "tpr": 0.24,
+      "fpr": 0.0675
+    },
+    {
+      "threshold": 0.9943915965481946,
+      "tpr": 0.2733333333333333,
+      "fpr": 0.08833333333333333
+    },
+    {
+      "threshold": 0.94514665142729,
+      "tpr": 0.31166666666666665,
+      "fpr": 0.10666666666666667
+    },
+    {
+      "threshold": 0.9136871324769937,
+      "tpr": 0.3616666666666667,
+      "fpr": 0.11916666666666667
+    },
+    {
+      "threshold": 0.873517375747679,
+      "tpr": 0.395,
+      "fpr": 0.14
+    },
+    {
+      "threshold": 0.8403076364268687,
+      "tpr": 0.43833333333333335,
+      "fpr": 0.15583333333333332
+    },
+    {
+      "threshold": 0.8098079854040875,
+      "tpr": 0.4766666666666667,
+      "fpr": 0.17416666666666666
+    },
+    {
+      "threshold": 0.7856032131970571,
+      "tpr": 0.505,
+      "fpr": 0.1975
+    },
+    {
+      "threshold": 0.759835645672674,
+      "tpr": 0.5333333333333333,
+      "fpr": 0.22083333333333333
+    },
+    {
+      "threshold": 0.7324812882709755,
+      "tpr": 0.56,
+      "fpr": 0.245
+    },
+    {
+      "threshold": 0.7002991857638606,
+      "tpr": 0.5816666666666667,
+      "fpr": 0.27166666666666667
+    },
+    {
+      "threshold": 0.6791124083246873,
+      "tpr": 0.6033333333333334,
+      "fpr": 0.29833333333333334
+    },
+    {
+      "threshold": 0.6583670105607758,
+      "tpr": 0.6283333333333333,
+      "fpr": 0.3233333333333333
+    },
+    {
+      "threshold": 0.6348938151278921,
+      "tpr": 0.65,
+      "fpr": 0.35
+    },
+    {
+      "threshold": 0.6091800355147817,
+      "tpr": 0.6783333333333333,
+      "fpr": 0.37333333333333335
+    },
+    {
+      "threshold": 0.5879098482301701,
+      "tpr": 0.7083333333333334,
+      "fpr": 0.3958333333333333
+    },
+    {
+      "threshold": 0.5691384882849392,
+      "tpr": 0.74,
+      "fpr": 0.4175
+    },
+    {
+      "threshold": 0.539478766084028,
+      "tpr": 0.7533333333333333,
+      "fpr": 0.4483333333333333
+    },
+    {
+      "threshold": 0.5118427396993027,
+      "tpr": 0.7866666666666666,
+      "fpr": 0.4691666666666667
+    },
+    {
+      "threshold": 0.48495425831726924,
+      "tpr": 0.8116666666666666,
+      "fpr": 0.49416666666666664
+    },
+    {
+      "threshold": 0.4671584267516306,
+      "tpr": 0.8283333333333334,
+      "fpr": 0.5233333333333333
+    },
+    {
+      "threshold": 0.44293929457655384,
+      "tpr": 0.8516666666666667,
+      "fpr": 0.5491666666666667
+    },
+    {
+      "threshold": 0.41716663457039094,
+      "tpr": 0.8733333333333333,
+      "fpr": 0.5758333333333333
+    },
+    {
+      "threshold": 0.39197279419239267,
+      "tpr": 0.8866666666666667,
+      "fpr": 0.6066666666666667
+    },
+    {
+      "threshold": 0.36304390311775075,
+      "tpr": 0.9083333333333333,
+      "fpr": 0.6333333333333333
+    },
+    {
+      "threshold": 0.3298419725171696,
+      "tpr": 0.92,
+      "fpr": 0.665
+    },
+    {
+      "threshold": 0.30341577954638477,
+      "tpr": 0.93,
+      "fpr": 0.6975
+    },
+    {
+      "threshold": 0.28037093867065344,
+      "tpr": 0.9383333333333334,
+      "fpr": 0.7308333333333333
+    },
+    {
+      "threshold": 0.24954289769867172,
+      "tpr": 0.9483333333333334,
+      "fpr": 0.7633333333333333
+    },
+    {
+      "threshold": 0.21456394184623348,
+      "tpr": 0.965,
+      "fpr": 0.7925
+    },
+    {
+      "threshold": 0.18091114058565,
+      "tpr": 0.9783333333333334,
+      "fpr": 0.8233333333333334
+    },
+    {
+      "threshold": 0.14439375282720704,
+      "tpr": 0.9833333333333333,
+      "fpr": 0.8583333333333333
+    },
+    {
+      "threshold": 0.10090144148437194,
+      "tpr": 0.9866666666666667,
+      "fpr": 0.8941666666666667
+    },
+    {
+      "threshold": 0.056966434495936524,
+      "tpr": 0.9933333333333333,
+      "fpr": 0.9283333333333333
+    },
+    {
+      "threshold": 0.0,
+      "tpr": 0.995,
+      "fpr": 0.9658333333333333
+    },
+    {
+      "threshold": -0.18786217051847676,
+      "tpr": 1.0,
+      "fpr": 1.0
+    }
+  ],
+  "calibration_half": {
+    "theta": 1.094228834160655,
+    "detection_before_collapse_by_t75": {
+      "count": 67,
+      "n": 300,
+      "rate": 0.22333333333333333,
+      "wilson95": [
+        0.17987135776678706,
+        0.27379108641976335
+      ]
+    },
+    "false_alarm_near_miss": {
+      "count": 22,
+      "n": 300,
+      "rate": 0.07333333333333333,
+      "wilson95": [
+        0.04892399368353299,
+        0.10853134192946041
+      ]
+    },
+    "false_alarm_stationary": {
+      "count": 7,
+      "n": 300,
+      "rate": 0.023333333333333334,
+      "wilson95": [
+        0.011347660237010695,
+        0.047371972518130384
+      ]
+    },
+    "false_alarm_pooled": {
+      "count": 29,
+      "n": 600,
+      "rate": 0.04833333333333333,
+      "wilson95": [
+        0.03386090029225196,
+        0.06855250304687333
+      ]
+    },
+    "lead_time_before_mu_zero": {
+      "n_detected": 67,
+      "median": 15.599999999999994,
+      "q1": 10.099999999999994,
+      "q3": 28.099999999999994,
+      "min": 5.099999999999994,
+      "max": 56.099999999999994
+    },
+    "lead_time_before_collapse_x_below_minus1": {
+      "n_detected_with_collapse_by_t100": 67,
+      "median": 23.900000000000006,
+      "q1": 16.0,
+      "q3": 32.199999999999996
+    }
+  },
+  "held_out_test_half": {
+    "theta": 1.094228834160655,
+    "detection_before_collapse_by_t75": {
+      "count": 54,
+      "n": 300,
+      "rate": 0.18,
+      "wilson95": [
+        0.1406583024188368,
+        0.22743319929090822
+      ]
+    },
+    "false_alarm_near_miss": {
+      "count": 25,
+      "n": 300,
+      "rate": 0.08333333333333333,
+      "wilson95": [
+        0.05708087388610673,
+        0.12012160229845714
+      ]
+    },
+    "false_alarm_stationary": {
+      "count": 6,
+      "n": 300,
+      "rate": 0.02,
+      "wilson95": [
+        0.009197631503835551,
+        0.04293962106078204
+      ]
+    },
+    "false_alarm_pooled": {
+      "count": 31,
+      "n": 600,
+      "rate": 0.051666666666666666,
+      "wilson95": [
+        0.03663474380828122,
+        0.07240291485675458
+      ]
+    },
+    "lead_time_before_mu_zero": {
+      "n_detected": 54,
+      "median": 18.599999999999994,
+      "q1": 10.224999999999994,
+      "q3": 27.349999999999994,
+      "min": 5.099999999999994,
+      "max": 54.599999999999994
+    },
+    "lead_time_before_collapse_x_below_minus1": {
+      "n_detected_with_collapse_by_t100": 54,
+      "median": 25.1,
+      "q1": 16.874999999999996,
+      "q3": 35.599999999999994
+    }
+  },
+  "collapse_stats_tipping_class": {
+    "collapsed_x_below_minus1_before_mu_zero_t80": {
+      "count": 14,
+      "n": 600,
+      "rate": 0.023333333333333334,
+      "wilson95": [
+        0.013949157892515048,
+        0.03878233050228137
+      ]
+    },
+    "collapsed_by_t100": {
+      "count": 600,
+      "n": 600,
+      "rate": 1.0,
+      "wilson95": [
+        0.9936382988865771,
+        0.9999999999999998
+      ]
+    },
+    "median_collapse_time": 87.25
+  },
+  "indicator_median_levels": {
+    "tipping": {
+      "t20": {
+        "median_var": 0.005186087001968907,
+        "median_ac1": 0.7983346765908181
+      },
+      "t50": {
+        "median_var": 0.006683767427851914,
+        "median_ac1": 0.8388718112771
+      },
+      "t70": {
+        "median_var": 0.008714890459862703,
+        "median_ac1": 0.8760707415906364
+      }
+    },
+    "near_miss": {
+      "t20": {
+        "median_var": 0.005044481850585874,
+        "median_ac1": 0.7917171636958161
+      },
+      "t50": {
+        "median_var": 0.005731645523727606,
+        "median_ac1": 0.8141940160914356
+      },
+      "t70": {
+        "median_var": 0.0064139590072759805,
+        "median_ac1": 0.8360189566652375
+      }
+    },
+    "stationary": {
+      "t20": {
+        "median_var": 0.004816145687619758,
+        "median_ac1": 0.7841879281530826
+      },
+      "t50": {
+        "median_var": 0.004951431071840769,
+        "median_ac1": 0.7900806105057145
+      },
+      "t70": {
+        "median_var": 0.005081359448619589,
+        "median_ac1": 0.7945757979786312
+      }
+    }
+  },
+  "robustness": {
+    "sigma_sweep_n300_per_class": {
+      "0.1": {
+        "auc_pooled": 0.7243166666666667,
+        "auc_vs_near_miss": 0.6644666666666666
+      },
+      "0.2": {
+        "auc_pooled": 0.7230722222222222,
+        "auc_vs_near_miss": 0.6361444444444444
+      }
+    },
+    "window_sweep_main_data": {
+      "100": {
+        "auc_pooled": 0.6827277777777778,
+        "auc_vs_near_miss": 0.63675
+      },
+      "200": {
+        "auc_pooled": 0.7538444444444444,
+        "auc_vs_near_miss": 0.6869111111111111
+      }
+    }
+  },
+  "falsifier": "The claim that this combined EWS alarm is useful in this system is falsified if, on held-out data, AUC against pooled controls is at most 0.60, or detection by t=75 at the 5 percent calibration threshold is below 30 percent, or held-out pooled false alarm rate exceeds 10 percent.",
+  "next_criterion": "Before any real-world wording: repeat with coloured (autocorrelated) noise, observation noise, and ramp rates halved and doubled, with the same frozen score and threshold rule. Pass only if held-out AUC stays at or above 0.80 against near-miss controls in every condition. Then, and only then, test on a real series with a known transition and matched non-transition segments, threshold frozen in advance."
+}

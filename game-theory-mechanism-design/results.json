@@ -1,0 +1,466 @@
+{
+  "lane": "game-theory-mechanism-design",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0
+  },
+  "ai_declared": true,
+  "posted": false,
+  "exact_equilibria": {
+    "prisoners_dilemma": {
+      "payoffs_T_R_P_S": [
+        5,
+        3,
+        1,
+        0
+      ],
+      "pure_nash": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unique_nash_is_DD": true,
+      "defection_strictly_dominant": true,
+      "CC_pareto_dominates_nash": true,
+      "grim_trigger_min_discount_factor": "1/2"
+    },
+    "stag_hunt": {
+      "pure_nash": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "two_pure_nash": true,
+      "mixed_nash_prob_stag": "3/4",
+      "deviation_loss_product_stag": "1",
+      "deviation_loss_product_hare": "9",
+      "hare_risk_dominant": true,
+      "stag_payoff_dominant": true
+    },
+    "matching_pennies": {
+      "pure_nash": [],
+      "mixed_nash": [
+        "1/2",
+        "1/2"
+      ],
+      "indifference_exact": true
+    },
+    "rock_paper_scissors": {
+      "pure_nash": [],
+      "mixed_nash": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "action_expected_payoffs_vs_uniform": [
+        "0",
+        "0",
+        "0"
+      ],
+      "indifference_exact": true
+    },
+    "public_goods": {
+      "N": 4,
+      "multiplier_r": 3,
+      "cost": 1,
+      "marginal_private_return": "3/4",
+      "defection_strictly_dominant": true,
+      "payoff_all_contribute_each": "2",
+      "payoff_all_defect_each": "0",
+      "socially_efficient_to_contribute": true,
+      "dominance_threshold_r_star": "4",
+      "efficiency_threshold_r": "1",
+      "dilemma_window": "1 < r < N"
+    }
+  },
+  "cooperation_phase_diagram_imitate_best": {
+    "setup": {
+      "game": "weak PD, T=b, R=1, P=S=0, payoff summed over 8 Moore neighbours",
+      "update": "synchronous imitate best neighbour, ties keep own, then mutation mu",
+      "lattice": "36x36 torus",
+      "steps": 250,
+      "averaged_last_steps": 50,
+      "seeds_per_cell": 4,
+      "initial_coop_fraction": 0.5,
+      "rng_seed": 20261229
+    },
+    "mean_coop": {
+      "b=1.0": {
+        "mu=0.0": 0.9354,
+        "mu=0.001": 0.9919,
+        "mu=0.01": 0.9204,
+        "mu=0.05": 0.737
+      },
+      "b=1.1": {
+        "mu=0.0": 0.9389,
+        "mu=0.001": 0.9003,
+        "mu=0.01": 0.826,
+        "mu=0.05": 0.6252
+      },
+      "b=1.2": {
+        "mu=0.0": 0.8959,
+        "mu=0.001": 0.8206,
+        "mu=0.01": 0.6889,
+        "mu=0.05": 0.4752
+      },
+      "b=1.3": {
+        "mu=0.0": 0.9107,
+        "mu=0.001": 0.7571,
+        "mu=0.01": 0.6516,
+        "mu=0.05": 0.3964
+      },
+      "b=1.4": {
+        "mu=0.0": 0.5598,
+        "mu=0.001": 0.4593,
+        "mu=0.01": 0.5211,
+        "mu=0.05": 0.1566
+      },
+      "b=1.5": {
+        "mu=0.0": 0.6648,
+        "mu=0.001": 0.326,
+        "mu=0.01": 0.2512,
+        "mu=0.05": 0.05
+      },
+      "b=1.6": {
+        "mu=0.0": 0.1062,
+        "mu=0.001": 0.2124,
+        "mu=0.01": 0.0102,
+        "mu=0.05": 0.05
+      },
+      "b=1.7": {
+        "mu=0.0": 0.0,
+        "mu=0.001": 0.001,
+        "mu=0.01": 0.0103,
+        "mu=0.05": 0.0509
+      },
+      "b=1.8": {
+        "mu=0.0": 0.0,
+        "mu=0.001": 0.0011,
+        "mu=0.01": 0.0103,
+        "mu=0.05": 0.0497
+      },
+      "b=1.9": {
+        "mu=0.0": 0.0,
+        "mu=0.001": 0.0011,
+        "mu=0.01": 0.0098,
+        "mu=0.05": 0.0494
+      }
+    },
+    "seed_sd_max": 0.3846,
+    "coop_half_boundary_b": {
+      "mu=0.0": 1.529,
+      "mu=0.001": 1.386,
+      "mu=0.01": 1.408,
+      "mu=0.05": 1.183
+    },
+    "monotonicity_violations_in_b_tol_0.02": 1,
+    "assortment_CC_over_x_squared_final": {
+      "b=1.0": {
+        "mu=0.0": 1.02,
+        "mu=0.001": 1.001,
+        "mu=0.01": 1.026,
+        "mu=0.05": 1.12
+      },
+      "b=1.1": {
+        "mu=0.0": 1.024,
+        "mu=0.001": 1.04,
+        "mu=0.01": 1.093,
+        "mu=0.05": 1.232
+      },
+      "b=1.2": {
+        "mu=0.0": 1.043,
+        "mu=0.001": 1.095,
+        "mu=0.01": 1.21,
+        "mu=0.05": 1.461
+      },
+      "b=1.3": {
+        "mu=0.0": 1.038,
+        "mu=0.001": 1.133,
+        "mu=0.01": 1.226,
+        "mu=0.05": 1.672
+      },
+      "b=1.4": {
+        "mu=0.0": 1.201,
+        "mu=0.001": 1.355,
+        "mu=0.01": 1.496,
+        "mu=0.05": 2.691
+      },
+      "b=1.5": {
+        "mu=0.0": 1.064,
+        "mu=0.001": 1.26,
+        "mu=0.01": 1.536,
+        "mu=0.05": 1.101
+      },
+      "b=1.6": {
+        "mu=0.0": 1.82,
+        "mu=0.001": 1.905,
+        "mu=0.01": null,
+        "mu=0.05": 1.081
+      },
+      "b=1.7": {
+        "mu=0.0": null,
+        "mu=0.001": null,
+        "mu=0.01": null,
+        "mu=0.05": 1.007
+      },
+      "b=1.8": {
+        "mu=0.0": null,
+        "mu=0.001": null,
+        "mu=0.01": null,
+        "mu=0.05": 1.02
+      },
+      "b=1.9": {
+        "mu=0.0": null,
+        "mu=0.001": null,
+        "mu=0.01": null,
+        "mu=0.05": 0.636
+      }
+    }
+  },
+  "cooperation_contrast_fermi_and_well_mixed": {
+    "setup": {
+      "update": "synchronous Fermi imitation of one random neighbour, noise K",
+      "lattice": "32x32 torus",
+      "steps": 300,
+      "averaged_last_steps": 100,
+      "seeds_per_cell": 3,
+      "note_b_equals_1": "neutral drift, seed dependent, not a phase"
+    },
+    "spatial_mean_coop": {
+      "b=1.0": {
+        "K=0.02": 0.8243,
+        "K=0.1": 0.8199,
+        "K=0.5": 0.7448
+      },
+      "b=1.05": {
+        "K=0.02": 0.5093,
+        "K=0.1": 0.5209,
+        "K=0.5": 0.4553
+      },
+      "b=1.1": {
+        "K=0.02": 0.5045,
+        "K=0.1": 0.4838,
+        "K=0.5": 0.0738
+      },
+      "b=1.15": {
+        "K=0.02": 0.5159,
+        "K=0.1": 0.2747,
+        "K=0.5": 0.0
+      },
+      "b=1.2": {
+        "K=0.02": 0.0002,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      },
+      "b=1.4": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      }
+    },
+    "spatial_coop_half_boundary_b": {
+      "K=0.02": 1.152,
+      "K=0.1": 1.078,
+      "K=0.5": 1.042
+    },
+    "well_mixed_mean_coop": {
+      "b=1.0": {
+        "K=0.02": 0.5051,
+        "K=0.1": 0.6599,
+        "K=0.5": 0.4745
+      },
+      "b=1.05": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0041
+      },
+      "b=1.1": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      },
+      "b=1.15": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      },
+      "b=1.2": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      },
+      "b=1.4": {
+        "K=0.02": 0.0,
+        "K=0.1": 0.0,
+        "K=0.5": 0.0
+      }
+    },
+    "well_mixed_coop_half_boundary_b": {
+      "K=0.02": 1.001,
+      "K=0.1": 1.012,
+      "K=0.5": null
+    }
+  },
+  "auction_deviation_checks": {
+    "second_price_max_deviation_gain_on_tenths_grid": "0",
+    "second_price_truthful_weakly_dominant_on_grid": true,
+    "first_price_first_order_condition": {
+      "n=2": {
+        "v": "3/5",
+        "equilibrium_bid": "3/10",
+        "log_derivative_at_bid": "0"
+      },
+      "n=3": {
+        "v": "3/5",
+        "equilibrium_bid": "2/5",
+        "log_derivative_at_bid": "0"
+      },
+      "n=5": {
+        "v": "3/5",
+        "equilibrium_bid": "12/25",
+        "log_derivative_at_bid": "0"
+      },
+      "n=10": {
+        "v": "3/5",
+        "equilibrium_bid": "27/50",
+        "log_derivative_at_bid": "0"
+      }
+    }
+  },
+  "auctions_first_vs_second_price": {
+    "n=2": {
+      "exact": {
+        "n": 2,
+        "expected_revenue_both_formats": "1/3",
+        "expected_welfare_E_max_value": "2/3",
+        "efficiency_ratio_both": "1",
+        "win_probability_each_bidder": "1/2",
+        "winner_surplus_mean_both": "1/3",
+        "winner_surplus_var_second_price": "1/18",
+        "winner_surplus_var_first_price": "1/72",
+        "surplus_var_ratio_SP_over_FP": "4",
+        "payment_var_ratio_SP_over_FP": "4",
+        "ex_post_surplus_gini_both": "1/2",
+        "first_price_BNE_bid": "(1/2) * v"
+      },
+      "mc": {
+        "trials": 300000,
+        "revenue_second_price": 0.33409,
+        "revenue_first_price": 0.33356,
+        "paired_revenue_diff_FP_minus_SP": -0.000528,
+        "paired_diff_standard_error": 0.000373,
+        "paired_diff_z": -1.416,
+        "welfare_mean": 0.66712,
+        "winner_surplus_mean_SP": 0.33303,
+        "winner_surplus_mean_FP": 0.33356,
+        "surplus_var_ratio_SP_over_FP": 3.998,
+        "payment_var_ratio_SP_over_FP": 3.999,
+        "win_share_max_abs_deviation_from_1_over_n": 0.00071,
+        "ex_post_gini_mean_subsample": 0.5
+      }
+    },
+    "n=3": {
+      "exact": {
+        "n": 3,
+        "expected_revenue_both_formats": "1/2",
+        "expected_welfare_E_max_value": "3/4",
+        "efficiency_ratio_both": "1",
+        "win_probability_each_bidder": "1/3",
+        "winner_surplus_mean_both": "1/4",
+        "winner_surplus_var_second_price": "3/80",
+        "winner_surplus_var_first_price": "1/240",
+        "surplus_var_ratio_SP_over_FP": "9",
+        "payment_var_ratio_SP_over_FP": "3",
+        "ex_post_surplus_gini_both": "2/3",
+        "first_price_BNE_bid": "(2/3) * v"
+      },
+      "mc": {
+        "trials": 300000,
+        "revenue_second_price": 0.5001,
+        "revenue_first_price": 0.50038,
+        "paired_revenue_diff_FP_minus_SP": 0.000276,
+        "paired_diff_standard_error": 0.000334,
+        "paired_diff_z": 0.826,
+        "welfare_mean": 0.75057,
+        "winner_surplus_mean_SP": 0.25047,
+        "winner_surplus_mean_FP": 0.25019,
+        "surplus_var_ratio_SP_over_FP": 9.007,
+        "payment_var_ratio_SP_over_FP": 3.005,
+        "win_share_max_abs_deviation_from_1_over_n": 0.00061,
+        "ex_post_gini_mean_subsample": 0.66667
+      }
+    },
+    "n=5": {
+      "exact": {
+        "n": 5,
+        "expected_revenue_both_formats": "2/3",
+        "expected_welfare_E_max_value": "5/6",
+        "efficiency_ratio_both": "1",
+        "win_probability_each_bidder": "1/5",
+        "winner_surplus_mean_both": "1/6",
+        "winner_surplus_var_second_price": "5/252",
+        "winner_surplus_var_first_price": "1/1260",
+        "surplus_var_ratio_SP_over_FP": "25",
+        "payment_var_ratio_SP_over_FP": "5/2",
+        "ex_post_surplus_gini_both": "4/5",
+        "first_price_BNE_bid": "(4/5) * v"
+      },
+      "mc": {
+        "trials": 300000,
+        "revenue_second_price": 0.66674,
+        "revenue_first_price": 0.6668,
+        "paired_revenue_diff_FP_minus_SP": 6.2e-05,
+        "paired_diff_standard_error": 0.000252,
+        "paired_diff_z": 0.244,
+        "welfare_mean": 0.8335,
+        "winner_surplus_mean_SP": 0.16676,
+        "winner_surplus_mean_FP": 0.1667,
+        "surplus_var_ratio_SP_over_FP": 24.983,
+        "payment_var_ratio_SP_over_FP": 2.503,
+        "win_share_max_abs_deviation_from_1_over_n": 0.00081,
+        "ex_post_gini_mean_subsample": 0.8
+      }
+    },
+    "n=10": {
+      "exact": {
+        "n": 10,
+        "expected_revenue_both_formats": "9/11",
+        "expected_welfare_E_max_value": "10/11",
+        "efficiency_ratio_both": "1",
+        "win_probability_each_bidder": "1/10",
+        "winner_surplus_mean_both": "1/11",
+        "winner_surplus_var_second_price": "5/726",
+        "winner_surplus_var_first_price": "1/14520",
+        "surplus_var_ratio_SP_over_FP": "100",
+        "payment_var_ratio_SP_over_FP": "20/9",
+        "ex_post_surplus_gini_both": "9/10",
+        "first_price_BNE_bid": "(9/10) * v"
+      },
+      "mc": {
+        "trials": 300000,
+        "revenue_second_price": 0.81814,
+        "revenue_first_price": 0.81823,
+        "paired_revenue_diff_FP_minus_SP": 8.4e-05,
+        "paired_diff_standard_error": 0.00015,
+        "paired_diff_z": 0.555,
+        "welfare_mean": 0.90914,
+        "winner_surplus_mean_SP": 0.091,
+        "winner_surplus_mean_FP": 0.09091,
+        "surplus_var_ratio_SP_over_FP": 99.381,
+        "payment_var_ratio_SP_over_FP": 2.214,
+        "win_share_max_abs_deviation_from_1_over_n": 0.00088,
+        "ex_post_gini_mean_subsample": 0.9
+      }
+    }
+  },
+  "falsifier": "Any exact check failing, a paired auction revenue difference beyond 4 standard errors, surplus variance ratio off n^2 by more than Monte Carlo error, or imitate-best cooperation at b=1.3, mu=0.01 falling to the well-mixed level (near zero), would falsify the implementation or the stated theory conditions.",
+  "next_criterion": "Break revenue equivalence on purpose: risk-averse bidders (CRRA) or asymmetric value distributions, pre-register the predicted sign and size of the revenue gap, then test. Spatial side: asynchronous update and scale-free network, boundary b at coop=0.5 compared at matched mean degree."
+}

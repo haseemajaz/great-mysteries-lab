@@ -1,0 +1,148 @@
+{
+  "lane": "Great Mysteries Lab lane 11, bioinformatics",
+  "ai_declared": "AI assistance from Muse (Meta AI) used for code and drafting, directed by Muhammad Haseem Ajaz",
+  "status": {
+    "solved": 0,
+    "claims": 0,
+    "earnings_usd": 0,
+    "posted": false
+  },
+  "human_genetic_data_used": false,
+  "blocker": "No chromosome annotated DNA is already local in the lab folders, so a real chromosome holdout cannot be run from local data. Synthetic DNA is labelled synthetic. Real local data is yeast protein only, with no chromosome field.",
+  "seed": 20261229,
+  "synthetic_chromosome_holdout": {
+    "data": "labelled synthetic DNA, not a real genome",
+    "motif_planted_in_positive_windows": "TATAAA",
+    "motif_copies_per_positive_window": 6,
+    "window_length_bp": 400,
+    "windows_per_chromosome": 150,
+    "train_chromosomes_gc_target": [
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48
+    ],
+    "holdout_chromosomes_gc_target": [
+      0.6,
+      0.63,
+      0.66
+    ],
+    "n_train_windows": 1350,
+    "n_holdout_windows": 450,
+    "kmer3_chromosome_holdout": {
+      "n_test": 450,
+      "n_positive": 228,
+      "prevalence": 0.5066666666666667,
+      "auc": 0.9954164691006796,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.49333333333333335,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 222,
+      "fn": 228
+    },
+    "kmer3_random_window_split": {
+      "n_test": 450,
+      "n_positive": 223,
+      "prevalence": 0.4955555555555556,
+      "auc": 0.7764366567234942,
+      "balanced_accuracy": 0.6845380375733392,
+      "accuracy": 0.6844444444444444,
+      "f1": 0.6858407079646018,
+      "tp": 155,
+      "fp": 74,
+      "tn": 153,
+      "fn": 68
+    },
+    "gc_only_chromosome_holdout": {
+      "n_test": 450,
+      "n_positive": 228,
+      "prevalence": 0.5066666666666667,
+      "auc": 0.8743480322427691,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.49333333333333335,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 222,
+      "fn": 228
+    },
+    "shuffled_train_labels_control": {
+      "repeats": 20,
+      "auc_mean": 0.48691026552868655,
+      "auc_sd": 0.19570264246386804,
+      "auc_min": 0.04804804804804805,
+      "auc_max": 0.8273273273273273,
+      "empirical_p_auc_ge_observed": 0.047619047619047616
+    },
+    "shuffled_sequences_control": {
+      "repeats": 20,
+      "auc_mean": 0.8975511695906433,
+      "auc_sd": 0.0014301850108364288,
+      "auc_min": 0.894835625098783,
+      "auc_max": 0.8995772087877351,
+      "empirical_p_auc_ge_observed": 0.047619047619047616
+    }
+  },
+  "real_yeast_cluster_holdout": {
+    "data": "real local public non-human: 500 reviewed Saccharomyces cerevisiae S288c proteins, ../biology/real_yeast_proteins.tsv, no chromosome field",
+    "label": "coarse mitochondrial keyword label already in local TSV",
+    "n_proteins": 500,
+    "n_positive_total": 48,
+    "n_clusters_total": 491,
+    "n_train_proteins": 402,
+    "n_test_proteins": 98,
+    "n_test_clusters": 98,
+    "note": "491 clusters for 500 proteins, so clusters are near singletons and this holdout is close to a random split. It is not a chromosome holdout.",
+    "kmer2_cluster_holdout": {
+      "n_test": 98,
+      "n_positive": 7,
+      "prevalence": 0.07142857142857142,
+      "auc": 0.7409733124018838,
+      "balanced_accuracy": 0.6428571428571428,
+      "accuracy": 0.826530612244898,
+      "f1": 0.26086956521739124,
+      "tp": 3,
+      "fp": 13,
+      "tn": 78,
+      "fn": 4
+    },
+    "kmer2_random_split": {
+      "n_test": 100,
+      "n_positive": 6,
+      "prevalence": 0.06,
+      "auc": 0.74822695035461,
+      "balanced_accuracy": 0.524822695035461,
+      "accuracy": 0.84,
+      "f1": 0.1111111111111111,
+      "tp": 1,
+      "fp": 11,
+      "tn": 83,
+      "fn": 5
+    },
+    "shuffled_train_labels_control": {
+      "repeats": 20,
+      "auc_mean": 0.5467817896389325,
+      "auc_sd": 0.07517820466051746,
+      "auc_min": 0.42229199372056514,
+      "auc_max": 0.7127158555729984,
+      "empirical_p_auc_ge_observed": 0.047619047619047616
+    },
+    "shuffled_sequences_control": {
+      "repeats": 20,
+      "auc_mean": 0.6884615384615385,
+      "auc_sd": 0.05024400192610614,
+      "auc_min": 0.5572998430141287,
+      "auc_max": 0.7629513343799058,
+      "empirical_p_auc_ge_observed": 0.23809523809523808
+    }
+  },
+  "falsifier": "The transferable motif signal reading is falsified if, on a pre-registered untouched held out chromosome, 3-mer AUC is at or below the shuffled label control maximum, or GC only matches or beats the k-mer model. The yeast reading is falsified the same way against its shuffled controls.",
+  "next_criterion": "Obtain a licence clear public non-human genome with chromosome annotation into the lab folder, pre-register one held out chromosome before fitting, and require AUC above 0.70, above the shuffled label 95th percentile, and at least 0.05 above GC only, before any biological claim. Until then solved 0, claims 0, $0."
+}

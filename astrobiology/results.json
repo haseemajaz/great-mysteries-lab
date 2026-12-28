@@ -1,0 +1,326 @@
+{
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0
+  },
+  "ai_declared": "Muse (Meta AI), code and drafting; Haseem directs and approves claims",
+  "model": "string analogue of assembly index; exact BFS for short strings, bounds only for longer; not molecular assembly index",
+  "life_detection_claim": null,
+  "exact_checks": {
+    "a": {
+      "expected": 0,
+      "got": 0
+    },
+    "aa": {
+      "expected": 1,
+      "got": 1
+    },
+    "aaa": {
+      "expected": 2,
+      "got": 2
+    },
+    "aaaa": {
+      "expected": 2,
+      "got": 2
+    },
+    "aaaaaaaa": {
+      "expected": 3,
+      "got": 3
+    },
+    "ab": {
+      "expected": 1,
+      "got": 1
+    },
+    "abab": {
+      "expected": 2,
+      "got": 2
+    },
+    "abababab": {
+      "expected": 3,
+      "got": 3
+    },
+    "abcd": {
+      "expected": 3,
+      "got": 3
+    },
+    "abcdefgh": {
+      "expected": 7,
+      "got": 7
+    },
+    "abcabc": {
+      "expected": 3,
+      "got": 3
+    },
+    "abababababab": {
+      "expected": 4,
+      "got": 4
+    },
+    "abcabcabcabc": {
+      "expected": 4,
+      "got": 4
+    }
+  },
+  "seed": 20261229,
+  "ensembles": {
+    "random_alphabet2_len8": {
+      "n": 50,
+      "mean": 5.12,
+      "sd": 0.5528,
+      "min": 4,
+      "median": 5.0,
+      "max": 6,
+      "histogram": {
+        "4": 5,
+        "5": 34,
+        "6": 11
+      }
+    },
+    "shuffled_same_composition_alphabet2_len8": {
+      "n": 50,
+      "mean": 5.08,
+      "sd": 0.6274,
+      "min": 4,
+      "median": 5.0,
+      "max": 6,
+      "histogram": {
+        "4": 8,
+        "5": 30,
+        "6": 12
+      }
+    },
+    "random_alphabet2_len9": {
+      "n": 50,
+      "mean": 5.96,
+      "sd": 0.5987,
+      "min": 5,
+      "median": 6.0,
+      "max": 7,
+      "histogram": {
+        "5": 10,
+        "6": 32,
+        "7": 8
+      }
+    },
+    "shuffled_same_composition_alphabet2_len9": {
+      "n": 50,
+      "mean": 5.72,
+      "sd": 0.8256,
+      "min": 4,
+      "median": 6.0,
+      "max": 7,
+      "histogram": {
+        "4": 4,
+        "5": 14,
+        "6": 24,
+        "7": 8
+      }
+    },
+    "random_alphabet4_len8": {
+      "n": 50,
+      "mean": 6.22,
+      "sd": 0.7011,
+      "min": 4,
+      "median": 6.0,
+      "max": 7,
+      "histogram": {
+        "4": 1,
+        "5": 5,
+        "6": 26,
+        "7": 18
+      }
+    },
+    "shuffled_same_composition_alphabet4_len8": {
+      "n": 50,
+      "mean": 6.38,
+      "sd": 0.629,
+      "min": 5,
+      "median": 6.0,
+      "max": 7,
+      "histogram": {
+        "5": 4,
+        "6": 23,
+        "7": 23
+      }
+    },
+    "random_alphabet20_len8": {
+      "n": 50,
+      "mean": 6.98,
+      "sd": 0.14,
+      "min": 6,
+      "median": 7.0,
+      "max": 7,
+      "histogram": {
+        "6": 1,
+        "7": 49
+      }
+    },
+    "shuffled_same_composition_alphabet20_len8": {
+      "n": 50,
+      "mean": 6.9,
+      "sd": 0.3606,
+      "min": 5,
+      "median": 7.0,
+      "max": 7,
+      "histogram": {
+        "5": 1,
+        "6": 3,
+        "7": 46
+      }
+    }
+  },
+  "templates": {
+    "periodic_ab_len12": {
+      "string": "abababababab",
+      "exact_steps": 4
+    },
+    "periodic_abc_len12": {
+      "string": "abcabcabcabc",
+      "exact_steps": 4
+    },
+    "periodic_abcd_len12": {
+      "string": "abcdabcdabcd",
+      "exact_steps": 5
+    },
+    "one_mutation_ab_len12": {
+      "string": "abababababaa",
+      "exact_steps": 6
+    },
+    "tandem_repeat_len12": {
+      "string": "acgtacacgtac",
+      "exact_steps": 5
+    }
+  },
+  "longer_bounds": {
+    "random_alphabet4_len16": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 13.0667,
+        "sd": 1.2092,
+        "min": 10,
+        "median": 13.0,
+        "max": 15,
+        "histogram": {
+          "10": 1,
+          "12": 10,
+          "13": 9,
+          "14": 5,
+          "15": 5
+        }
+      },
+      "lower_bound_ceil_log2_n": 4,
+      "trivial_upper_bound_n_minus_1": 15,
+      "exact": false
+    },
+    "random_alphabet4_len24": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 19.2667,
+        "sd": 1.2893,
+        "min": 16,
+        "median": 19.5,
+        "max": 21,
+        "histogram": {
+          "16": 1,
+          "17": 2,
+          "18": 5,
+          "19": 7,
+          "20": 10,
+          "21": 5
+        }
+      },
+      "lower_bound_ceil_log2_n": 5,
+      "trivial_upper_bound_n_minus_1": 23,
+      "exact": false
+    },
+    "random_alphabet4_len32": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 25.1,
+        "sd": 1.7388,
+        "min": 21,
+        "median": 25.0,
+        "max": 28,
+        "histogram": {
+          "21": 1,
+          "22": 2,
+          "23": 3,
+          "24": 3,
+          "25": 7,
+          "26": 8,
+          "27": 4,
+          "28": 2
+        }
+      },
+      "lower_bound_ceil_log2_n": 5,
+      "trivial_upper_bound_n_minus_1": 31,
+      "exact": false
+    },
+    "random_alphabet20_len16": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 14.8,
+        "sd": 0.4,
+        "min": 14,
+        "median": 15.0,
+        "max": 15,
+        "histogram": {
+          "14": 6,
+          "15": 24
+        }
+      },
+      "lower_bound_ceil_log2_n": 4,
+      "trivial_upper_bound_n_minus_1": 15,
+      "exact": false
+    },
+    "random_alphabet20_len24": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 22.4667,
+        "sd": 0.67,
+        "min": 21,
+        "median": 23.0,
+        "max": 23,
+        "histogram": {
+          "21": 3,
+          "22": 10,
+          "23": 17
+        }
+      },
+      "lower_bound_ceil_log2_n": 5,
+      "trivial_upper_bound_n_minus_1": 23,
+      "exact": false
+    },
+    "random_alphabet20_len32": {
+      "greedy_upper_bound": {
+        "n": 30,
+        "mean": 30.1,
+        "sd": 0.7,
+        "min": 29,
+        "median": 30.0,
+        "max": 31,
+        "histogram": {
+          "29": 6,
+          "30": 15,
+          "31": 9
+        }
+      },
+      "lower_bound_ceil_log2_n": 5,
+      "trivial_upper_bound_n_minus_1": 31,
+      "exact": false
+    },
+    "periodic_abcd_len32": {
+      "string": "abcdabcdabcdabcdabcdabcdabcdabcd",
+      "greedy_upper_bound": 6,
+      "lower_bound_ceil_log2_n": 5,
+      "exact": false
+    },
+    "tandem_repeat_len32": {
+      "string": "acgtacgtacgtacgtacgtacgtacgtacgt",
+      "greedy_upper_bound": 6,
+      "lower_bound_ceil_log2_n": 5,
+      "exact": false
+    }
+  }
+}
