@@ -1,0 +1,132 @@
+{
+  "model": "Haar random pure state bipartition, D=4096, 40 trials per split",
+  "units": "nats",
+  "rows": [
+    {
+      "d_rad": 1,
+      "d_bh": 4096,
+      "mean_entropy_nats": 7.771561172375867e-17,
+      "sd": 2.1984457383943285e-15,
+      "page_formula_nats": 0.0,
+      "island_min_nats": 0.0,
+      "abs_diff_page": 7.771561172375867e-17
+    },
+    {
+      "d_rad": 2,
+      "d_bh": 2048,
+      "mean_entropy_nats": 0.6928039016470345,
+      "sd": 0.00024731216838789593,
+      "page_formula_nats": 0.692780984523606,
+      "island_min_nats": 0.6931471805599453,
+      "abs_diff_page": 2.291712342850083e-05
+    },
+    {
+      "d_rad": 4,
+      "d_bh": 1024,
+      "mean_entropy_nats": 1.384449214395299,
+      "sd": 0.0007108660890852818,
+      "page_formula_nats": 1.384463380938189,
+      "island_min_nats": 1.3862943611198906,
+      "abs_diff_page": 1.4166542889881839e-05
+    },
+    {
+      "d_rad": 8,
+      "d_bh": 512,
+      "mean_entropy_nats": 2.0717293286954375,
+      "sd": 0.0014244123615600574,
+      "page_formula_nats": 2.0717514249165996,
+      "island_min_nats": 2.0794415416798357,
+      "abs_diff_page": 2.2096221162115626e-05
+    },
+    {
+      "d_rad": 16,
+      "d_bh": 256,
+      "mean_entropy_nats": 2.74235521113533,
+      "sd": 0.003016090757981906,
+      "page_formula_nats": 2.7414620591490424,
+      "island_min_nats": 2.772588722239781,
+      "abs_diff_page": 0.0008931519862875881
+    },
+    {
+      "d_rad": 32,
+      "d_bh": 128,
+      "mean_entropy_nats": 3.341384776261465,
+      "sd": 0.005540413359027504,
+      "page_formula_nats": 3.3408630543771505,
+      "island_min_nats": 3.4657359027997265,
+      "abs_diff_page": 0.000521721884314541
+    },
+    {
+      "d_rad": 64,
+      "d_bh": 64,
+      "mean_entropy_nats": 3.658847967873767,
+      "sd": 0.006933247559244662,
+      "page_formula_nats": 3.659025493260554,
+      "island_min_nats": 4.1588830833596715,
+      "abs_diff_page": 0.0001775253867868365
+    },
+    {
+      "d_rad": 128,
+      "d_bh": 32,
+      "mean_entropy_nats": 3.3415755231785864,
+      "sd": 0.005055953065545468,
+      "page_formula_nats": 3.3408630543771505,
+      "island_min_nats": 3.4657359027997265,
+      "abs_diff_page": 0.0007124688014359393
+    },
+    {
+      "d_rad": 256,
+      "d_bh": 16,
+      "mean_entropy_nats": 2.741681906181627,
+      "sd": 0.0026874991090385723,
+      "page_formula_nats": 2.7414620591490424,
+      "island_min_nats": 2.772588722239781,
+      "abs_diff_page": 0.0002198470325844859
+    },
+    {
+      "d_rad": 512,
+      "d_bh": 8,
+      "mean_entropy_nats": 2.0712110846132346,
+      "sd": 0.0012576253308478754,
+      "page_formula_nats": 2.0717514249165996,
+      "island_min_nats": 2.0794415416798357,
+      "abs_diff_page": 0.0005403403033650278
+    },
+    {
+      "d_rad": 1024,
+      "d_bh": 4,
+      "mean_entropy_nats": 1.3844683793030401,
+      "sd": 0.0006755226591587562,
+      "page_formula_nats": 1.384463380938189,
+      "island_min_nats": 1.3862943611198906,
+      "abs_diff_page": 4.99836485112759e-06
+    },
+    {
+      "d_rad": 2048,
+      "d_bh": 2,
+      "mean_entropy_nats": 0.6926683378264317,
+      "sd": 0.0003658132171079829,
+      "page_formula_nats": 0.692780984523606,
+      "island_min_nats": 0.6931471805599453,
+      "abs_diff_page": 0.00011264669717436782
+    },
+    {
+      "d_rad": 4096,
+      "d_bh": 1,
+      "mean_entropy_nats": 4.662936703425632e-16,
+      "sd": 2.2536749094448897e-15,
+      "page_formula_nats": 0.0,
+      "island_min_nats": 0.0,
+      "abs_diff_page": 4.662936703425632e-16
+    }
+  ],
+  "checks": {
+    "peak_at_equal_split": true,
+    "entropy_rises_then_falls": true,
+    "endpoints_zero": true,
+    "max_abs_diff_vs_page_formula": 0.0008931519862875881,
+    "all_within_3sd_or_0p02_of_page": true,
+    "symmetry_max_diff": 0.0006733049537031022
+  },
+  "claim": "toy unitary evaporation only, no black hole solved"
+}
