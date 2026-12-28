@@ -1,0 +1,266 @@
+{
+  "title": "Toy SU(2) Wilson lattice gauge theory check",
+  "ai_help_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "seed": 20261229,
+  "lattice": [
+    4,
+    4,
+    4,
+    8
+  ],
+  "proposal_step_radians_sd": 0.9,
+  "exact_checks": {
+    "staple_delta_S_vs_full_action_max_abs_error": 1.2325696019388488e-12,
+    "detailed_balance": "Proposal angle eps is Normal(0, step), an even density, so q and q inverse are proposed with equal density. Metropolis acceptance min(1, exp(-dS)) then satisfies detailed balance for exp(-S). Independent parity subsets make the vectorised update exact.",
+    "beta_zero_plaquette_exact": 0.0
+  },
+  "strong_coupling_reference": {
+    "formula": "P(beta) = beta/4 - beta^3/96 + higher order lattice terms",
+    "note": "Leading term is exact: at beta 0, dP/dbeta = Var((1/2) Tr U_p) = 1/4 for SU(2). The beta^3 term matches the single plaquette Bessel ratio I2(beta)/I1(beta) expansion. Remaining lattice corrections are higher order in beta and are not included, so agreement is expected only up to that truncation."
+  },
+  "runs": [
+    {
+      "beta": 0.0,
+      "g_squared": null,
+      "acceptance_rate_mean": 1.0,
+      "plaquette_mean": 0.000624339086808184,
+      "plaquette_block_se": 0.0005901395015085075,
+      "n_measurements": 200,
+      "wilson_loops": {
+        "1x1": {
+          "mean": 0.00024291897288454878,
+          "block_se": 0.0007426399737062766,
+          "area": 1
+        },
+        "1x2": {
+          "mean": 0.0008402967575175018,
+          "block_se": 0.0007619501046911314,
+          "area": 2
+        },
+        "1x3": {
+          "mean": -0.0005802703538525226,
+          "block_se": 0.000970304197372954,
+          "area": 3
+        },
+        "2x1": {
+          "mean": -0.000908961288664497,
+          "block_se": 0.0011029898297400113,
+          "area": 2
+        },
+        "2x2": {
+          "mean": 0.0007521171734509096,
+          "block_se": 0.0008460010825087343,
+          "area": 4
+        },
+        "2x3": {
+          "mean": -0.0018525351735936863,
+          "block_se": 0.0008971856992730164,
+          "area": 6
+        }
+      },
+      "area_law_fit": {
+        "sigma_lattice_units": -0.31498526817035166,
+        "intercept": -8.267351122830588,
+        "r_squared": 0.4908700923027792,
+        "points_used": [
+          [
+            1,
+            -8.322782615148396
+          ],
+          [
+            2,
+            -7.081755445757644
+          ],
+          [
+            4,
+            -7.19261843039326
+          ]
+        ]
+      },
+      "slice_correlator": [
+        0.0012913699780645255,
+        -1.4228145379931619e-05,
+        -4.3049043994010875e-05,
+        -4.333267300793725e-05,
+        1.3084297536766092e-06
+      ],
+      "correlator_ratio_c1_c0": -0.01101786910150755,
+      "m_eff_from_c0_c1": null,
+      "m_cosh_fit_dt1_to_3": null,
+      "link_norm_max_deviation": 2.220446049250313e-16
+    },
+    {
+      "beta": 0.8,
+      "g_squared": 5.0,
+      "acceptance_rate_mean": 0.7497854434742647,
+      "plaquette_mean": 0.1957201710847485,
+      "plaquette_block_se": 0.00038422862000546984,
+      "n_measurements": 500,
+      "wilson_loops": {
+        "1x1": {
+          "mean": 0.19559126509522737,
+          "block_se": 0.0006668662193719611,
+          "area": 1
+        },
+        "1x2": {
+          "mean": 0.038546088456089964,
+          "block_se": 0.0005801632002425996,
+          "area": 2
+        },
+        "1x3": {
+          "mean": 0.007288448287198301,
+          "block_se": 0.0005018397770563633,
+          "area": 3
+        },
+        "2x1": {
+          "mean": 0.037897885635025434,
+          "block_se": 0.0006408907015548644,
+          "area": 2
+        },
+        "2x2": {
+          "mean": 0.001079787559980375,
+          "block_se": 0.0005514677646234228,
+          "area": 4
+        },
+        "2x3": {
+          "mean": 0.000328914887776773,
+          "block_se": 0.0006551749235920186,
+          "area": 6
+        }
+      },
+      "area_law_fit": {
+        "sigma_lattice_units": 1.3186192885108774,
+        "intercept": -0.6995847842403196,
+        "r_squared": 0.9548629618340703,
+        "points_used": [
+          [
+            1,
+            -1.6317281793559377
+          ],
+          [
+            2,
+            -3.255900650888994
+          ],
+          [
+            2,
+            -3.2728599564440164
+          ],
+          [
+            3,
+            -4.921464610598064
+          ],
+          [
+            4,
+            -6.830990960916598
+          ],
+          [
+            6,
+            -8.019711540434107
+          ]
+        ]
+      },
+      "slice_correlator": [
+        0.0011898116035749067,
+        1.959697609925027e-06,
+        1.0480246165990122e-05,
+        -1.7817274941686536e-05,
+        -3.403981827859541e-05
+      ],
+      "correlator_ratio_c1_c0": 0.0016470654715729127,
+      "m_eff_from_c0_c1": 6.40876007655917,
+      "m_cosh_fit_dt1_to_3": 4.0,
+      "link_norm_max_deviation": 2.220446049250313e-16,
+      "strong_coupling_series_to_beta3": 0.19466666666666668,
+      "plaquette_minus_series": 0.0010535044180818298,
+      "plaquette_minus_series_in_block_se": 2.7418686772131453
+    },
+    {
+      "beta": 2.2,
+      "g_squared": 1.8181818181818181,
+      "acceptance_rate_mean": 0.4375962201286765,
+      "plaquette_mean": 0.569187305219599,
+      "plaquette_block_se": 0.0016343821133366313,
+      "n_measurements": 500,
+      "wilson_loops": {
+        "1x1": {
+          "mean": 0.5683903626822532,
+          "block_se": 0.001667206509753658,
+          "area": 1
+        },
+        "1x2": {
+          "mean": 0.33981150839402724,
+          "block_se": 0.002525204234111878,
+          "area": 2
+        },
+        "1x3": {
+          "mean": 0.2058105865402804,
+          "block_se": 0.002573920255569968,
+          "area": 3
+        },
+        "2x1": {
+          "mean": 0.34015536926591644,
+          "block_se": 0.002415070610346677,
+          "area": 2
+        },
+        "2x2": {
+          "mean": 0.13521648383848692,
+          "block_se": 0.0025016561893299143,
+          "area": 4
+        },
+        "2x3": {
+          "mean": 0.055626760403105296,
+          "block_se": 0.001822208020582074,
+          "area": 6
+        }
+      },
+      "area_law_fit": {
+        "sigma_lattice_units": 0.4612837624488806,
+        "intercept": -0.14838737028394258,
+        "r_squared": 0.9984553675149062,
+        "points_used": [
+          [
+            1,
+            -0.5649468380713817
+          ],
+          [
+            2,
+            -1.0793642021776553
+          ],
+          [
+            2,
+            -1.0783527973210394
+          ],
+          [
+            3,
+            -1.5807990159903555
+          ],
+          [
+            4,
+            -2.000878200922842
+          ],
+          [
+            6,
+            -2.8890908913002353
+          ]
+        ]
+      },
+      "slice_correlator": [
+        0.0008509881396061229,
+        9.428052114654351e-05,
+        3.4111421697513686e-05,
+        2.7099156784572456e-05,
+        5.6084683515925316e-06
+      ],
+      "correlator_ratio_c1_c0": 0.11078946551497292,
+      "m_eff_from_c0_c1": 2.200123585768685,
+      "m_cosh_fit_dt1_to_3": 0.7213953488372093,
+      "link_norm_max_deviation": 2.220446049250313e-16,
+      "strong_coupling_series_to_beta3": 0.4390833333333333,
+      "plaquette_minus_series": 0.1301039718862657,
+      "plaquette_minus_series_in_block_se": 79.60437820789366
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "toy_label": "2D Z2 gauge theory, 4x4 sites open, exact enumeration 2^24 configs. Not QCD, not SU(3), no continuum or infinite-volume limit, no claim.",
+  "lattice_sites": "4x4 open",
+  "links": 24,
+  "configurations": 16777216,
+  "betas": {
+    "0.3": {
+      "loops": {
+        "1x1": {
+          "area": 1,
+          "perimeter": 4,
+          "W_exact_enumeration": 0.29131261245159135,
+          "tanh_beta_to_area": 0.2913126124515909,
+          "minus_log_W_over_area": 1.2333583188322037
+        },
+        "1x2": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.08486303817337111,
+          "tanh_beta_to_area": 0.08486303817337079,
+          "minus_log_W_over_area": 1.2333583188322033
+        },
+        "1x3": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.02472167335086375,
+          "tanh_beta_to_area": 0.02472167335086373,
+          "minus_log_W_over_area": 1.2333583188322048
+        },
+        "2x1": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.08486303817337111,
+          "tanh_beta_to_area": 0.08486303817337079,
+          "minus_log_W_over_area": 1.2333583188322033
+        },
+        "2x2": {
+          "area": 4,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.007201735248015015,
+          "tanh_beta_to_area": 0.007201735248014989,
+          "minus_log_W_over_area": 1.2333583188322044
+        },
+        "2x3": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.0006111611332668053,
+          "tanh_beta_to_area": 0.0006111611332668059,
+          "minus_log_W_over_area": 1.2333583188322053
+        },
+        "3x1": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.02472167335086382,
+          "tanh_beta_to_area": 0.02472167335086373,
+          "minus_log_W_over_area": 1.233358318832204
+        },
+        "3x2": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.0006111611332667966,
+          "tanh_beta_to_area": 0.0006111611332668059,
+          "minus_log_W_over_area": 1.2333583188322077
+        },
+        "3x3": {
+          "area": 9,
+          "perimeter": 12,
+          "W_exact_enumeration": 1.510892590146216e-05,
+          "tanh_beta_to_area": 1.5108925901365674e-05,
+          "minus_log_W_over_area": 1.2333583188314956
+        }
+      },
+      "creutz_ratios": {
+        "chi(2,2)": 1.2333583188322075,
+        "chi(2,3)": 1.2333583188322068,
+        "chi(3,2)": 1.233358318832224,
+        "chi(3,3)": 1.233358318825799
+      },
+      "max_abs_error_vs_tanh_area": 4.440892098500626e-16,
+      "minus_log_tanh_beta": 1.2333583188322053,
+      "same_perimeter_pair": {
+        "perimeter": 8,
+        "W_1x3_area3": 0.02472167335086375,
+        "W_2x2_area4": 0.007201735248015015,
+        "ratio_W2x2_over_W1x3": 0.29131261245159173,
+        "tanh_beta": 0.2913126124515909,
+        "note": "Perimeter law alone would predict ratio 1; area law predicts tanh(beta)."
+      }
+    },
+    "0.5": {
+      "loops": {
+        "1x1": {
+          "area": 1,
+          "perimeter": 4,
+          "W_exact_enumeration": 0.4621171572600092,
+          "tanh_beta_to_area": 0.46211715726000974,
+          "minus_log_W_over_area": 0.771936832905306
+        },
+        "1x2": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.21355226703407343,
+          "tanh_beta_to_area": 0.21355226703407257,
+          "minus_log_W_over_area": 0.7719368329053028
+        },
+        "1x3": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.09868616656821609,
+          "tanh_beta_to_area": 0.0986861665682161,
+          "minus_log_W_over_area": 0.7719368329053048
+        },
+        "2x1": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.21355226703407343,
+          "tanh_beta_to_area": 0.21355226703407257,
+          "minus_log_W_over_area": 0.7719368329053028
+        },
+        "2x2": {
+          "area": 4,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.04560457075539204,
+          "tanh_beta_to_area": 0.045604570755391836,
+          "minus_log_W_over_area": 0.7719368329053037
+        },
+        "2x3": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.009738959471929714,
+          "tanh_beta_to_area": 0.009738959471929695,
+          "minus_log_W_over_area": 0.7719368329053045
+        },
+        "3x1": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.09868616656821609,
+          "tanh_beta_to_area": 0.0986861665682161,
+          "minus_log_W_over_area": 0.7719368329053048
+        },
+        "3x2": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.00973895947192966,
+          "tanh_beta_to_area": 0.009738959471929695,
+          "minus_log_W_over_area": 0.7719368329053053
+        },
+        "3x3": {
+          "area": 9,
+          "perimeter": 12,
+          "W_exact_enumeration": 0.0009611005766479579,
+          "tanh_beta_to_area": 0.0009611005766479598,
+          "minus_log_W_over_area": 0.771936832905305
+        }
+      },
+      "creutz_ratios": {
+        "chi(2,2)": 0.7719368329053096,
+        "chi(2,3)": 0.771936832905303,
+        "chi(3,2)": 0.7719368329053085,
+        "chi(3,3)": 0.771936832905301
+      },
+      "max_abs_error_vs_tanh_area": 8.604228440844963e-16,
+      "minus_log_tanh_beta": 0.7719368329053048,
+      "same_perimeter_pair": {
+        "perimeter": 8,
+        "W_1x3_area3": 0.09868616656821609,
+        "W_2x2_area4": 0.04560457075539204,
+        "ratio_W2x2_over_W1x3": 0.46211715726001185,
+        "tanh_beta": 0.46211715726000974,
+        "note": "Perimeter law alone would predict ratio 1; area law predicts tanh(beta)."
+      }
+    },
+    "0.8": {
+      "loops": {
+        "1x1": {
+          "area": 1,
+          "perimeter": 4,
+          "W_exact_enumeration": 0.6640367702678482,
+          "tanh_beta_to_area": 0.6640367702678491,
+          "minus_log_W_over_area": 0.4094177541295376
+        },
+        "1x2": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.44094483226775805,
+          "tanh_beta_to_area": 0.4409448322677562,
+          "minus_log_W_over_area": 0.40941775412953424
+        },
+        "1x3": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.2928035822853804,
+          "tanh_beta_to_area": 0.29280358228537934,
+          "minus_log_W_over_area": 0.4094177541295351
+        },
+        "2x1": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.44094483226775805,
+          "tanh_beta_to_area": 0.4409448322677562,
+          "minus_log_W_over_area": 0.40941775412953424
+        },
+        "2x2": {
+          "area": 4,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.19443234510364032,
+          "tanh_beta_to_area": 0.1944323451036397,
+          "minus_log_W_over_area": 0.40941775412953546
+        },
+        "2x3": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.0857339377991508,
+          "tanh_beta_to_area": 0.0857339377991509,
+          "minus_log_W_over_area": 0.4094177541295365
+        },
+        "3x1": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.2928035822853804,
+          "tanh_beta_to_area": 0.29280358228537934,
+          "minus_log_W_over_area": 0.4094177541295351
+        },
+        "3x2": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.0857339377991508,
+          "tanh_beta_to_area": 0.0857339377991509,
+          "minus_log_W_over_area": 0.4094177541295365
+        },
+        "3x3": {
+          "area": 9,
+          "perimeter": 12,
+          "W_exact_enumeration": 0.025103204111023403,
+          "tanh_beta_to_area": 0.02510320411102327,
+          "minus_log_W_over_area": 0.40941775412953574
+        }
+      },
+      "creutz_ratios": {
+        "chi(2,2)": 0.4094177541295425,
+        "chi(2,3)": 0.4094177541295403,
+        "chi(3,2)": 0.4094177541295403,
+        "chi(3,3)": 0.4094177541295254
+      },
+      "max_abs_error_vs_tanh_area": 1.8318679906315083e-15,
+      "minus_log_tanh_beta": 0.4094177541295363,
+      "same_perimeter_pair": {
+        "perimeter": 8,
+        "W_1x3_area3": 0.2928035822853804,
+        "W_2x2_area4": 0.19443234510364032,
+        "ratio_W2x2_over_W1x3": 0.6640367702678489,
+        "tanh_beta": 0.6640367702678491,
+        "note": "Perimeter law alone would predict ratio 1; area law predicts tanh(beta)."
+      }
+    },
+    "1.0": {
+      "loops": {
+        "1x1": {
+          "area": 1,
+          "perimeter": 4,
+          "W_exact_enumeration": 0.76159415595576,
+          "tanh_beta_to_area": 0.7615941559557649,
+          "minus_log_W_over_area": 0.272341468911838
+        },
+        "1x2": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.5800256583859731,
+          "tanh_beta_to_area": 0.5800256583859739,
+          "minus_log_W_over_area": 0.2723414689118323
+        },
+        "1x3": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.4417441517311506,
+          "tanh_beta_to_area": 0.44174415173115256,
+          "minus_log_W_over_area": 0.2723414689118331
+        },
+        "2x1": {
+          "area": 2,
+          "perimeter": 6,
+          "W_exact_enumeration": 0.5800256583859731,
+          "tanh_beta_to_area": 0.5800256583859739,
+          "minus_log_W_over_area": 0.2723414689118323
+        },
+        "2x2": {
+          "area": 4,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.3364297643860821,
+          "tanh_beta_to_area": 0.33642976438608246,
+          "minus_log_W_over_area": 0.2723414689118319
+        },
+        "2x3": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.19513789558867473,
+          "tanh_beta_to_area": 0.19513789558867556,
+          "minus_log_W_over_area": 0.2723414689118323
+        },
+        "3x1": {
+          "area": 3,
+          "perimeter": 8,
+          "W_exact_enumeration": 0.4417441517311506,
+          "tanh_beta_to_area": 0.44174415173115256,
+          "minus_log_W_over_area": 0.2723414689118331
+        },
+        "3x2": {
+          "area": 6,
+          "perimeter": 10,
+          "W_exact_enumeration": 0.19513789558867475,
+          "tanh_beta_to_area": 0.19513789558867556,
+          "minus_log_W_over_area": 0.27234146891183225
+        },
+        "3x3": {
+          "area": 9,
+          "perimeter": 12,
+          "W_exact_enumeration": 0.08620102415742151,
+          "tanh_beta_to_area": 0.0862010241574217,
+          "minus_log_W_over_area": 0.2723414689118318
+        }
+      },
+      "creutz_ratios": {
+        "chi(2,2)": 0.2723414689118366,
+        "chi(2,3)": 0.2723414689118316,
+        "chi(3,2)": 0.2723414689118315,
+        "chi(3,3)": 0.2723414689118268
+      },
+      "max_abs_error_vs_tanh_area": 4.884981308350689e-15,
+      "minus_log_tanh_beta": 0.2723414689118316,
+      "same_perimeter_pair": {
+        "perimeter": 8,
+        "W_1x3_area3": 0.4417441517311506,
+        "W_2x2_area4": 0.3364297643860821,
+        "ratio_W2x2_over_W1x3": 0.7615941559557673,
+        "tanh_beta": 0.7615941559557649,
+        "note": "Perimeter law alone would predict ratio 1; area law predicts tanh(beta)."
+      }
+    }
+  }
+}

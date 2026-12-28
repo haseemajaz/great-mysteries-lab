@@ -1,0 +1,172 @@
+{
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "cost_usd": 0,
+    "ai_help_declared": true
+  },
+  "method": "Riemann-Siegel Hardy Z sign scan step 0.05 to T=200, brackets at or below 100 refined by 40 mpmath siegelz bisection steps at dps 15, higher brackets by Riemann-Siegel bisection",
+  "zeros_found_to_200": 79,
+  "first_10_zero_heights": [
+    14.1347251417347,
+    21.022039638771574,
+    25.010857580145675,
+    30.424876125859527,
+    32.93506158773919,
+    37.58617815882565,
+    40.91871901214752,
+    43.327073280914995,
+    48.00515088116716,
+    49.77383247767232
+  ],
+  "brackets_first_10": [
+    [
+      14.1,
+      14.15
+    ],
+    [
+      21.0,
+      21.05
+    ],
+    [
+      25.0,
+      25.05
+    ],
+    [
+      30.4,
+      30.45
+    ],
+    [
+      32.9,
+      32.95
+    ],
+    [
+      37.55,
+      37.6
+    ],
+    [
+      40.9,
+      40.95
+    ],
+    [
+      43.3,
+      43.35
+    ],
+    [
+      48.0,
+      48.05
+    ],
+    [
+      49.75,
+      49.8
+    ]
+  ],
+  "counts": {
+    "50": 10,
+    "100": 29,
+    "150": 52,
+    "200": 79
+  },
+  "known_counts": {
+    "50": 10,
+    "100": 29,
+    "150": 52,
+    "200": 79
+  },
+  "counts_match_known": true,
+  "N_smooth_main_term": {
+    "50": 9.422781789846386,
+    "100": 29.00234358732535,
+    "150": 52.74578181199364,
+    "200": 79.19324718991585
+  },
+  "max_abs_zeta_at_found_zeros": 0.0029241055938851474,
+  "max_abs_zeta_first_29_mpmath_refined": 5.872009256473632e-14,
+  "cross_check_zetazero_first10_max_err": 2.1316282072803006e-14,
+  "pi_vs_Li": [
+    {
+      "x": 100,
+      "pi_x": 25,
+      "Li_x": 29.080977803962135,
+      "Li_minus_pi": 4.080977803962135,
+      "x_over_log_x": 21.71472409516259,
+      "rel_err_Li": 0.1632391121584854,
+      "sqrt_x_log_x": 46.05170185988092,
+      "abs_Li_minus_pi_over_sqrt_x_log_x": 0.08861730705152028
+    },
+    {
+      "x": 1000,
+      "pi_x": 168,
+      "Li_x": 176.56449421003472,
+      "Li_minus_pi": 8.564494210034724,
+      "x_over_log_x": 144.76482730108395,
+      "rel_err_Li": 0.05097913220258764,
+      "sqrt_x_log_x": 218.442402006354,
+      "abs_Li_minus_pi_over_sqrt_x_log_x": 0.03920710508294814
+    },
+    {
+      "x": 10000,
+      "pi_x": 1229,
+      "Li_x": 1245.0920521192709,
+      "Li_minus_pi": 16.092052119270875,
+      "x_over_log_x": 1085.7362047581294,
+      "rel_err_Li": 0.013093614417632933,
+      "sqrt_x_log_x": 921.0340371976183,
+      "abs_Li_minus_pi_over_sqrt_x_log_x": 0.017471723594747173
+    },
+    {
+      "x": 100000,
+      "pi_x": 9592,
+      "Li_x": 9628.76383727068,
+      "Li_minus_pi": 36.7638372706806,
+      "x_over_log_x": 8685.889638065037,
+      "rel_err_Li": 0.003832760349320329,
+      "sqrt_x_log_x": 3640.706700105901,
+      "abs_Li_minus_pi_over_sqrt_x_log_x": 0.01009799478480681
+    },
+    {
+      "x": 1000000,
+      "pi_x": 78498,
+      "Li_x": 78626.50399568207,
+      "Li_minus_pi": 128.50399568206922,
+      "x_over_log_x": 72382.41365054197,
+      "rel_err_Li": 0.001637035283473072,
+      "sqrt_x_log_x": 13815.510557964273,
+      "abs_Li_minus_pi_over_sqrt_x_log_x": 0.009301429371206994
+    }
+  ],
+  "psi_explicit_formula_partial": [
+    {
+      "x": 100,
+      "psi_exact": 94.0453112293574,
+      "approx_K10": 95.04029117115768,
+      "err_K10": 0.9949799418002812,
+      "approx_K29": 95.11405817035497,
+      "err_K29": 1.0687469409975705,
+      "approx_K79": 94.0123974090302,
+      "err_K79": -0.03291382032719525
+    },
+    {
+      "x": 1000,
+      "psi_exact": 996.6809122471753,
+      "approx_K10": 997.2060839734276,
+      "err_K10": 0.5251717262522106,
+      "approx_K29": 994.0801134500471,
+      "err_K29": -2.6007987971282773,
+      "approx_K79": 993.6566233738533,
+      "err_K79": -3.024288873322007
+    },
+    {
+      "x": 10000,
+      "psi_exact": 10013.39669326311,
+      "approx_K10": 10021.322151030325,
+      "err_K10": 7.925457767214539,
+      "approx_K29": 10020.655897143495,
+      "err_K29": 7.25920388038503,
+      "approx_K79": 10019.33315540715,
+      "err_K79": 5.936462144039979
+    }
+  ],
+  "falsifier": "One verified nontrivial zero with real part not equal to 1/2",
+  "note": "Finite numerical check only. It does not prove the hypothesis and does not test zeros off the line except by count agreement at these heights."
+}

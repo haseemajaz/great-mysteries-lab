@@ -1,0 +1,2055 @@
+{
+  "accounting": {
+    "ai_help_declared": true,
+    "claims": 0,
+    "cost_usd": 0,
+    "general_conjecture_status": "open, Clay unsolved",
+    "solved": 0
+  },
+  "checks": [
+    {
+      "detail": "",
+      "name": "P^0 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^0 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^0 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^1 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^1 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^1 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^2 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^2 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^2 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^3 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^3 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^4 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^4 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^5 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^5 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^5 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^6 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^6 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P^6 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^1 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^1 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^1 euler zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^2 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^2 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^2 euler zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^3 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^3 euler zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^4 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^4 euler zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^5 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^5 betti",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "E^5 euler zero",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 1], [1, 1]]",
+      "name": "Fermat n=1 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "0 vs 0",
+      "name": "Fermat n=1 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 3], [3, 1]]",
+      "name": "Fermat n=1 d=4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-4 vs -4",
+      "name": "Fermat n=1 d=4 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0], [0, 7, 0], [0, 0, 1]]",
+      "name": "Fermat n=2 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "9 vs 9",
+      "name": "Fermat n=2 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 1], [0, 20, 0], [1, 0, 1]]",
+      "name": "Fermat n=2 d=4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "24 vs 24",
+      "name": "Fermat n=2 d=4 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 4], [0, 45, 0], [4, 0, 1]]",
+      "name": "Fermat n=2 d=5 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "55 vs 55",
+      "name": "Fermat n=2 d=5 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0], [0, 1, 5, 0], [0, 5, 1, 0], [0, 0, 0, 1]]",
+      "name": "Fermat n=3 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-6 vs -6",
+      "name": "Fermat n=3 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0], [0, 1, 30, 0], [0, 30, 1, 0], [0, 0, 0, 1]]",
+      "name": "Fermat n=3 d=4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-56 vs -56",
+      "name": "Fermat n=3 d=4 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 1], [0, 1, 101, 0], [0, 101, 1, 0], [1, 0, 0, 1]]",
+      "name": "Fermat n=3 d=5 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-200 vs -200",
+      "name": "Fermat n=3 d=5 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 0], [0, 1, 0, 1, 0], [0, 0, 21, 0, 0], [0, 1, 0, 1, 0], [0, 0, 0, 0, 1]]",
+      "name": "Fermat n=4 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "27 vs 27",
+      "name": "Fermat n=4 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 0], [0, 1, 0, 21, 0], [0, 0, 142, 0, 0], [0, 21, 0, 1, 0], [0, 0, 0, 0, 1]]",
+      "name": "Fermat n=4 d=4 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "188 vs 188",
+      "name": "Fermat n=4 d=4 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 0], [0, 1, 0, 120, 0], [0, 0, 581, 0, 0], [0, 120, 0, 1, 0], [0, 0, 0, 0, 1]]",
+      "name": "Fermat n=4 d=5 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "825 vs 825",
+      "name": "Fermat n=4 d=5 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0], [0, 0, 1, 21, 0, 0], [0, 0, 21, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]",
+      "name": "Fermat n=5 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-36 vs -36",
+      "name": "Fermat n=5 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 8, 0, 0], [0, 0, 0, 71, 0, 0, 0], [0, 0, 8, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 1]]",
+      "name": "Fermat n=6 d=3 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "93 vs 93",
+      "name": "Fermat n=6 d=3 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 5], [0, 1, 255, 0], [0, 255, 1, 0], [5, 0, 0, 1]]",
+      "name": "Fermat n=3 d=6 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "-516 vs -516",
+      "name": "Fermat n=3 d=6 euler",
+      "ok": true
+    },
+    {
+      "detail": "[[1, 0, 0, 0, 1], [0, 1, 0, 426, 0], [0, 0, 1752, 0, 0], [0, 426, 0, 1, 0], [1, 0, 0, 0, 1]]",
+      "name": "Fermat n=4 d=6 symmetry",
+      "ok": true
+    },
+    {
+      "detail": "2610 vs 2610",
+      "name": "Fermat n=4 d=6 euler",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic fourfold h22 = 21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic fourfold h31 = 1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic fourfold euler = 27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quartic K3 h11 = 20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quartic K3 euler = 24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quintic threefold h21 = 101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "quintic threefold euler = -200",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic surface h11 = 7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic surface euler = 9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "K3 lattice rank 22",
+      "ok": true
+    },
+    {
+      "detail": "-1",
+      "name": "K3 lattice determinant -1",
+      "ok": true
+    },
+    {
+      "detail": "(3, 19, 0)",
+      "name": "K3 lattice signature (3,19)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "K3 lattice even",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P1xP1 det -1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "P1xP1 signature (1,1)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_0 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_0 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_1 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_1 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_2 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_2 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_3 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_3 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_4 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_4 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_5 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_5 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_6 P2 signature",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Bl_6 P2 det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic fourfold plane lattice det 8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cubic fourfold plane lattice positive definite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Kollar list nonempty",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "Kollar first degree 125",
+      "ok": true
+    }
+  ],
+  "data": {
+    "cubic_fourfold": {
+      "euler": 27,
+      "h22_complex": 21,
+      "h31": 1,
+      "note": "Rank 1 for very general and rank at least 2 with a plane are known inputs (Hassett, Zucker, Voisin). Gram arithmetic computed here. Rational Hodge classes are algebraic by Zucker 1977; integral codimension 2 by Voisin.",
+      "plane_case_determinant": 8,
+      "plane_case_gram": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "plane_case_signature": [
+        2,
+        0,
+        0
+      ],
+      "very_general_algebraic_rank_input": 1,
+      "very_general_generator": "h^2, h hyperplane class, (h^2)^2 = 3"
+    },
+    "fermat_hypersurfaces": {
+      "n1_d3": {
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "degree": 3,
+        "dimension": 1,
+        "euler": 0,
+        "hodge": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,1": 1,
+          "1,0": 1
+        }
+      },
+      "n1_d4": {
+        "betti": [
+          1,
+          6,
+          1
+        ],
+        "degree": 4,
+        "dimension": 1,
+        "euler": -4,
+        "hodge": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,1": 3,
+          "1,0": 3
+        }
+      },
+      "n2_d3": {
+        "betti": [
+          1,
+          0,
+          7,
+          0,
+          1
+        ],
+        "degree": 3,
+        "dimension": 2,
+        "euler": 9,
+        "hodge": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,2": 0,
+          "1,1": 6,
+          "2,0": 0
+        }
+      },
+      "n2_d4": {
+        "betti": [
+          1,
+          0,
+          22,
+          0,
+          1
+        ],
+        "degree": 4,
+        "dimension": 2,
+        "euler": 24,
+        "hodge": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            20,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,2": 1,
+          "1,1": 19,
+          "2,0": 1
+        }
+      },
+      "n2_d5": {
+        "betti": [
+          1,
+          0,
+          53,
+          0,
+          1
+        ],
+        "degree": 5,
+        "dimension": 2,
+        "euler": 55,
+        "hodge": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            45,
+            0
+          ],
+          [
+            4,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,2": 4,
+          "1,1": 44,
+          "2,0": 4
+        }
+      },
+      "n3_d3": {
+        "betti": [
+          1,
+          0,
+          1,
+          10,
+          1,
+          0,
+          1
+        ],
+        "degree": 3,
+        "dimension": 3,
+        "euler": -6,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            5,
+            0
+          ],
+          [
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,3": 0,
+          "1,2": 5,
+          "2,1": 5,
+          "3,0": 0
+        }
+      },
+      "n3_d4": {
+        "betti": [
+          1,
+          0,
+          1,
+          60,
+          1,
+          0,
+          1
+        ],
+        "degree": 4,
+        "dimension": 3,
+        "euler": -56,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            30,
+            0
+          ],
+          [
+            0,
+            30,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,3": 0,
+          "1,2": 30,
+          "2,1": 30,
+          "3,0": 0
+        }
+      },
+      "n3_d5": {
+        "betti": [
+          1,
+          0,
+          1,
+          204,
+          1,
+          0,
+          1
+        ],
+        "degree": 5,
+        "dimension": 3,
+        "euler": -200,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            101,
+            0
+          ],
+          [
+            0,
+            101,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,3": 1,
+          "1,2": 101,
+          "2,1": 101,
+          "3,0": 1
+        }
+      },
+      "n3_d6": {
+        "betti": [
+          1,
+          0,
+          1,
+          520,
+          1,
+          0,
+          1
+        ],
+        "degree": 6,
+        "dimension": 3,
+        "euler": -516,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            255,
+            0
+          ],
+          [
+            0,
+            255,
+            1,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,3": 5,
+          "1,2": 255,
+          "2,1": 255,
+          "3,0": 5
+        }
+      },
+      "n4_d3": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          23,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 3,
+        "dimension": 4,
+        "euler": 27,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,4": 0,
+          "1,3": 1,
+          "2,2": 20,
+          "3,1": 1,
+          "4,0": 0
+        }
+      },
+      "n4_d4": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          184,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 4,
+        "dimension": 4,
+        "euler": 188,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            21,
+            0
+          ],
+          [
+            0,
+            0,
+            142,
+            0,
+            0
+          ],
+          [
+            0,
+            21,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,4": 0,
+          "1,3": 21,
+          "2,2": 141,
+          "3,1": 21,
+          "4,0": 0
+        }
+      },
+      "n4_d5": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          821,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 5,
+        "dimension": 4,
+        "euler": 825,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            120,
+            0
+          ],
+          [
+            0,
+            0,
+            581,
+            0,
+            0
+          ],
+          [
+            0,
+            120,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,4": 0,
+          "1,3": 120,
+          "2,2": 580,
+          "3,1": 120,
+          "4,0": 0
+        }
+      },
+      "n4_d6": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          2606,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 6,
+        "dimension": 4,
+        "euler": 2610,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            426,
+            0
+          ],
+          [
+            0,
+            0,
+            1752,
+            0,
+            0
+          ],
+          [
+            0,
+            426,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,4": 1,
+          "1,3": 426,
+          "2,2": 1751,
+          "3,1": 426,
+          "4,0": 1
+        }
+      },
+      "n5_d3": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          42,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 3,
+        "dimension": 5,
+        "euler": -36,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,5": 0,
+          "1,4": 0,
+          "2,3": 21,
+          "3,2": 21,
+          "4,1": 0,
+          "5,0": 0
+        }
+      },
+      "n6_d3": {
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          87,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "degree": 3,
+        "dimension": 6,
+        "euler": 93,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            71,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "primitive_middle": {
+          "0,6": 0,
+          "1,5": 0,
+          "2,4": 8,
+          "3,3": 70,
+          "4,2": 8,
+          "5,1": 0,
+          "6,0": 0
+        }
+      }
+    },
+    "k3_lattice": {
+      "betti": [
+        1,
+        0,
+        22,
+        0,
+        1
+      ],
+      "determinant": -1,
+      "euler": 24,
+      "even": true,
+      "hodge_diamond_rows_p": [
+        [
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          20,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "rank": 22,
+      "signature": [
+        3,
+        19,
+        0
+      ]
+    },
+    "kollar_integral_illustration": {
+      "count": 10,
+      "entries": [
+        {
+          "degree_d": 125,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 250,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 343,
+          "primes_p": [
+            7
+          ]
+        },
+        {
+          "degree_d": 375,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 500,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 625,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 686,
+          "primes_p": [
+            7
+          ]
+        },
+        {
+          "degree_d": 750,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 875,
+          "primes_p": [
+            5
+          ]
+        },
+        {
+          "degree_d": 1000,
+          "primes_p": [
+            5
+          ]
+        }
+      ],
+      "note": "Degrees where p^3 divides d for prime p coprime to 6. Quoted theorem form: very general hypersurface threefold of such degree has every curve degree divisible by p, so the degree 1 Hodge class h^2/d is not an integral cycle class. Illustration only, theorem not reproved here.",
+      "range_d": [
+        2,
+        1000
+      ]
+    },
+    "lefschetz_11_surfaces": {
+      "P1xP1": {
+        "determinant": -1,
+        "generators": "fibre classes f1, f2",
+        "h11": 2,
+        "intersection": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "ns_rank": 2,
+        "signature": [
+          1,
+          1,
+          0
+        ]
+      },
+      "blowup_P2_r0": {
+        "determinant": 1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 1,
+        "ns_rank": 1,
+        "signature": [
+          1,
+          0,
+          0
+        ]
+      },
+      "blowup_P2_r1": {
+        "determinant": -1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 2,
+        "ns_rank": 2,
+        "signature": [
+          1,
+          1,
+          0
+        ]
+      },
+      "blowup_P2_r2": {
+        "determinant": 1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 3,
+        "ns_rank": 3,
+        "signature": [
+          1,
+          2,
+          0
+        ]
+      },
+      "blowup_P2_r3": {
+        "determinant": -1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 4,
+        "ns_rank": 4,
+        "signature": [
+          1,
+          3,
+          0
+        ]
+      },
+      "blowup_P2_r4": {
+        "determinant": 1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 5,
+        "ns_rank": 5,
+        "signature": [
+          1,
+          4,
+          0
+        ]
+      },
+      "blowup_P2_r5": {
+        "determinant": -1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 6,
+        "ns_rank": 6,
+        "signature": [
+          1,
+          5,
+          0
+        ]
+      },
+      "blowup_P2_r6": {
+        "determinant": 1,
+        "generators": "pullback of line, exceptional curves E_i",
+        "h11": 7,
+        "ns_rank": 7,
+        "signature": [
+          1,
+          6,
+          0
+        ]
+      }
+    },
+    "product_of_elliptic_curves": {
+      "1": {
+        "betti": [
+          1,
+          2,
+          1
+        ],
+        "euler": 0,
+        "h11": 1,
+        "h_pp": [
+          1,
+          1
+        ],
+        "hodge": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "2": {
+        "betti": [
+          1,
+          4,
+          6,
+          4,
+          1
+        ],
+        "euler": 0,
+        "h11": 4,
+        "h_pp": [
+          1,
+          4,
+          1
+        ],
+        "hodge": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      },
+      "3": {
+        "betti": [
+          1,
+          6,
+          15,
+          20,
+          15,
+          6,
+          1
+        ],
+        "euler": 0,
+        "h11": 9,
+        "h_pp": [
+          1,
+          9,
+          9,
+          1
+        ],
+        "hodge": [
+          [
+            1,
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            9,
+            9,
+            3
+          ],
+          [
+            3,
+            9,
+            9,
+            3
+          ],
+          [
+            1,
+            3,
+            3,
+            1
+          ]
+        ]
+      },
+      "4": {
+        "betti": [
+          1,
+          8,
+          28,
+          56,
+          70,
+          56,
+          28,
+          8,
+          1
+        ],
+        "euler": 0,
+        "h11": 16,
+        "h_pp": [
+          1,
+          16,
+          36,
+          16,
+          1
+        ],
+        "hodge": [
+          [
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          [
+            4,
+            16,
+            24,
+            16,
+            4
+          ],
+          [
+            6,
+            24,
+            36,
+            24,
+            6
+          ],
+          [
+            4,
+            16,
+            24,
+            16,
+            4
+          ],
+          [
+            1,
+            4,
+            6,
+            4,
+            1
+          ]
+        ]
+      },
+      "5": {
+        "betti": [
+          1,
+          10,
+          45,
+          120,
+          210,
+          252,
+          210,
+          120,
+          45,
+          10,
+          1
+        ],
+        "euler": 0,
+        "h11": 25,
+        "h_pp": [
+          1,
+          25,
+          100,
+          100,
+          25,
+          1
+        ],
+        "hodge": [
+          [
+            1,
+            5,
+            10,
+            10,
+            5,
+            1
+          ],
+          [
+            5,
+            25,
+            50,
+            50,
+            25,
+            5
+          ],
+          [
+            10,
+            50,
+            100,
+            100,
+            50,
+            10
+          ],
+          [
+            10,
+            50,
+            100,
+            100,
+            50,
+            10
+          ],
+          [
+            5,
+            25,
+            50,
+            50,
+            25,
+            5
+          ],
+          [
+            1,
+            5,
+            10,
+            10,
+            5,
+            1
+          ]
+        ]
+      }
+    },
+    "projective_space": {
+      "0": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1
+        ],
+        "euler": 1,
+        "hodge": [
+          [
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "1": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "euler": 2,
+        "hodge": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "2": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "euler": 3,
+        "hodge": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "3": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "euler": 4,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "4": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "euler": 5,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "5": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "euler": 6,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      },
+      "6": {
+        "algebraic_generator": "h^p, h hyperplane class",
+        "betti": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "euler": 7,
+        "hodge": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "hodge_class_dim_each_p": 1
+      }
+    }
+  },
+  "headline": {
+    "checks_passed": 99,
+    "cubic_fourfold": {
+      "euler": 27,
+      "h22": 21,
+      "h31": 1,
+      "plane_lattice_det": 8
+    },
+    "fermat_cases": 15,
+    "k3": {
+      "det": -1,
+      "euler": 24,
+      "rank": 22,
+      "signature": [
+        3,
+        19
+      ]
+    },
+    "kollar_degrees_up_to_1000": 10,
+    "quintic_threefold_h21": 101
+  }
+}
