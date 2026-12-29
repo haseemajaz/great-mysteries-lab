@@ -1,0 +1,50 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "spend_usd": 0,
+  "domain_counts_commonworld": {
+    "Formal": 2708,
+    "Physical": 1787,
+    "Social": 851,
+    "Health": 759,
+    "Life": 442,
+    "Arts & Humanities": 134
+  },
+  "domain_sum": 6681,
+  "domain_shares_pct": {
+    "Formal": 40.53,
+    "Physical": 26.75,
+    "Social": 12.74,
+    "Health": 11.36,
+    "Life": 6.62,
+    "Arts & Humanities": 2.01
+  },
+  "source_counts_commonworld": {
+    "OpenAlex": 5174,
+    "Wikipedia unsolved lists": 1048,
+    "arXiv": 433,
+    "curated flagships": 23
+  },
+  "source_sum": 6678,
+  "source_sum_minus_domain_sum": -3,
+  "quoted_counts": {
+    "homepage_open_problems_snippet": 6234,
+    "explore_all_problems": 6681,
+    "readme_claim_min": 6680,
+    "problems_page_catalog_entries": 2235,
+    "dead_ends_mapped": 95,
+    "machine_checked_total_snippet": 130,
+    "research_subfields_snippet": 296,
+    "scinet_subfields_total": 318,
+    "scinet_subfields_mapped_readme": 287
+  },
+  "explore_minus_homepage_open": 447,
+  "explore_minus_problems_page_catalog": 4446,
+  "subfield_coverage_pct_readme": 90.25,
+  "checks": {
+    "domain_sum_equals_6681": true,
+    "source_sum_equals_domain_sum": false,
+    "six_domains": true
+  }
+}
