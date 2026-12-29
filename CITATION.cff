@@ -14,8 +14,8 @@ authors:
   - family-names: "Ajaz"
     given-names: "Muhammad Haseem"
     affiliation: "Tetra Technology, Wah Cantonment, Pakistan"
-version: "0.1.0"
-date-released: "2026-12-27"
+version: "0.2.0"
+date-released: "2026-12-29"
 repository-code: "https://github.com/haseemajaz/great-mysteries-lab"
 keywords:
   - open problems
@@ -29,6 +29,5 @@ keywords:
   - computer science
   - astronomy
   - earth science
-# Licence deliberately omitted: licence choice is unresolved and no
-# licence is granted by this file. Add a licence field and a LICENSE
-# file only after Haseem decides.
+# No licence, all rights reserved, decided by Haseem 29 Dec 2026.
+# No licence is granted by this file.
