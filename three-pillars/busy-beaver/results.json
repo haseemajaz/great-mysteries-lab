@@ -1,0 +1,204 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "convention": "Z halting transition writes, moves, counts as a step; blank all-0 tape; start state A",
+  "champions": {
+    "1": {
+      "code": "1RZ1RZ",
+      "expected_steps": 1,
+      "expected_ones": 1,
+      "simulator_B_bytearray": {
+        "halted": true,
+        "steps": 1,
+        "ones": 1,
+        "head": 1,
+        "span": [
+          0,
+          1
+        ]
+      },
+      "seconds_B": 0.001,
+      "match_B": true,
+      "simulator_A_dict": {
+        "halted": true,
+        "steps": 1,
+        "ones": 1,
+        "head": 1,
+        "span": [
+          0,
+          1
+        ]
+      },
+      "match_A": true,
+      "A_equals_B": true
+    },
+    "2": {
+      "code": "1RB1LB_1LA1RZ",
+      "expected_steps": 6,
+      "expected_ones": 4,
+      "simulator_B_bytearray": {
+        "halted": true,
+        "steps": 6,
+        "ones": 4,
+        "head": 0,
+        "span": [
+          -2,
+          1
+        ]
+      },
+      "seconds_B": 0.001,
+      "match_B": true,
+      "simulator_A_dict": {
+        "halted": true,
+        "steps": 6,
+        "ones": 4,
+        "head": 0,
+        "span": [
+          -2,
+          1
+        ]
+      },
+      "match_A": true,
+      "A_equals_B": true
+    },
+    "3": {
+      "code": "1RB1RZ_1LB0RC_1LC1LA",
+      "expected_steps": 21,
+      "expected_ones": 5,
+      "simulator_B_bytearray": {
+        "halted": true,
+        "steps": 21,
+        "ones": 5,
+        "head": 1,
+        "span": [
+          -1,
+          3
+        ]
+      },
+      "seconds_B": 0.001,
+      "match_B": true,
+      "simulator_A_dict": {
+        "halted": true,
+        "steps": 21,
+        "ones": 5,
+        "head": 1,
+        "span": [
+          -1,
+          3
+        ]
+      },
+      "match_A": true,
+      "A_equals_B": true
+    },
+    "4": {
+      "code": "1RB1LB_1LA0LC_1RZ1LD_1RD0RA",
+      "expected_steps": 107,
+      "expected_ones": 13,
+      "simulator_B_bytearray": {
+        "halted": true,
+        "steps": 107,
+        "ones": 13,
+        "head": -9,
+        "span": [
+          -10,
+          3
+        ]
+      },
+      "seconds_B": 0.001,
+      "match_B": true,
+      "simulator_A_dict": {
+        "halted": true,
+        "steps": 107,
+        "ones": 13,
+        "head": -9,
+        "span": [
+          -10,
+          3
+        ]
+      },
+      "match_A": true,
+      "A_equals_B": true
+    },
+    "5": {
+      "code": "1RB1LC_1RC1RB_1RD0LE_1LA1LD_1RZ0LA",
+      "expected_steps": 47176870,
+      "expected_ones": 4098,
+      "simulator_B_bytearray": {
+        "halted": true,
+        "steps": 47176870,
+        "ones": 4098,
+        "head": -12242,
+        "span": [
+          -12243,
+          45
+        ]
+      },
+      "seconds_B": 30.405,
+      "match_B": true
+    }
+  },
+  "cross_checks": {
+    "sigma3_machine": {
+      "code": "1RB1RZ_0RC1RB_1LC1LA",
+      "expected_steps": 14,
+      "expected_ones": 6,
+      "A": {
+        "halted": true,
+        "steps": 14,
+        "ones": 6,
+        "head": 2,
+        "span": [
+          -1,
+          4
+        ]
+      },
+      "B": {
+        "halted": true,
+        "steps": 14,
+        "ones": 6,
+        "head": 2,
+        "span": [
+          -1,
+          4
+        ]
+      },
+      "match": true
+    },
+    "exhaustive_n1_cap200": {
+      "n": 1,
+      "total_machines": 64,
+      "halted_within_cap": 32,
+      "cap": 200,
+      "max_steps_among_halted_within_cap": 1,
+      "max_ones_among_halted_within_cap": 1,
+      "note": "Consistency check only. Machines not halting within cap are not proved non-halting here."
+    },
+    "exhaustive_n2_cap200": {
+      "n": 2,
+      "total_machines": 20736,
+      "halted_within_cap": 9784,
+      "cap": 200,
+      "max_steps_among_halted_within_cap": 6,
+      "max_ones_among_halted_within_cap": 4,
+      "note": "Consistency check only. Machines not halting within cap are not proved non-halting here."
+    },
+    "antihydra_capped_1e6": {
+      "code_original": "1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_---0RA",
+      "code_run": "1RB1RA_0LC1LE_1LD1LC_1LA0LB_1LF1RE_1RZ0RA",
+      "result": {
+        "halted": false,
+        "steps": 1000000,
+        "ones": 1381,
+        "head": 604,
+        "span": [
+          -28,
+          1355
+        ]
+      },
+      "note": "Capped run only. No halting or non-halting claim. Z substitution only matters if that transition is reached."
+    }
+  },
+  "all_champions_match": true
+}

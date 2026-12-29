@@ -1,0 +1,396 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "part1_r33": {
+    "counterexamples": {
+      "3": {
+        "red_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "blue_edges": [
+          [
+            0,
+            2
+          ]
+        ],
+        "triangles_checked": 1,
+        "mono_triangles": 0
+      },
+      "4": {
+        "red_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "blue_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "triangles_checked": 4,
+        "mono_triangles": 0
+      },
+      "5": {
+        "red_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "blue_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "triangles_checked": 10,
+        "mono_triangles": 0
+      }
+    },
+    "exhaustive_small_n": {
+      "3": {
+        "edges": 3,
+        "colorings_checked": 8,
+        "colorings_with_no_mono_triangle": 6
+      },
+      "4": {
+        "edges": 6,
+        "colorings_checked": 64,
+        "colorings_with_no_mono_triangle": 18
+      },
+      "5": {
+        "edges": 10,
+        "colorings_checked": 1024,
+        "colorings_with_no_mono_triangle": 12
+      }
+    },
+    "n6_method_a_bitmask": {
+      "colorings_checked": 32768,
+      "colorings_with_no_mono_triangle": 0,
+      "mono_triangle_count_histogram": {
+        "2": 1760,
+        "3": 5760,
+        "4": 7500,
+        "5": 6264,
+        "6": 5040,
+        "7": 3360,
+        "8": 1530,
+        "9": 720,
+        "10": 432,
+        "11": 160,
+        "12": 90,
+        "13": 120,
+        "16": 30,
+        "20": 2
+      },
+      "min_mono_triangles": 2,
+      "total_mono_triangle_incidences": 163840
+    },
+    "n6_method_b_product_and_sets": {
+      "colorings_checked": 32768,
+      "colorings_with_no_mono_triangle": 0,
+      "mono_triangle_count_histogram": {
+        "2": 1760,
+        "3": 5760,
+        "4": 7500,
+        "5": 6264,
+        "6": 5040,
+        "7": 3360,
+        "8": 1530,
+        "9": 720,
+        "10": 432,
+        "11": 160,
+        "12": 90,
+        "13": 120,
+        "16": 30,
+        "20": 2
+      },
+      "min_mono_triangles": 2,
+      "total_mono_triangle_incidences": 163840
+    },
+    "methods_agree": true,
+    "conclusion": "R(3,3) = 6: a coloring of K5 with no monochromatic triangle exists, and every one of the 32768 colorings of K6 has a monochromatic triangle.",
+    "seconds": 0.859
+  },
+  "part2_r44_lower_bound": {
+    "construction": "Paley coloring on Z/17: edge (i, j) is red when (j - i) mod 17 is a nonzero quadratic residue mod 17, blue otherwise.",
+    "quadratic_residues_mod_17": [
+      1,
+      2,
+      4,
+      8,
+      9,
+      13,
+      15,
+      16
+    ],
+    "vertices": 17,
+    "red_degree_each_vertex": 8,
+    "blue_degree_each_vertex": 8,
+    "red_adjacency_rows": [
+      "01101000110001011",
+      "10110100011000101",
+      "11011010001100010",
+      "01101101000110001",
+      "10110110100011000",
+      "01011011010001100",
+      "00101101101000110",
+      "00010110110100011",
+      "10001011011010001",
+      "11000101101101000",
+      "01100010110110100",
+      "00110001011011010",
+      "00011000101101101",
+      "10001100010110110",
+      "01000110001011011",
+      "10100011000101101",
+      "11010001100010110"
+    ],
+    "quadruples_checked": 2380,
+    "mono_red_k4": 0,
+    "mono_blue_k4": 0,
+    "mono_k4_total_bruteforce": 0,
+    "mono_k4_total_bitmask_recount": 0,
+    "conclusion": "R(4,4) > 17, proved here by the exhibited coloring.",
+    "literature_value_not_proved_here": "R(4,4) = 18 is the known value from the literature (Greenwood and Gleason, 1955). It is cited, not proved here.",
+    "seconds": 0.001
+  },
+  "part3_sat_counts": {
+    "encoding": "One Boolean variable x_uv per edge, true means red, false means blue. For each k-subset S, two clauses: the disjunction of the negated x_uv over edges inside S (not all red), and the disjunction of the x_uv over edges inside S (not all blue). A satisfying assignment is exactly a 2-coloring of K_n with no monochromatic K_k, so unsatisfiability at n is exactly R(k,k) <= n.",
+    "r44_n18": {
+      "n": 18,
+      "k": 4,
+      "variables": 153,
+      "variables_formula": "C(n,2)",
+      "clauses": 6120,
+      "clauses_formula": "2*C(n,k)",
+      "clause_length": 6,
+      "clause_length_formula": "C(k,2)",
+      "total_literals": 36720
+    },
+    "r55_n43_to_48": [
+      {
+        "n": 43,
+        "k": 5,
+        "variables": 903,
+        "variables_formula": "C(n,2)",
+        "clauses": 1925196,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 19251960
+      },
+      {
+        "n": 44,
+        "k": 5,
+        "variables": 946,
+        "variables_formula": "C(n,2)",
+        "clauses": 2172016,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 21720160
+      },
+      {
+        "n": 45,
+        "k": 5,
+        "variables": 990,
+        "variables_formula": "C(n,2)",
+        "clauses": 2443518,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 24435180
+      },
+      {
+        "n": 46,
+        "k": 5,
+        "variables": 1035,
+        "variables_formula": "C(n,2)",
+        "clauses": 2741508,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 27415080
+      },
+      {
+        "n": 47,
+        "k": 5,
+        "variables": 1081,
+        "variables_formula": "C(n,2)",
+        "clauses": 3067878,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 30678780
+      },
+      {
+        "n": 48,
+        "k": 5,
+        "variables": 1128,
+        "variables_formula": "C(n,2)",
+        "clauses": 3424608,
+        "clauses_formula": "2*C(n,k)",
+        "clause_length": 10,
+        "clause_length_formula": "C(k,2)",
+        "total_literals": 34246080
+      }
+    ],
+    "symmetry_pruning_notes": [
+      "Color swap: fixing x_01 to true (red) halves the search space and loses no solutions, because swapping red and blue maps solutions to solutions. This is one unit clause, or an assumption passed to the solver, and is not included in the base counts above.",
+      "Vertex permutation: relabeling vertices maps solutions to solutions, an n! symmetry group. Lex-leader constraints, for example requiring the adjacency rows to be in nondecreasing lexicographic order, or requiring red degrees to be nondecreasing in vertex order, keep at least one representative of each isomorphism class. These add clauses and often auxiliary variables, so pruned counts differ from the base counts and depend on the exact scheme.",
+      "Fixing the neighborhood of vertex 0: up to permutation, only the red degree d of vertex 0 matters for its incident edges, so a search can fix the first d neighbors red and the rest blue and split into cases over feasible d, then apply the same idea recursively inside the red and blue neighborhoods. Cube-and-conquer splitting uses such case splits to divide one instance into many independent subproblems.",
+      "Degree bounds from smaller Ramsey numbers also prune: in a coloring with no monochromatic K_k, the red neighborhood of any vertex contains no red K_{k-1} and no blue K_k, so its size is below R(k-1,k), and likewise for the blue neighborhood. Encoding those bounds as cardinality constraints adds clauses beyond the base encoding.",
+      "None of this was run here. This part counts the base encoding only and claims no SAT solving result."
+    ]
+  },
+  "part4_heuristic_r55": {
+    "42": {
+      "n": 42,
+      "method": "simulated annealing, single edge flips, exact delta from triangle counts in common neighborhoods",
+      "temperature_schedule": "geometric from 3.0 to 0.05",
+      "iterations_per_restart": 200000,
+      "restarts": 3,
+      "total_proposals": 600000,
+      "runs": [
+        {
+          "seed": 20265429,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1796,
+          "best_mono_k5": 142,
+          "final_mono_k5": 142,
+          "accepted_flips": 12079
+        },
+        {
+          "seed": 20265430,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1754,
+          "best_mono_k5": 165,
+          "final_mono_k5": 165,
+          "accepted_flips": 11812
+        },
+        {
+          "seed": 20265431,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1616,
+          "best_mono_k5": 154,
+          "final_mono_k5": 154,
+          "accepted_flips": 12024
+        }
+      ],
+      "best_mono_k5": 142,
+      "recount_bitmask": 142,
+      "recount_bruteforce": {
+        "subsets_checked": 850668,
+        "mono_red": 61,
+        "mono_blue": 81,
+        "mono_total": 142
+      },
+      "best_coloring_file": "best_coloring_n42.json",
+      "lower_bound_claim": "none, best count is above zero, so this search proves no lower bound"
+    },
+    "43": {
+      "n": 43,
+      "method": "simulated annealing, single edge flips, exact delta from triangle counts in common neighborhoods",
+      "temperature_schedule": "geometric from 3.0 to 0.05",
+      "iterations_per_restart": 200000,
+      "restarts": 3,
+      "total_proposals": 600000,
+      "runs": [
+        {
+          "seed": 20265529,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1890,
+          "best_mono_k5": 175,
+          "final_mono_k5": 175,
+          "accepted_flips": 10977
+        },
+        {
+          "seed": 20265530,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1275,
+          "best_mono_k5": 170,
+          "final_mono_k5": 170,
+          "accepted_flips": 10649
+        },
+        {
+          "seed": 20265531,
+          "iterations_requested": 200000,
+          "start_mono_k5": 1794,
+          "best_mono_k5": 178,
+          "final_mono_k5": 178,
+          "accepted_flips": 10734
+        }
+      ],
+      "best_mono_k5": 170,
+      "recount_bitmask": 170,
+      "recount_bruteforce": {
+        "subsets_checked": 962598,
+        "mono_red": 84,
+        "mono_blue": 86,
+        "mono_total": 170
+      },
+      "best_coloring_file": "best_coloring_n43.json",
+      "lower_bound_claim": "none, best count is above zero, so this search proves no lower bound"
+    },
+    "seconds": 28.095
+  }
+}

@@ -1,0 +1,6 @@
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+$ lake --version
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+$ elan --version
+elan 4.5.0 (36ddaff58 2026-11-30)

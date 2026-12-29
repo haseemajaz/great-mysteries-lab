@@ -1,0 +1,227 @@
+{
+  "model": "Haar bipartition D=65536 plus island min toy, extended from mind-bending/page_curve_demo.py",
+  "units": "nats",
+  "rows": [
+    {
+      "d_rad": 1,
+      "d_bh": 65536,
+      "trials": 60,
+      "mean_entropy_nats": 6.661338147750405e-16,
+      "sd": 1.0420911401799421e-14,
+      "page_formula_nats": 0.0,
+      "island_min_nats": 0.0,
+      "abs_diff_page": 6.661338147750405e-16
+    },
+    {
+      "d_rad": 2,
+      "d_bh": 32768,
+      "trials": 60,
+      "mean_entropy_nats": 0.6931223615845956,
+      "sd": 1.7126199993559906e-05,
+      "page_formula_nats": 0.6931242924345592,
+      "island_min_nats": 0.6931471805599453,
+      "abs_diff_page": 1.930849963582837e-06
+    },
+    {
+      "d_rad": 4,
+      "d_bh": 16384,
+      "trials": 60,
+      "mean_entropy_nats": 1.3861838387950947,
+      "sd": 4.154375693500911e-05,
+      "page_formula_nats": 1.3861799204929601,
+      "island_min_nats": 1.3862943611198906,
+      "abs_diff_page": 3.91830213453126e-06
+    },
+    {
+      "d_rad": 8,
+      "d_bh": 8192,
+      "trials": 60,
+      "mean_entropy_nats": 2.078962873713731,
+      "sd": 7.468235317073151e-05,
+      "page_formula_nats": 2.078960891046728,
+      "island_min_nats": 2.0794415416798357,
+      "abs_diff_page": 1.9826670030198557e-06
+    },
+    {
+      "d_rad": 16,
+      "d_bh": 4096,
+      "trials": 60,
+      "mean_entropy_nats": 2.770650452632304,
+      "sd": 0.00015447355343120066,
+      "page_formula_nats": 2.7706432315819636,
+      "island_min_nats": 2.772588722239781,
+      "abs_diff_page": 7.2210503403447035e-06
+    },
+    {
+      "d_rad": 32,
+      "d_bh": 2048,
+      "trials": 60,
+      "mean_entropy_nats": 3.4579572078759875,
+      "sd": 0.00031894696281377117,
+      "page_formula_nats": 3.4579310520430697,
+      "island_min_nats": 3.4657359027997265,
+      "abs_diff_page": 2.6155832917762467e-05
+    },
+    {
+      "d_rad": 64,
+      "d_bh": 1024,
+      "trials": 60,
+      "mean_entropy_nats": 4.12763881736132,
+      "sd": 0.000717270432053669,
+      "page_formula_nats": 4.127640792207653,
+      "island_min_nats": 4.1588830833596715,
+      "abs_diff_page": 1.9748463326862975e-06
+    },
+    {
+      "d_rad": 128,
+      "d_bh": 512,
+      "trials": 30,
+      "mean_entropy_nats": 4.727370049556799,
+      "sd": 0.0012089159829128694,
+      "page_formula_nats": 4.727038211186064,
+      "island_min_nats": 4.852030263919617,
+      "abs_diff_page": 0.0003318383707355821
+    },
+    {
+      "d_rad": 256,
+      "d_bh": 256,
+      "trials": 30,
+      "mean_entropy_nats": 5.045104605252814,
+      "sd": 0.0014862961430916841,
+      "page_formula_nats": 5.045186345418506,
+      "island_min_nats": 5.545177444479562,
+      "abs_diff_page": 8.174016569206799e-05
+    },
+    {
+      "d_rad": 512,
+      "d_bh": 128,
+      "trials": 30,
+      "mean_entropy_nats": 4.726907867339304,
+      "sd": 0.0015439109057652847,
+      "page_formula_nats": 4.727038211186064,
+      "island_min_nats": 4.852030263919617,
+      "abs_diff_page": 0.00013034384675947308
+    },
+    {
+      "d_rad": 1024,
+      "d_bh": 64,
+      "trials": 60,
+      "mean_entropy_nats": 4.127500692645464,
+      "sd": 0.0007425126320185581,
+      "page_formula_nats": 4.127640792207653,
+      "island_min_nats": 4.1588830833596715,
+      "abs_diff_page": 0.00014009956218874464
+    },
+    {
+      "d_rad": 2048,
+      "d_bh": 32,
+      "trials": 60,
+      "mean_entropy_nats": 3.457854379285115,
+      "sd": 0.00034887967863877486,
+      "page_formula_nats": 3.4579310520430697,
+      "island_min_nats": 3.4657359027997265,
+      "abs_diff_page": 7.667275795464334e-05
+    },
+    {
+      "d_rad": 4096,
+      "d_bh": 16,
+      "trials": 60,
+      "mean_entropy_nats": 2.7706448047984176,
+      "sd": 0.00015716638691122689,
+      "page_formula_nats": 2.7706432315819636,
+      "island_min_nats": 2.772588722239781,
+      "abs_diff_page": 1.5732164539983273e-06
+    },
+    {
+      "d_rad": 8192,
+      "d_bh": 8,
+      "trials": 60,
+      "mean_entropy_nats": 2.078952570281121,
+      "sd": 9.325744558824147e-05,
+      "page_formula_nats": 2.078960891046728,
+      "island_min_nats": 2.0794415416798357,
+      "abs_diff_page": 8.320765606750768e-06
+    },
+    {
+      "d_rad": 16384,
+      "d_bh": 4,
+      "trials": 60,
+      "mean_entropy_nats": 1.3861687742881086,
+      "sd": 4.986991001884226e-05,
+      "page_formula_nats": 1.3861799204929601,
+      "island_min_nats": 1.3862943611198906,
+      "abs_diff_page": 1.1146204851542052e-05
+    },
+    {
+      "d_rad": 32768,
+      "d_bh": 2,
+      "trials": 60,
+      "mean_entropy_nats": 0.6931249728536778,
+      "sd": 1.7436801202314e-05,
+      "page_formula_nats": 0.6931242924345592,
+      "island_min_nats": 0.6931471805599453,
+      "abs_diff_page": 6.804191186038366e-07
+    },
+    {
+      "d_rad": 65536,
+      "d_bh": 1,
+      "trials": 60,
+      "mean_entropy_nats": 5.736152293896054e-16,
+      "sd": 1.094228167481458e-14,
+      "page_formula_nats": 0.0,
+      "island_min_nats": 0.0,
+      "abs_diff_page": 5.736152293896054e-16
+    }
+  ],
+  "peak_deficits": {
+    "4": 0.4638987012242306,
+    "16": 0.497722752651494,
+    "64": 0.49985759009911757,
+    "256": 0.4999910990610559,
+    "1024": 0.4999994436900659
+  },
+  "island_toy": [
+    {
+      "S0_nats": 100.0,
+      "alpha": 1.0,
+      "page_time_fraction_numeric": 0.6464466094067263,
+      "page_time_fraction_analytic": 0.6464466094067263,
+      "abs_diff": 0.0,
+      "s_bh_at_page_nats": 50.0,
+      "s_bh_fraction_at_page": 0.5,
+      "peak_entropy_nats": 50.0,
+      "peak_entropy_grid_nats": 49.957902121242206,
+      "endpoint_start_nats": 0.0,
+      "endpoint_end_nats": 0.0,
+      "naive_hawking_final_nats": 99.99999900001475
+    },
+    {
+      "S0_nats": 100.0,
+      "alpha": 1.3333333333333333,
+      "page_time_fraction_numeric": 0.568040602275169,
+      "page_time_fraction_analytic": 0.568040602275169,
+      "abs_diff": 0.0,
+      "s_bh_at_page_nats": 57.14285714285714,
+      "s_bh_fraction_at_page": 0.5714285714285714,
+      "peak_entropy_nats": 57.14285714285714,
+      "peak_entropy_grid_nats": 57.13808283885976,
+      "endpoint_start_nats": 0.0,
+      "endpoint_end_nats": 0.0,
+      "naive_hawking_final_nats": 133.33333200001965
+    }
+  ],
+  "checks": {
+    "peak_at_equal_split_256_256": true,
+    "entropy_rises_then_falls": true,
+    "endpoints_zero": true,
+    "max_abs_diff_vs_page_formula": 0.0003318383707355821,
+    "all_within_3se_or_0p02_of_page": true,
+    "symmetry_max_diff": 0.00046218221749505517,
+    "second_impl_entropy_recount_max_diff": 1.0658141036401519e-14,
+    "second_impl_page_formula_max_diff": 8.881784197001252e-16,
+    "peak_deficit_approaches_half_nat": true,
+    "island_page_time_matches_analytic": true,
+    "island_endpoints_zero": true
+  },
+  "claim": "reproduction toy only, no black hole claim, solved 0, claims 0, $0, AI declared"
+}

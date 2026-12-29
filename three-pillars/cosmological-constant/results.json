@@ -1,0 +1,122 @@
+{
+  "lane": "Great Mysteries Lab three pillars: cosmological constant",
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "observed_reference": {
+    "E_obs_meV": 2.3,
+    "E_obs_eV": 0.0023,
+    "rho_obs_eV4": 2.7984099999999998e-11,
+    "rho_obs_GeV4": 2.79841e-47,
+    "definition": "rho_obs = (2.3 meV)^4 in natural units, rounded reference value"
+  },
+  "cutoffs": [
+    {
+      "name": "Planck mass",
+      "E_cut_eV": 1.22089e+28,
+      "E_cut_over_E_obs": 5.308217391304348e+30,
+      "rho_raw_eV4": 2.2218060560907166e+112,
+      "rho_zp_one_boson_eV4": 1.4069751214176609e+110,
+      "ratio_raw_to_observed": 7.939530147800773e+122,
+      "log10_ratio_raw": 122.89979480214308,
+      "ratio_zp_one_boson_to_observed": 5.027766200869996e+120,
+      "log10_ratio_zp_one_boson": 120.70137507409888
+    },
+    {
+      "name": "Reduced Planck mass",
+      "E_cut_eV": 2.435323e+27,
+      "E_cut_over_E_obs": 1.0588360869565218e+30,
+      "rho_raw_eV4": 3.5174366272928426e+109,
+      "rho_zp_one_boson_eV4": 2.227442765401396e+107,
+      "ratio_raw_to_observed": 1.2569411298890593e+120,
+      "log10_ratio_raw": 120.09931493754033,
+      "ratio_zp_one_boson_to_observed": 7.959672690568558e+117,
+      "log10_ratio_zp_one_boson": 117.90089520949614
+    },
+    {
+      "name": "TeV scale (1 TeV)",
+      "E_cut_eV": 1000000000000.0,
+      "E_cut_over_E_obs": 434782608695652.2,
+      "rho_raw_eV4": 1e+48,
+      "rho_zp_one_boson_eV4": 6.332573977646112e+45,
+      "ratio_raw_to_observed": 3.573457784956458e+58,
+      "log10_ratio_raw": 58.55308865592963,
+      "ratio_zp_one_boson_to_observed": 2.2629185779232178e+56,
+      "log10_ratio_zp_one_boson": 56.354668927885434
+    },
+    {
+      "name": "QCD scale (200 MeV)",
+      "E_cut_eV": 200000000.0,
+      "E_cut_over_E_obs": 86956521739.13043,
+      "rho_raw_eV4": 1.6e+33,
+      "rho_zp_one_boson_eV4": 1.0132118364233778e+31,
+      "ratio_raw_to_observed": 5.717532455930331e+43,
+      "log10_ratio_raw": 43.75720863858555,
+      "ratio_zp_one_boson_to_observed": 3.620669724677148e+41,
+      "log10_ratio_zp_one_boson": 41.55878891054136
+    },
+    {
+      "name": "QCD scale alt (300 MeV)",
+      "E_cut_eV": 300000000.0,
+      "E_cut_over_E_obs": 130434782608.69565,
+      "rho_raw_eV4": 8.1e+33,
+      "rho_zp_one_boson_eV4": 5.129384921893351e+31,
+      "ratio_raw_to_observed": 2.8945008058147303e+44,
+      "log10_ratio_raw": 44.46157367480828,
+      "ratio_zp_one_boson_to_observed": 1.832964048117806e+42,
+      "log10_ratio_zp_one_boson": 42.263153946764085
+    },
+    {
+      "name": "Electron mass",
+      "E_cut_eV": 510998.95,
+      "E_cut_over_E_obs": 222173456.52173913,
+      "rho_raw_eV4": 6.818361622483712e+22,
+      "rho_zp_one_boson_eV4": 4.3177779380721274e+20,
+      "ratio_raw_to_observed": 2.4365127420512757e+33,
+      "log10_ratio_raw": 33.38676868692112,
+      "ratio_zp_one_boson_to_observed": 1.542939718651708e+31,
+      "log10_ratio_zp_one_boson": 31.188348958876933
+    }
+  ],
+  "sensitivity": {
+    "d_log10_ratio_per_d_log10_cutoff": 4.0,
+    "factor_for_cutoff_times_2": 16.0,
+    "dex_for_cutoff_times_2": 1.2041199826559248,
+    "factor_for_cutoff_plus_10_percent": 1.4641000000000004,
+    "dex_for_cutoff_plus_10_percent": 0.16557074063290028,
+    "factor_for_cutoff_times_10": 10000.0,
+    "dex_for_cutoff_times_10": 4.0,
+    "note": "Ratio scales as E_cut^4, so log10 ratio moves 4 dex per decade in cutoff."
+  },
+  "unit_conversion_check": {
+    "route_a_natural_to_si": {
+      "rho_J_per_m3": 5.835288434455826e-10,
+      "rho_kg_per_m3_mass_equivalent": 6.492634003686307e-27,
+      "Lambda_per_m2": 1.2117836805675531e-52,
+      "round_trip_back_to_eV4": 2.798409999999999e-11,
+      "round_trip_relative_error": 3.4639394525304703e-16
+    },
+    "route_b_planck2018_cosmology": {
+      "H0_km_s_Mpc": 67.36,
+      "Omega_Lambda": 0.6847,
+      "H0_per_s": 2.1829889293697243e-18,
+      "rho_crit_kg_per_m3": 8.522730151087401e-27,
+      "rho_Lambda_kg_per_m3": 5.835513334449543e-27,
+      "rho_Lambda_J_per_m3": 5.244697829924281e-10,
+      "fourth_root_meV": 2.2394551644805496,
+      "Lambda_per_m2": 1.0891388337006832e-52
+    },
+    "comparison": {
+      "route_a_over_route_b_energy_density": 1.1126071746520565,
+      "note": "Route A uses rounded 2.3 meV. Route B gives about 2.24 meV, so Route A density is higher by the fourth power of 2.3/2.24. Agreement at this level confirms the unit conversion."
+    }
+  },
+  "headline": {
+    "planck_raw_log10_ratio": 122.89979480214308,
+    "reduced_planck_raw_log10_ratio": 120.09931493754033,
+    "tev_raw_log10_ratio": 58.55308865592963,
+    "qcd_200mev_raw_log10_ratio": 43.75720863858555,
+    "electron_raw_log10_ratio": 33.38676868692112
+  }
+}
