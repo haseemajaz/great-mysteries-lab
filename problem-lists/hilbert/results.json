@@ -1,0 +1,54 @@
+{
+  "problem": "Hilbert 8(b): Goldbach and twin primes, finite range only",
+  "limit": 20000,
+  "goldbach_even_n_checked": 9999,
+  "goldbach_failures_in_range": [],
+  "goldbach_total_unordered_representations": 1437831,
+  "goldbach_min_representations": 1,
+  "goldbach_min_representations_at_first_10": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "goldbach_max_representations": 571,
+  "goldbach_max_representations_at": [
+    18480
+  ],
+  "goldbach_first_witness_examples": {
+    "4": [
+      2,
+      2
+    ],
+    "100": [
+      3,
+      97
+    ],
+    "1000": [
+      3,
+      997
+    ],
+    "10000": [
+      59,
+      9941
+    ],
+    "20000": [
+      3,
+      19997
+    ]
+  },
+  "pi_limit": 2262,
+  "largest_prime_at_or_below_limit": 19997,
+  "twin_prime_pairs_with_upper_at_or_below_limit": 342,
+  "largest_twin_pair_in_range": [
+    19991,
+    19993
+  ],
+  "exact_checks": [
+    "sieve primality equals trial division for all n in [0, LIMIT]",
+    "every Goldbach first witness rechecked by trial division and p + q = n",
+    "every twin pair rechecked by trial division and q - p = 2"
+  ],
+  "claim_beyond_range": "none",
+  "cost_usd": 0
+}

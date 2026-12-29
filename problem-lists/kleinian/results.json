@@ -1,0 +1,69 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "identity": "tr([A,B]) = x^2+y^2+z^2-xyz-2, x=trA y=trB z=trAB, A,B in SL(2,C)",
+  "arithmetic": "exact Gaussian rationals (fractions.Fraction), no floats",
+  "seed": 20261229,
+  "trials": 200,
+  "failures": 0,
+  "all_equal": true,
+  "first_cases": [
+    {
+      "case": 0,
+      "trA": "37/9+-32/3i",
+      "trB": "11/3+5i",
+      "trAB": "1619/9+3139/9i",
+      "tr_commutator": "-26286247/243+25493230/243i",
+      "fricke_rhs": "-26286247/243+25493230/243i",
+      "equal": true
+    },
+    {
+      "case": 1,
+      "trA": "-609/4+-19/2i",
+      "trB": "5/6+-20/3i",
+      "trAB": "-3193/6+1250/3i",
+      "tr_commutator": "2706179/6+12571133/72i",
+      "fricke_rhs": "2706179/6+12571133/72i",
+      "equal": true
+    },
+    {
+      "case": 2,
+      "trA": "277/3+-179/3i",
+      "trB": "-52/9+46/3i",
+      "trAB": "7534/3+29320/27i",
+      "tr_commutator": "4436893138/729+442954462/729i",
+      "fricke_rhs": "4436893138/729+442954462/729i",
+      "equal": true
+    },
+    {
+      "case": 3,
+      "trA": "-83/6+5/2i",
+      "trB": "10+-80i",
+      "trAB": "4649/6+2087/6i",
+      "tr_commutator": "7372006/9+-3248516/9i",
+      "fricke_rhs": "7372006/9+-3248516/9i",
+      "equal": true
+    },
+    {
+      "case": 4,
+      "trA": "24+-57/2i",
+      "trB": "12+35/6i",
+      "trAB": "3355/12+-201/4i",
+      "tr_commutator": "-1984163/48+2398837/48i",
+      "fricke_rhs": "-1984163/48+2398837/48i",
+      "equal": true
+    }
+  ],
+  "punctured_torus_sanity": {
+    "A": "[[1,1],[0,1]]",
+    "B": "[[1,0],[2i,1]]",
+    "trA": "2",
+    "trB": "2",
+    "trAB": "2+2i",
+    "tr_commutator": "-2"
+  },
+  "falsifier": "Any exact case with det=1 and lhs != rhs would falsify the identity as coded, or reveal a coding error. None found in 200 trials; this verifies coding and identity on samples, it proves nothing new.",
+  "note": "Known classical identity (Fricke). This is a checkable dent only: a verified exact test harness for later Kleinian trace work, not a solution to any listed problem."
+}

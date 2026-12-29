@@ -1,0 +1,74 @@
+{
+  "task": "Exact verification of the announced July 2026 Jacobian counterexample (Smale problem 16)",
+  "label": "verification only, not discovery, not a lab claim",
+  "arithmetic": "exact integer polynomial arithmetic and exact rational evaluation, no floating point",
+  "map": {
+    "u": "1 + xy",
+    "f1": "u^3 z + y^2 u (4 + 3xy)",
+    "f2": "y + 3x u^2 z + 3x y^2 (4 + 3xy)",
+    "f3": "2x - 3x^2 y - x^3 z",
+    "component_degrees": [
+      7,
+      6,
+      4
+    ],
+    "component_term_counts": [
+      7,
+      6,
+      3
+    ]
+  },
+  "jacobian_determinant_polynomial": {
+    "terms": {
+      "(0, 0, 0)": -2
+    },
+    "is_constant_minus_2": true
+  },
+  "points": [
+    [
+      "0",
+      "0",
+      "-1/4"
+    ],
+    [
+      "1",
+      "-3/2",
+      "13/2"
+    ],
+    [
+      "-1",
+      "3/2",
+      "13/2"
+    ]
+  ],
+  "images": [
+    [
+      "-1/4",
+      "0",
+      "0"
+    ],
+    [
+      "-1/4",
+      "0",
+      "0"
+    ],
+    [
+      "-1/4",
+      "0",
+      "0"
+    ]
+  ],
+  "expected_common_image": [
+    "-1/4",
+    "0",
+    "0"
+  ],
+  "checks": {
+    "jacobian_determinant_is_constant_minus_2": true,
+    "three_points_are_pairwise_distinct": true,
+    "all_three_images_equal_expected": true,
+    "component_degrees_are_7_6_4": true
+  },
+  "all_checks_pass": true,
+  "scope_note": "This computation checks the two finite certificates for dimension 3 only. It says nothing about the open dimension 2 case. Extension to dimension above 3 by appending identity coordinates is a standard logical step recorded in the sources, not a separate computation here."
+}

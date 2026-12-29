@@ -1,0 +1,197 @@
+{
+  "lab": "Great Mysteries Lab",
+  "lane": "problem-lists/karp",
+  "date_checked": "2026-12-29",
+  "ai_declared": "Muse (Meta AI) used for search, code and drafting; Haseem Ajaz is author and director",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "posted_or_submitted": "nothing"
+  },
+  "note": "Finite verification of known reductions. This proves nothing about P vs NP; the general proof is the textbook argument sketched in the docstring.",
+  "checks": [
+    {
+      "reduction": "3-SAT to Clique (standard form; Karp 1972 edge was SAT to Clique)",
+      "construction": "one vertex per literal occurrence; edge iff different clauses and literals not complementary; target clique size = number of clauses",
+      "instance_universe": "formulas as sets of clauses, each clause 3 literals on 3 distinct variables; strata A (nvars=3, clauses 0..8, exhaustive over pool of 8), B (nvars=4, clauses 0..4 from pool of 32), C (nvars=5, clauses 0..3 from pool of 80), D (nvars=4, pool of 16 clauses supported on {0,1,2} or {1,2,3}, all subsets of size 8, 9, 10, giving many unsatisfiable instances)",
+      "strata": [
+        {
+          "nvars": 3,
+          "clause_pool_size": 8,
+          "max_clauses": 8,
+          "instances": 256,
+          "satisfiable": 255,
+          "unsatisfiable": 1,
+          "mismatches": 0,
+          "witness_failures": 0,
+          "by_clause_count": {
+            "0": {
+              "instances": 1,
+              "satisfiable": 1,
+              "unsatisfiable": 0
+            },
+            "1": {
+              "instances": 8,
+              "satisfiable": 8,
+              "unsatisfiable": 0
+            },
+            "2": {
+              "instances": 28,
+              "satisfiable": 28,
+              "unsatisfiable": 0
+            },
+            "3": {
+              "instances": 56,
+              "satisfiable": 56,
+              "unsatisfiable": 0
+            },
+            "4": {
+              "instances": 70,
+              "satisfiable": 70,
+              "unsatisfiable": 0
+            },
+            "5": {
+              "instances": 56,
+              "satisfiable": 56,
+              "unsatisfiable": 0
+            },
+            "6": {
+              "instances": 28,
+              "satisfiable": 28,
+              "unsatisfiable": 0
+            },
+            "7": {
+              "instances": 8,
+              "satisfiable": 8,
+              "unsatisfiable": 0
+            },
+            "8": {
+              "instances": 1,
+              "satisfiable": 0,
+              "unsatisfiable": 1
+            }
+          }
+        },
+        {
+          "nvars": 4,
+          "clause_pool_size": 32,
+          "max_clauses": 4,
+          "instances": 41449,
+          "satisfiable": 41449,
+          "unsatisfiable": 0,
+          "mismatches": 0,
+          "witness_failures": 0,
+          "by_clause_count": {
+            "0": {
+              "instances": 1,
+              "satisfiable": 1,
+              "unsatisfiable": 0
+            },
+            "1": {
+              "instances": 32,
+              "satisfiable": 32,
+              "unsatisfiable": 0
+            },
+            "2": {
+              "instances": 496,
+              "satisfiable": 496,
+              "unsatisfiable": 0
+            },
+            "3": {
+              "instances": 4960,
+              "satisfiable": 4960,
+              "unsatisfiable": 0
+            },
+            "4": {
+              "instances": 35960,
+              "satisfiable": 35960,
+              "unsatisfiable": 0
+            }
+          }
+        },
+        {
+          "nvars": 5,
+          "clause_pool_size": 80,
+          "max_clauses": 3,
+          "instances": 85401,
+          "satisfiable": 85401,
+          "unsatisfiable": 0,
+          "mismatches": 0,
+          "witness_failures": 0,
+          "by_clause_count": {
+            "0": {
+              "instances": 1,
+              "satisfiable": 1,
+              "unsatisfiable": 0
+            },
+            "1": {
+              "instances": 80,
+              "satisfiable": 80,
+              "unsatisfiable": 0
+            },
+            "2": {
+              "instances": 3160,
+              "satisfiable": 3160,
+              "unsatisfiable": 0
+            },
+            "3": {
+              "instances": 82160,
+              "satisfiable": 82160,
+              "unsatisfiable": 0
+            }
+          }
+        },
+        {
+          "nvars": 4,
+          "clause_pool_size": 16,
+          "clause_pool": "clauses supported on {0,1,2} or {1,2,3}, all sign patterns",
+          "clause_counts": [
+            8,
+            9,
+            10
+          ],
+          "clique_decision": "exact branch-and-bound maximum clique, cross-checked against subset enumeration on strata A to C",
+          "instances": 32318,
+          "satisfiable": 31758,
+          "unsatisfiable": 560,
+          "mismatches": 0,
+          "witness_failures": 0,
+          "by_clause_count": {
+            "8": {
+              "instances": 12870,
+              "satisfiable": 12854,
+              "unsatisfiable": 16
+            },
+            "9": {
+              "instances": 11440,
+              "satisfiable": 11312,
+              "unsatisfiable": 128
+            },
+            "10": {
+              "instances": 8008,
+              "satisfiable": 7592,
+              "unsatisfiable": 416
+            }
+          }
+        }
+      ],
+      "total_instances": 159424,
+      "total_satisfiable": 158863,
+      "total_unsatisfiable": 561,
+      "mismatches": 0,
+      "witness_failures": 0,
+      "equivalence_holds_on_all_checked": true
+    },
+    {
+      "reduction": "Clique to Vertex Cover via complement graph",
+      "instance_universe": "all labelled graphs on 6 vertices (2^15), all k in 0..6",
+      "graphs": 32768,
+      "graph_k_pairs_checked": 229376,
+      "identity_checked": "omega(G) + tau(complement of G) = n for every graph",
+      "mismatches": 0,
+      "equivalence_holds_on_all_checked": true
+    }
+  ]
+}

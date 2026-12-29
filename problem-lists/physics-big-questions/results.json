@@ -1,0 +1,76 @@
+{
+  "ai_declared": true,
+  "solved_by_lab": 0,
+  "claims": 0,
+  "spend_usd": 0,
+  "source_page": "https://en.wikipedia.org/wiki/Unsolved_problems_in_physics",
+  "source_crawl_note": "Fetched text said page crawled 83 days ago (2026-10-06 05:02 UTC) at check on 2026-12-29 PKT. Counts are bullet counts in fetched text, not a live edit count.",
+  "unsolved_sections_count": 13,
+  "unsolved_bullets_by_section": {
+    "General physics": 2,
+    "Quantum gravity": 6,
+    "Quantum physics": 2,
+    "Cosmology and general relativity": 14,
+    "High-energy/particle physics": 19,
+    "Astronomy and astrophysics": 19,
+    "Nuclear physics": 4,
+    "Fluid dynamics": 3,
+    "Condensed matter physics": 13,
+    "Quantum computing and quantum information": 6,
+    "Plasma physics": 5,
+    "Biophysics": 8,
+    "Foundations of physics": 5
+  },
+  "unsolved_bullets_total": 106,
+  "solved_past_30_years_bullets_by_section": {
+    "General physics/quantum physics": 1,
+    "Cosmology and general relativity": 3,
+    "High-energy physics/particle physics": 5,
+    "Astronomy and astrophysics": 6,
+    "Rapidly solved problems": 5
+  },
+  "solved_past_30_years_total": 20,
+  "historical_lists": {
+    "newton_opticks_1704_queries": 31,
+    "kelvin_1900_clouds": 2,
+    "penrose_1982_remaining_unsolved_as_of_2017_about": 14,
+    "bartnik_1988_problems": 53,
+    "simon_1984_open_problems": 15,
+    "simon_2000_second_list": 15,
+    "ginzburg_final_list_problems": 30,
+    "ginzburg_great_problems": 3,
+    "strings_2000_millennium_problems": 10,
+    "strings_2000_conclusively_solved_as_of_2025": 0,
+    "darpa_2008_mathematical_challenges": 23
+  },
+  "prize_linked_on_list": [
+    {
+      "problem": "Yang-Mills existence and mass gap",
+      "prize_usd": 1000000,
+      "note": "Clay Millennium Prize, amount from search result. Fetched list calls it a Millennium Prize Problem."
+    },
+    {
+      "problem": "Navier-Stokes existence and smoothness",
+      "prize_usd": 1000000,
+      "note": "Clay Millennium Prize, also Smale problem 15. Search results mention 2026 claimed results not independently verified and Clay two year rule, so counted unsolved here."
+    }
+  ],
+  "computation_strong_cp_theta_bound": {
+    "inputs": {
+      "d_n_coefficient_e_cm_per_theta": "3.0e-16",
+      "d_n_bound_e_cm": "1.8e-26",
+      "formula": "theta_bound = 1.8e-26 / 3.0e-16"
+    },
+    "theta_bound_exact_fraction": "3/50000000000",
+    "theta_bound_decimal": 6e-11,
+    "theta_bound_scientific": "6.0e-11",
+    "check": "3.0e-16 * 6.0e-11 = 1.8e-26 exactly with rounded inputs",
+    "naive_uniform_minus_pi_to_pi_allowed_fraction": 1.909859317102744e-11,
+    "naive_uniform_log10_fraction": -10.71899862231049,
+    "interpretation_limit": "Illustration of fine tuning scale only. Prior choice is an assumption, coefficient has hadronic uncertainty, and this solves nothing."
+  },
+  "computation_hierarchy_as_stated": {
+    "ratio_strong_to_gravity_order": "10^-20 as stated on fetched list",
+    "reciprocal_log10": 20
+  }
+}

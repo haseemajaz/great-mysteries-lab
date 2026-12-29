@@ -1,0 +1,22 @@
+n,karp_name,modern_name,reduced_from_in_karp_tree,decision_question,certificate_in_np,status_2026_12_29,notes
+1,Satisfiability,SAT,root (Cook 1971),CNF formula: is there a satisfying assignment?,assignment,NP-complete (Cook-Levin),2-SAT and Horn-SAT are in P; general CNF is the root of the tree
+2,0-1 integer programming,0-1 integer programming (feasibility),Satisfiability,"Integer matrix C and vector d: is there x in {0,1}^n with Cx = d?",vector x,NP-complete,"Feasibility only in Karp form, no objective; LP relaxation is in P"
+3,Clique,Clique,Satisfiability,Graph G and k: does G contain k mutually adjacent vertices?,k vertices,NP-complete,Complement form is Independent Set (not a separate Karp item)
+4,Set packing,Set packing,Clique,Family of sets and l: are l of them pairwise disjoint?,l sets,NP-complete,Packing dual of covering problems
+5,Node cover,Vertex cover,Clique,Graph G and k: is there a set of at most k vertices meeting every edge?,vertex set,NP-complete,2-approximation easy; exact decision NP-complete; bipartite case in P (Konig)
+6,Set covering,Set cover (decision),Node cover,"Universe, family of sets, k: do k sets cover the universe?",k sets,NP-complete,Greedy gives log n approximation; exact cover is item 14
+7,Feedback node set,Feedback vertex set,Node cover,Digraph and k: can deleting at most k vertices make it acyclic?,vertex set,NP-complete,Undirected version also NP-complete (later work)
+8,Feedback arc set,Feedback arc set,Node cover,Digraph and k: can deleting at most k arcs make it acyclic?,arc set,NP-complete,Tournament case has special structure; general digraph hard
+9,Directed Hamilton circuit,Directed Hamiltonian cycle,Node cover,Digraph: is there a directed cycle through every vertex exactly once?,vertex ordering,NP-complete,"Eulerian circuit, by contrast, is in P"
+10,Undirected Hamilton circuit,Undirected Hamiltonian cycle,Directed Hamilton circuit,Graph: is there a cycle through every vertex exactly once?,vertex ordering,NP-complete,"Travelling salesman decision is a later descendant, not in Karp 21"
+11,Satisfiability with at most 3 literals per clause,3-SAT,Satisfiability,3-CNF formula: is there a satisfying assignment?,assignment,NP-complete,"Sharp boundary: 2-SAT in P, 3-SAT NP-complete"
+12,Chromatic number,Graph colouring (decision),3-SAT,Graph G and k: is G colourable with k colours?,colouring,NP-complete,2-colouring in P (bipartite test); 3-colouring NP-complete
+13,Clique cover,Clique cover,Chromatic number,Graph G and k: can vertices be partitioned into at most k cliques?,partition,NP-complete,Colouring of the complement graph
+14,Exact cover,Exact cover,Chromatic number,Universe and family of sets: is there a subfamily partitioning the universe?,subfamily,NP-complete,"Knuth Algorithm X / DLX solves exact cover in practice, worst case exponential"
+15,Hitting set,Hitting set,Exact cover,Family of sets and k: is there a set of at most k elements meeting every set?,element set,NP-complete,Dual of set cover; vertex cover is the 2-uniform special case
+16,Steiner tree,Steiner tree (decision),Exact cover,"Graph with lengths, terminal set R, bound k: is there a tree spanning R of total length at most k?",edge set,NP-complete,Minimum spanning tree without Steiner nodes is in P
+17,3-dimensional matching,3-dimensional matching (3DM),Exact cover,"Triples from X by Y by Z, each part size q: are there q pairwise disjoint triples?",q triples,NP-complete,2-dimensional matching (bipartite matching) is in P
+18,Knapsack,"Knapsack in Karp form, close to subset sum",Exact cover,Integers a1..ar and b: is there a 0-1 vector x with sum a_j x_j = b?,subset,NP-complete (weakly),Pseudo-polynomial DP in the numeric values; binary encoding matters
+19,Job sequencing,Job sequencing with deadlines and penalties,Knapsack,"Jobs with deadlines and penalties, bound k: is there an ordering with total late penalty at most k?",permutation,NP-complete,Unit-time sequencing variants can be in P; Karp form is hard
+20,Partition,Partition,Knapsack,Integers: can they be split into two subsets of equal sum?,subset,NP-complete (weakly),Pseudo-polynomial DP; odd total is an instant no
+21,Max cut,Max cut (decision),Partition,Weighted graph and bound W: is there a vertex set whose cut weight is at least W?,vertex set,NP-complete,Goemans-Williamson 0.878 approximation (1995); exact decision hard

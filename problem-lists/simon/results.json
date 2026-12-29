@@ -1,0 +1,130 @@
+{
+  "label": "toy reproduction, known 1D Anderson localization, no Simon problem claim",
+  "model": "-psi_{n+1} - psi_{n-1} + V_n psi_n = E psi_n, V uniform [-W/2, W/2]",
+  "exact_checks": {
+    "clean_E0": {
+      "W": 0.0,
+      "E": 0.0,
+      "N": 100000,
+      "seed": 1,
+      "gamma": 0.0,
+      "gamma_exact": 0.0,
+      "abs_error": 0.0,
+      "pass": true
+    },
+    "clean_E3_outside_band": {
+      "W": 0.0,
+      "E": 3.0,
+      "N": 100000,
+      "seed": 1,
+      "gamma": 0.9624259081110964,
+      "localization_length_sites": 1.0390410228696445,
+      "gamma_exact_arccosh_1p5": 0.9624236501192069,
+      "abs_error": 2.257991889464961e-06,
+      "pass": true
+    },
+    "transfer_determinant": {
+      "samples": 10000,
+      "max_abs_det_minus_1": 0.0,
+      "pass": true
+    }
+  },
+  "convergence_E0": [
+    {
+      "W": 1.0,
+      "E": 0.0,
+      "N": 10000,
+      "seed": 20261229,
+      "gamma": 0.009506449827895338,
+      "localization_length_sites": 105.19174014526862
+    },
+    {
+      "W": 1.0,
+      "E": 0.0,
+      "N": 100000,
+      "seed": 20261229,
+      "gamma": 0.009418915151986082,
+      "localization_length_sites": 106.16933944766866
+    },
+    {
+      "W": 1.0,
+      "E": 0.0,
+      "N": 1000000,
+      "seed": 20261229,
+      "gamma": 0.009734719608466147,
+      "block_gamma_mean": 0.009734719608465985,
+      "block_gamma_stderr": 0.00010922738502677696,
+      "blocks": 100,
+      "localization_length_sites": 102.72509535152038
+    },
+    {
+      "W": 2.0,
+      "E": 0.0,
+      "N": 10000,
+      "seed": 20261229,
+      "gamma": 0.038886109338343584,
+      "localization_length_sites": 25.71612375254913
+    },
+    {
+      "W": 2.0,
+      "E": 0.0,
+      "N": 100000,
+      "seed": 20261229,
+      "gamma": 0.039789332035355625,
+      "localization_length_sites": 25.132364602437395
+    },
+    {
+      "W": 2.0,
+      "E": 0.0,
+      "N": 1000000,
+      "seed": 20261229,
+      "gamma": 0.039056273815751726,
+      "block_gamma_mean": 0.03905627381575049,
+      "block_gamma_stderr": 0.0002030051019820831,
+      "blocks": 100,
+      "localization_length_sites": 25.60408104258762
+    },
+    {
+      "W": 4.0,
+      "E": 0.0,
+      "N": 10000,
+      "seed": 20261229,
+      "gamma": 0.14821864124915574,
+      "localization_length_sites": 6.746789685644187
+    },
+    {
+      "W": 4.0,
+      "E": 0.0,
+      "N": 100000,
+      "seed": 20261229,
+      "gamma": 0.1571462081531037,
+      "localization_length_sites": 6.36350066446226
+    },
+    {
+      "W": 4.0,
+      "E": 0.0,
+      "N": 1000000,
+      "seed": 20261229,
+      "gamma": 0.15687444908357578,
+      "block_gamma_mean": 0.15687444908357512,
+      "block_gamma_stderr": 0.00041144755671739593,
+      "blocks": 100,
+      "localization_length_sites": 6.374524378200328
+    }
+  ],
+  "weak_disorder_check": {
+    "W": 0.5,
+    "E": 0.5,
+    "N": 1000000,
+    "seed": 20261229,
+    "gamma": 0.0027746135779205105,
+    "block_gamma_mean": 0.0027746135779204983,
+    "block_gamma_stderr": 5.8821392773417094e-05,
+    "blocks": 100,
+    "localization_length_sites": 360.4105479615904,
+    "gamma_perturbation_var_over_8sin2k": 0.0027777777777777775,
+    "ratio_numeric_over_perturbation": 0.9988608880513838,
+    "note": "approximate check only, higher order terms expected at W=0.5; E=0 avoided, Kappus-Wegner band centre anomaly"
+  },
+  "all_exact_checks_pass": true
+}

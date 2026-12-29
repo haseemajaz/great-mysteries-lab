@@ -1,0 +1,108 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "problem": "Landau fourth problem, primes of form n^2+1",
+  "range": {
+    "n_lo": 1,
+    "n_hi": 100000,
+    "inclusive": true
+  },
+  "count_primes_n2_plus_1": 6656,
+  "first_n": [
+    1,
+    2,
+    4,
+    6,
+    10,
+    14,
+    16,
+    20,
+    24,
+    26,
+    36,
+    40,
+    54,
+    56,
+    66,
+    74,
+    84,
+    90,
+    94,
+    110
+  ],
+  "last_n": [
+    99960,
+    99976,
+    99984,
+    99994,
+    99996
+  ],
+  "largest_prime_found": 9999200017,
+  "methods_agree": true,
+  "method_a": "deterministic Miller-Rabin for integers below 2^64",
+  "method_b": "trial division by sieve primes up to sqrt(n^2+1)",
+  "n_list_sha256": "c0446111d0e2a0027bcec5f0dd006eeda7dd33eb6b1b91c343bd2efa91bf2694",
+  "heuristic": {
+    "name": "Bateman-Horn for f(t)=t^2+1",
+    "constant_C": 1.372813462818,
+    "formula": "C * integral_2^N dt / log(t^2+1)",
+    "prediction": 6609.145940535539,
+    "observed_over_predicted": 1.0070892759648555,
+    "difference_observed_minus_predicted": 46.85405946446099
+  },
+  "subranges_10000": [
+    {
+      "n_lo": 1,
+      "n_hi": 10000,
+      "count": 841
+    },
+    {
+      "n_lo": 10001,
+      "n_hi": 20000,
+      "count": 718
+    },
+    {
+      "n_lo": 20001,
+      "n_hi": 30000,
+      "count": 709
+    },
+    {
+      "n_lo": 30001,
+      "n_hi": 40000,
+      "count": 684
+    },
+    {
+      "n_lo": 40001,
+      "n_hi": 50000,
+      "count": 661
+    },
+    {
+      "n_lo": 50001,
+      "n_hi": 60000,
+      "count": 639
+    },
+    {
+      "n_lo": 60001,
+      "n_hi": 70000,
+      "count": 636
+    },
+    {
+      "n_lo": 70001,
+      "n_hi": 80000,
+      "count": 625
+    },
+    {
+      "n_lo": 80001,
+      "n_hi": 90000,
+      "count": 571
+    },
+    {
+      "n_lo": 90001,
+      "n_hi": 100000,
+      "count": 572
+    }
+  ],
+  "note": "Finite exact count only. It does not prove infinitely many such primes."
+}
