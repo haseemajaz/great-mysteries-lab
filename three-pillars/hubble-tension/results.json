@@ -1,0 +1,323 @@
+{
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "ai_declared": true
+  },
+  "measurements": {
+    "planck2018": {
+      "H": 67.36,
+      "s": 0.54,
+      "src": "Planck Collaboration 2020 A&A 641 A6, via lab REPORT.md; search 29 Dec 2026 rounds to 67.4+-0.5"
+    },
+    "cmb_combined": {
+      "H": 67.24,
+      "s": 0.35,
+      "src": "Planck+ACT+SPT combined quoted by H0DN 2026, via search summaries 29 Dec 2026, provisional secondary"
+    },
+    "spt3g": {
+      "H": 66.66,
+      "s": 0.6,
+      "src": "Camphuis et al 2025/2026 via lab REPORT.md"
+    },
+    "act_planck_desi": {
+      "H": 68.43,
+      "s": 0.27,
+      "src": "Louis et al 2025 ACT DR6+Planck+DESI DR2 BAO via lab REPORT.md"
+    },
+    "desi_dr2_bbn": {
+      "H": 68.51,
+      "s": 0.58,
+      "src": "DESI DR2 BAO+BBN, no CMB anisotropy, via search 29 Dec 2026 and lab REPORT.md"
+    },
+    "desi_dr1_cmb": {
+      "H": 67.97,
+      "s": 0.38,
+      "src": "DESI 2024 BAO+CMB JCAP 2025, via search 29 Dec 2026"
+    },
+    "shoes2022": {
+      "H": 73.04,
+      "s": 1.04,
+      "src": "Riess et al 2022 ApJL 934 L7 SH0ES Cepheid+SN Ia"
+    },
+    "shoes_4anchor": {
+      "H": 73.17,
+      "s": 0.86,
+      "src": "Breuval et al 2024 fourth anchor via lab REPORT.md"
+    },
+    "shoes_jwst_cepheid": {
+      "H": 73.49,
+      "s": 0.93,
+      "src": "Riess et al 2025 Perfect Host, JWST Cepheids 19 hosts + HST, arXiv:2509.01667 via search"
+    },
+    "shoes_jwst_trgb": {
+      "H": 73.18,
+      "s": 0.88,
+      "src": "Riess et al 2025 with 35 TRGB calibrations added, via search"
+    },
+    "h0dn2026": {
+      "H": 73.5,
+      "s": 0.81,
+      "src": "H0 Distance Network 2026 community combination, via search summaries, provisional secondary"
+    },
+    "cchp_trgb": {
+      "H": 70.39,
+      "s": 1.9357944105715357,
+      "src": "Freedman et al 2025 ApJ 985 203 CCHP TRGB HST+JWST 24 calibrators, 1.22 stat 1.33 sys 0.70 SN, quadrature total"
+    },
+    "cchp_jwst_trgb": {
+      "H": 68.81,
+      "s": 2.224072840533781,
+      "src": "Freedman et al 2025 JWST only TRGB, 1.79 stat 1.32 sys, quadrature total"
+    },
+    "cchp_jagb": {
+      "H": 67.8,
+      "s": 2.7200183822908257,
+      "src": "Freedman et al 2025 JWST only JAGB, 2.17 stat 1.64 sys, quadrature total"
+    },
+    "gw170817": {
+      "H": 70.0,
+      "s": 10.0,
+      "src": "LIGO/Virgo 2017 Nature 551 85, 70.0 +12.0/-8.0 asymmetric; s=10 is crude symmetric approx only, flagged"
+    },
+    "lab_fit": {
+      "H": 73.31,
+      "s": 1.38,
+      "src": "Lab REPORT.md route 2 Pantheon+SH0ES reproduction, M=-19.252+-0.040, not independent"
+    }
+  },
+  "pairs": [
+    {
+      "low": "planck2018",
+      "high": "shoes2022",
+      "H_low": 67.36,
+      "H_high": 73.04,
+      "diff": 5.680000000000007,
+      "sigma_tension": 4.8470939579172,
+      "delta_mu_mag": 0.17579343017324756,
+      "pct_H_gap_vs_low": 8.43230403800476,
+      "rd_reduction_pct_to_raise_low_to_high": 7.776560788608988,
+      "rd_new_illustrative_Mpc_if_old_147": 135.5684556407448,
+      "rd_delta_illustrative_Mpc": -11.431544359255213
+    },
+    {
+      "low": "cmb_combined",
+      "high": "h0dn2026",
+      "H_low": 67.24,
+      "H_high": 73.5,
+      "diff": 6.260000000000005,
+      "sigma_tension": 7.094423883870192,
+      "delta_mu_mag": 0.19329817158380797,
+      "pct_H_gap_vs_low": 9.309934562760269,
+      "rd_reduction_pct_to_raise_low_to_high": 8.517006802721095,
+      "rd_new_illustrative_Mpc_if_old_147": 134.48,
+      "rd_delta_illustrative_Mpc": -12.520000000000008
+    },
+    {
+      "low": "desi_dr2_bbn",
+      "high": "h0dn2026",
+      "H_low": 68.51,
+      "H_high": 73.5,
+      "diff": 4.989999999999995,
+      "sigma_tension": 5.008818420020381,
+      "delta_mu_mag": 0.15266685782405767,
+      "pct_H_gap_vs_low": 7.283608232374828,
+      "rd_reduction_pct_to_raise_low_to_high": 6.789115646258493,
+      "rd_new_illustrative_Mpc_if_old_147": 137.02,
+      "rd_delta_illustrative_Mpc": -9.979999999999984
+    },
+    {
+      "low": "desi_dr2_bbn",
+      "high": "shoes2022",
+      "H_low": 68.51,
+      "H_high": 73.04,
+      "diff": 4.530000000000001,
+      "sigma_tension": 3.80417149106443,
+      "delta_mu_mag": 0.13903398503429565,
+      "pct_H_gap_vs_low": 6.612173405342287,
+      "rd_reduction_pct_to_raise_low_to_high": 6.202081051478647,
+      "rd_new_illustrative_Mpc_if_old_147": 137.8829408543264,
+      "rd_delta_illustrative_Mpc": -9.117059145673611
+    },
+    {
+      "low": "act_planck_desi",
+      "high": "shoes_jwst_cepheid",
+      "H_low": 68.43,
+      "H_high": 73.49,
+      "diff": 5.059999999999988,
+      "sigma_tension": 5.225109577820781,
+      "delta_mu_mag": 0.15490853691668058,
+      "pct_H_gap_vs_low": 7.394417653076118,
+      "rd_reduction_pct_to_raise_low_to_high": 6.885290515716413,
+      "rd_new_illustrative_Mpc_if_old_147": 136.87862294189688,
+      "rd_delta_illustrative_Mpc": -10.121377058103128
+    },
+    {
+      "low": "act_planck_desi",
+      "high": "shoes_jwst_trgb",
+      "H_low": 68.43,
+      "H_high": 73.18,
+      "diff": 4.75,
+      "sigma_tension": 5.160300663599613,
+      "delta_mu_mag": 0.14572932577138845,
+      "pct_H_gap_vs_low": 6.941399970773052,
+      "rd_reduction_pct_to_raise_low_to_high": 6.490844493030878,
+      "rd_new_illustrative_Mpc_if_old_147": 137.45845859524462,
+      "rd_delta_illustrative_Mpc": -9.54154140475539
+    },
+    {
+      "low": "desi_dr1_cmb",
+      "high": "shoes2022",
+      "H_low": 67.97,
+      "H_high": 73.04,
+      "diff": 5.070000000000007,
+      "sigma_tension": 4.5789165034798565,
+      "delta_mu_mag": 0.15621747301990452,
+      "pct_H_gap_vs_low": 7.459173164631466,
+      "rd_reduction_pct_to_raise_low_to_high": 6.941401971522465,
+      "rd_new_illustrative_Mpc_if_old_147": 136.79613910186197,
+      "rd_delta_illustrative_Mpc": -10.203860898138023
+    },
+    {
+      "low": "spt3g",
+      "high": "shoes2022",
+      "H_low": 66.66,
+      "H_high": 73.04,
+      "diff": 6.38000000000001,
+      "sigma_tension": 5.313715422105845,
+      "delta_mu_mag": 0.19847727600865672,
+      "pct_H_gap_vs_low": 9.570957095709586,
+      "rd_reduction_pct_to_raise_low_to_high": 8.734939759036154,
+      "rd_new_illustrative_Mpc_if_old_147": 134.15963855421685,
+      "rd_delta_illustrative_Mpc": -12.840361445783145
+    },
+    {
+      "low": "planck2018",
+      "high": "cchp_trgb",
+      "H_low": 67.36,
+      "H_high": 70.39,
+      "diff": 3.030000000000001,
+      "sigma_tension": 1.5076866115069871,
+      "delta_mu_mag": 0.09554443355827523,
+      "pct_H_gap_vs_low": 4.498218527315916,
+      "rd_reduction_pct_to_raise_low_to_high": 4.304588719988633,
+      "rd_new_illustrative_Mpc_if_old_147": 140.6722545816167,
+      "rd_delta_illustrative_Mpc": -6.327745418383291
+    },
+    {
+      "low": "cchp_trgb",
+      "high": "shoes2022",
+      "H_low": 70.39,
+      "H_high": 73.04,
+      "diff": 2.6500000000000057,
+      "sigma_tension": 1.2059290801983946,
+      "delta_mu_mag": 0.08024899661497212,
+      "pct_H_gap_vs_low": 3.7647393095610253,
+      "rd_reduction_pct_to_raise_low_to_high": 3.6281489594742644,
+      "rd_new_illustrative_Mpc_if_old_147": 141.66662102957284,
+      "rd_delta_illustrative_Mpc": -5.333378970427169
+    },
+    {
+      "low": "planck2018",
+      "high": "cchp_jwst_trgb",
+      "H_low": 67.36,
+      "H_high": 68.81,
+      "diff": 1.4500000000000028,
+      "sigma_tension": 0.6335503127139964,
+      "delta_mu_mag": 0.046247396773996884,
+      "pct_H_gap_vs_low": 2.1526128266033298,
+      "rd_reduction_pct_to_raise_low_to_high": 2.10725185292836,
+      "rd_new_illustrative_Mpc_if_old_147": 143.9023397761953,
+      "rd_delta_illustrative_Mpc": -3.0976602238046893
+    },
+    {
+      "low": "cchp_jwst_trgb",
+      "high": "shoes2022",
+      "H_low": 68.81,
+      "H_high": 73.04,
+      "diff": 4.230000000000004,
+      "sigma_tension": 1.7228606159271023,
+      "delta_mu_mag": 0.12954603339925058,
+      "pct_H_gap_vs_low": 6.147362301990995,
+      "rd_reduction_pct_to_raise_low_to_high": 5.791347207009867,
+      "rd_new_illustrative_Mpc_if_old_147": 138.4867196056955,
+      "rd_delta_illustrative_Mpc": -8.513280394304505
+    },
+    {
+      "low": "planck2018",
+      "high": "cchp_jagb",
+      "H_low": 67.36,
+      "H_high": 67.8,
+      "diff": 0.4399999999999977,
+      "sigma_tension": 0.15866702647260353,
+      "delta_mu_mag": 0.014138076877351262,
+      "pct_H_gap_vs_low": 0.6532066508313505,
+      "rd_reduction_pct_to_raise_low_to_high": 0.6489675516224147,
+      "rd_new_illustrative_Mpc_if_old_147": 146.04601769911505,
+      "rd_delta_illustrative_Mpc": -0.9539823008849496
+    },
+    {
+      "low": "cchp_jagb",
+      "high": "shoes2022",
+      "H_low": 67.8,
+      "H_high": 73.04,
+      "diff": 5.240000000000009,
+      "sigma_tension": 1.7994127780139544,
+      "delta_mu_mag": 0.16165535329589625,
+      "pct_H_gap_vs_low": 7.728613569321547,
+      "rd_reduction_pct_to_raise_low_to_high": 7.174151150054775,
+      "rd_new_illustrative_Mpc_if_old_147": 136.4539978094195,
+      "rd_delta_illustrative_Mpc": -10.54600219058052
+    },
+    {
+      "low": "planck2018",
+      "high": "gw170817",
+      "H_low": 67.36,
+      "H_high": 70.0,
+      "diff": 2.6400000000000006,
+      "sigma_tension": 0.2636159277621695,
+      "delta_mu_mag": 0.08347980761331876,
+      "pct_H_gap_vs_low": 3.9192399049881246,
+      "rd_reduction_pct_to_raise_low_to_high": 3.77142857142857,
+      "rd_new_illustrative_Mpc_if_old_147": 141.456,
+      "rd_delta_illustrative_Mpc": -5.543999999999998
+    },
+    {
+      "low": "gw170817",
+      "high": "shoes2022",
+      "H_low": 70.0,
+      "H_high": 73.04,
+      "diff": 3.0400000000000063,
+      "sigma_tension": 0.30236918530893553,
+      "delta_mu_mag": 0.09231362255992884,
+      "pct_H_gap_vs_low": 4.342857142857151,
+      "rd_reduction_pct_to_raise_low_to_high": 4.162102957283686,
+      "rd_new_illustrative_Mpc_if_old_147": 140.88170865279298,
+      "rd_delta_illustrative_Mpc": -6.118291347207019
+    },
+    {
+      "low": "planck2018",
+      "high": "lab_fit",
+      "H_low": 67.36,
+      "H_high": 73.31,
+      "diff": 5.950000000000003,
+      "sigma_tension": 4.015140970470461,
+      "delta_mu_mag": 0.1838057050724656,
+      "pct_H_gap_vs_low": 8.833135391923994,
+      "rd_reduction_pct_to_raise_low_to_high": 8.116218796889918,
+      "rd_new_illustrative_Mpc_if_old_147": 135.06915836857183,
+      "rd_delta_illustrative_Mpc": -11.93084163142818
+    }
+  ],
+  "checks": {
+    "lab_bridge_73p04_to_67p36_mag": 0.17579343017324756,
+    "note": "Matches lab REPORT.md 0.176 mag. TRGB shifts in REPORT_ROUND5.md: 70.39 to 67.36 needs -0.096 mag, to 73.04 needs +0.080 mag, recomputed below.",
+    "trgb_70p39_to_67p36_mag": -0.09554443355827527,
+    "trgb_70p39_to_73p04_mag": 0.08024899661497212,
+    "jwst_crowding_mean_mag": -0.01,
+    "jwst_crowding_sigma_mag": 0.03,
+    "crowding_vs_bridge_ratio": 5.866666666666666
+  }
+}

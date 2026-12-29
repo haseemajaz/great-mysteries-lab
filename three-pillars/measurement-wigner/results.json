@@ -1,0 +1,308 @@
+{
+  "lane": "three-pillars measurement and Wigner friend",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "posted": false
+  },
+  "ai_declared": true,
+  "reused": "mind-bending/wigner-friend: FR ok-ok 1/12, S = 2.828427, fixed threshold g > 0.414214",
+  "exact_rational_checks": {
+    "frauchiger_renner": {
+      "ok_bar,ok": "1/12",
+      "ok_bar,fail": "1/12",
+      "fail_bar,ok": "1/12",
+      "fail_bar,fail": "3/4"
+    },
+    "fr_dephasing_rational_g": {
+      "0": {
+        "p_ok_ok": "1/4",
+        "p_fail_fail": "1/4"
+      },
+      "1/4": {
+        "p_ok_ok": "5/24",
+        "p_fail_fail": "3/8"
+      },
+      "1/2": {
+        "p_ok_ok": "1/6",
+        "p_fail_fail": "1/2"
+      },
+      "3/4": {
+        "p_ok_ok": "1/8",
+        "p_fail_fail": "5/8"
+      },
+      "1": {
+        "p_ok_ok": "1/12",
+        "p_fail_fail": "3/4"
+      }
+    },
+    "brukner_chsh_rational_g_v1": {
+      "0": {
+        "S_fixed_squared": "2",
+        "S_optimised_squared": "4"
+      },
+      "1/2": {
+        "S_fixed_squared": "9/2",
+        "S_optimised_squared": "5"
+      },
+      "1": {
+        "S_fixed_squared": "8",
+        "S_optimised_squared": "8"
+      }
+    },
+    "g_threshold_fixed_bracket": "0.4142 < sqrt(2)-1 < 0.4143 by exact squaring",
+    "lf_facet_white_noise_value": "-6",
+    "lf_v_min_at_published_Q_1.345": {
+      "v_min_fraction": "1200/1469",
+      "v_min": 0.8168822328114363,
+      "white_noise_max_percent": 18.311776718856365,
+      "published_white_noise_tolerance_percent": 18.3
+    }
+  },
+  "genuine_lf_facet_1": {
+    "inequality": "-<A1>-<A2>-<B1>-<B2>-<A1B1>-2<A1B2>-2<A2B1>+2<A2B2>-<A2B3>-<A3B2>-<A3B3>-6 <= 0",
+    "source": "Bong et al, Nature Physics 16, 1199 (2020), Eq. (13) of arXiv:1907.05607",
+    "lf_bound_exact_enumeration": {
+      "extreme_points": 96,
+      "facet_max_exact": "0",
+      "saturating_points": 17,
+      "facet_min_exact": "-16"
+    },
+    "quantum_maximum_seesaw": 1.3449120833849681,
+    "published_quantum_maximum": 1.345,
+    "schmidt_coefficients": [
+      0.7757187007507277,
+      0.631078836046341
+    ],
+    "published_schmidt": [
+      0.776,
+      0.631
+    ],
+    "facet_from_born_probs_crosscheck": 1.3449120833849768,
+    "a_directions": {
+      "1": [
+        -0.32590342046553716,
+        0.8204197821221435,
+        -0.46978542083755437
+      ],
+      "2": [
+        -0.6563909922577553,
+        -0.6203526297795814,
+        -0.42931745830846085
+      ],
+      "3": [
+        -0.4450763380759058,
+        0.7083488803595774,
+        -0.5478584826196224
+      ]
+    },
+    "b_directions": {
+      "1": [
+        0.10666549708705879,
+        0.8992362024254945,
+        -0.4242602078660523
+      ],
+      "2": [
+        -0.006453256864416777,
+        0.34055218220054395,
+        0.9402034708903649
+      ],
+      "3": [
+        0.10554828181828965,
+        0.9614277919679146,
+        -0.25400031700158815
+      ]
+    }
+  },
+  "second_implementation_pure_python": {
+    "fr_probabilities": {
+      "ok_bar,ok": 0.08333333333333333,
+      "ok_bar,fail": 0.08333333333333333,
+      "fail_bar,ok": 0.08333333333333333,
+      "fail_bar,fail": 0.7499999999999999
+    },
+    "S_fixed_ideal": 2.8284271247461903,
+    "S_fixed_v0.9_g0.5": 1.909188309203678,
+    "note": "no numpy; amplitudes, nested-list matrices, explicit trace"
+  },
+  "scans": {
+    "genuine_lf_visibility": {
+      "v_min": 0.8168920106712627,
+      "white_noise_max": 0.1831079893287373,
+      "rows": [
+        {
+          "visibility_v": 0.7,
+          "lf_facet_value": -0.8585615416305227,
+          "violates": false
+        },
+        {
+          "visibility_v": 0.8,
+          "lf_facet_value": -0.12407033329202521,
+          "violates": false
+        },
+        {
+          "visibility_v": 0.8169,
+          "lf_facet_value": 5.868091718008728e-05,
+          "violates": true
+        },
+        {
+          "visibility_v": 0.85,
+          "lf_facet_value": 0.2431752708772228,
+          "violates": true
+        },
+        {
+          "visibility_v": 0.9,
+          "lf_facet_value": 0.6104208750464715,
+          "violates": true
+        },
+        {
+          "visibility_v": 0.95,
+          "lf_facet_value": 0.9776664792157195,
+          "violates": true
+        },
+        {
+          "visibility_v": 1.0,
+          "lf_facet_value": 1.3449120833849681,
+          "violates": true
+        }
+      ]
+    },
+    "genuine_lf_decoherence": {
+      "model": "rho(g) = g*rho + (1-g)*diag(rho) in the record (computational) basis, optimal state from see-saw",
+      "facet_value_fully_decohered_fixed_strategy": -5.856397915749614,
+      "g_star_fixed_strategy": 0.8132406348919026,
+      "g_star_measurements_reoptimised": 0.8117560144833078,
+      "rows": [
+        {
+          "coherence_g": 0.0,
+          "lf_fixed_strategy": -5.856397915749614,
+          "lf_measurements_reoptimised": -5.398220760747284
+        },
+        {
+          "coherence_g": 0.25,
+          "lf_fixed_strategy": -4.056070415965968,
+          "lf_measurements_reoptimised": -3.9150222320499655
+        },
+        {
+          "coherence_g": 0.5,
+          "lf_fixed_strategy": -2.255742916182323,
+          "lf_measurements_reoptimised": -2.190290622188533
+        },
+        {
+          "coherence_g": 0.6,
+          "lf_fixed_strategy": -1.535611916268865,
+          "lf_measurements_reoptimised": -1.4919816722244268
+        },
+        {
+          "coherence_g": 0.7,
+          "lf_fixed_strategy": -0.8154809163554072,
+          "lf_measurements_reoptimised": -0.7897617264915895
+        },
+        {
+          "coherence_g": 0.75,
+          "lf_fixed_strategy": -0.45541541639867766,
+          "lf_measurements_reoptimised": -0.43711141578327245
+        },
+        {
+          "coherence_g": 0.8,
+          "lf_fixed_strategy": -0.09534991644194796,
+          "lf_measurements_reoptimised": -0.0833483144338415
+        },
+        {
+          "coherence_g": 0.9,
+          "lf_fixed_strategy": 0.6247810834715102,
+          "lf_measurements_reoptimised": 0.6279139811997685
+        },
+        {
+          "coherence_g": 1.0,
+          "lf_fixed_strategy": 1.3449120833849677,
+          "lf_measurements_reoptimised": 1.344912083384968
+        }
+      ]
+    },
+    "record_size": [
+      {
+        "eta_per_record_copy": 0.9,
+        "n_max_genuine_lf_fixed": 1.9621034318341228,
+        "n_max_genuine_lf_reoptimised": 1.979446070894478,
+        "n_max_brukner_chsh_fixed": 8.365312010069623,
+        "n_max_brukner_chsh_optimised": "unbounded in principle, margin about g^2, runs grow like eta^(-4n)"
+      },
+      {
+        "eta_per_record_copy": 0.95,
+        "n_max_genuine_lf_fixed": 4.030316863449677,
+        "n_max_genuine_lf_reoptimised": 4.0659400265957375,
+        "n_max_brukner_chsh_fixed": 17.18301773249841,
+        "n_max_brukner_chsh_optimised": "unbounded in principle, margin about g^2, runs grow like eta^(-4n)"
+      },
+      {
+        "eta_per_record_copy": 0.99,
+        "n_max_genuine_lf_fixed": 20.569285680140872,
+        "n_max_genuine_lf_reoptimised": 20.75109347451722,
+        "n_max_brukner_chsh_fixed": 87.6959337346403,
+        "n_max_brukner_chsh_optimised": "unbounded in principle, margin about g^2, runs grow like eta^(-4n)"
+      },
+      {
+        "eta_per_record_copy": 0.999,
+        "n_max_genuine_lf_fixed": 206.624848001386,
+        "n_max_genuine_lf_reoptimised": 208.45116362861017,
+        "n_max_brukner_chsh_fixed": 880.9328267414862,
+        "n_max_brukner_chsh_optimised": "unbounded in principle, margin about g^2, runs grow like eta^(-4n)"
+      },
+      {
+        "eta_per_record_copy": 0.9999,
+        "n_max_genuine_lf_fixed": 2067.1789276830677,
+        "n_max_genuine_lf_reoptimised": 2085.4503079958113,
+        "n_max_brukner_chsh_fixed": 8813.295176057742,
+        "n_max_brukner_chsh_optimised": "unbounded in principle, margin about g^2, runs grow like eta^(-4n)"
+      }
+    ],
+    "brukner_chsh_comparison": [
+      {
+        "coherence_g": 0.0,
+        "S_fixed_v1": 1.4142135623730951,
+        "S_optimised_v1": 2.0,
+        "v_min_fixed": 1.414213562373095,
+        "v_min_optimised": 1.0
+      },
+      {
+        "coherence_g": 0.2,
+        "S_fixed_v1": 1.697056274847714,
+        "S_optimised_v1": 2.039607805437114,
+        "v_min_fixed": 1.1785113019775793,
+        "v_min_optimised": 0.9805806756909201
+      },
+      {
+        "coherence_g": 0.41421356237309515,
+        "S_fixed_v1": 2.0000000000000004,
+        "S_optimised_v1": 2.164784400584788,
+        "v_min_fixed": 0.9999999999999998,
+        "v_min_optimised": 0.9238795325112867
+      },
+      {
+        "coherence_g": 0.5,
+        "S_fixed_v1": 2.121320343559643,
+        "S_optimised_v1": 2.23606797749979,
+        "v_min_fixed": 0.9428090415820632,
+        "v_min_optimised": 0.8944271909999159
+      },
+      {
+        "coherence_g": 0.75,
+        "S_fixed_v1": 2.4748737341529163,
+        "S_optimised_v1": 2.5,
+        "v_min_fixed": 0.8081220356417685,
+        "v_min_optimised": 0.8
+      },
+      {
+        "coherence_g": 1.0,
+        "S_fixed_v1": 2.8284271247461903,
+        "S_optimised_v1": 2.8284271247461903,
+        "v_min_fixed": 0.7071067811865475,
+        "v_min_optimised": 0.7071067811865475
+      }
+    ]
+  },
+  "verdict": "Reproduction and threshold map only. Genuine LF facet bound 0 exact over 96 extreme points, quantum maximum reproduced by see-saw, noise and record-size thresholds stated in one toy model class. No measurement problem solved, no claim about photons or people as observers."
+}

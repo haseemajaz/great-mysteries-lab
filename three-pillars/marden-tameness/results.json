@@ -1,0 +1,115 @@
+{
+  "lane": "marden-tameness",
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "dollars": 0,
+  "lambda_pi_over_3_series": 0.338313868799618,
+  "lambda_pi_over_3_quadrature": 0.338313868803218,
+  "v3_regular_ideal_tetrahedron_series": 1.0149416063988541,
+  "v3_regular_ideal_tetrahedron_quadrature": 1.014941606409654,
+  "v3_known": 1.0149416064096537,
+  "figure_eight_volume_series": 2.0298832127977082,
+  "figure_eight_volume_quadrature": 2.029883212819308,
+  "figure_eight_volume_known": 2.0298832128193074,
+  "checks": {
+    "series_tail_bound": 2.5e-06,
+    "series_vs_quadrature_abs_diff": 3.6000091796495326e-12,
+    "quadrature_richardson_error_estimate": 7.401486830834377e-18,
+    "v3_series_vs_known_abs_diff": 1.0799583449738748e-11,
+    "v3_quadrature_vs_known_abs_diff": 2.220446049250313e-16,
+    "fig8_series_vs_known_abs_diff": 2.1599166899477495e-11,
+    "lambda_pi_over_2": -1.942890293094024e-16,
+    "lambda_pi_minus_theta_plus_lambda_theta": 5.551115123125783e-16,
+    "grid_max_volume": 1.0149279739513126,
+    "grid_max_angles": [
+      1.0500000000000007,
+      1.0500000000000007,
+      1.0415926535897917
+    ],
+    "grid_max_not_above_v3_by_more_than_1e_6": true,
+    "cusp_shortest_length_sq": 1,
+    "cusp_meridian_length_sq": 1,
+    "cusp_longitude_length_sq": 12
+  },
+  "exact_arithmetic": {
+    "shape_z": "1/2 + (1/2)*sqrt(-3)",
+    "z_squared_minus_z_plus_1": "0 + (0)*sqrt(-3)",
+    "norm_z": "1",
+    "edge_parameters_all_equal_z": true,
+    "edge_angle_sum_over_pi": "2",
+    "cusp_tau": "0 + (2)*sqrt(-3)",
+    "cusp_tau_squared": "-12 + (0)*sqrt(-3)",
+    "cusp_minimal_polynomial": "tau^2 + 12 = 0",
+    "cusp_area": "2*sqrt(3)",
+    "slope_length_sq_form": "p^2 + 12*q^2",
+    "shortest_slopes": [
+      {
+        "p": -1,
+        "q": 0,
+        "length_sq": 1
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "length_sq": 1
+      },
+      {
+        "p": -2,
+        "q": 0,
+        "length_sq": 4
+      },
+      {
+        "p": 2,
+        "q": 0,
+        "length_sq": 4
+      },
+      {
+        "p": -3,
+        "q": 0,
+        "length_sq": 9
+      },
+      {
+        "p": 3,
+        "q": 0,
+        "length_sq": 9
+      },
+      {
+        "p": 0,
+        "q": -1,
+        "length_sq": 12
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "length_sq": 12
+      },
+      {
+        "p": -1,
+        "q": -1,
+        "length_sq": 13
+      },
+      {
+        "p": -1,
+        "q": 1,
+        "length_sq": 13
+      },
+      {
+        "p": 1,
+        "q": -1,
+        "length_sq": 13
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "length_sq": 13
+      }
+    ]
+  },
+  "toy_limits": [
+    "Verifies volume arithmetic for one finite volume cusped example only.",
+    "Does not prove tameness, discreteness, or completeness in general.",
+    "Geometrically infinite ends, the heart of tameness, are not modelled.",
+    "Grid maximisation is evidence at step 0.01, not a proof of maximality."
+  ]
+}
