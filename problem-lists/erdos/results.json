@@ -1,0 +1,23 @@
+{
+  "problem": "Erdos 647",
+  "question": "exists n > 24 with max_{m<n} (m + tau(m)) <= n + 2",
+  "N_checked_inclusive": 5000000,
+  "range_checked": "25 <= n <= 5000000",
+  "hits": [],
+  "hit_count": 0,
+  "smallest_margin_M_minus_n_plus_2": 1,
+  "margin_attained_at_n": 35,
+  "prefix_argmax_m_at_that_n": 30,
+  "tau_of_that_m": 8,
+  "prefix_max_at_that_n": 38,
+  "prefix_records_count": 163738,
+  "cross_check": {
+    "method": "trial division divisor count",
+    "prefix_m_checked": 2000,
+    "all_prefix_record_m_checked": 163738,
+    "all_agree": true
+  },
+  "known_small_case_note": "n <= 24 excluded by the problem statement; not tested as hits",
+  "claim": "none beyond the finite range above; no resolution, no novelty claim",
+  "runtime_seconds": 98.557
+}

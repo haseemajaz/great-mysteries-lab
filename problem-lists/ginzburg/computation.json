@@ -1,0 +1,53 @@
+{
+  "ai_declared": true,
+  "problem": "Ginzburg 2: high-temperature and room-temperature superconductivity",
+  "computation": "Weak coupling BCS universal ratio 2*Delta(0)/(kB*Tc) = 2*pi/exp(gamma)",
+  "gamma_euler_mascheroni": "0.57721566490153286060651209008240243104215933593992",
+  "ratio_decimal_50digit": "3.5277539777240913813853242690866790701720544579336",
+  "ratio_float": 3.527753977724091,
+  "Tc_prefactor_2exp_gamma_over_pi_decimal": "1.1338659173110975311157503448088410494048886241475",
+  "Tc_prefactor_float": 1.1338659173110976,
+  "numeric_gap_equation_rows": [
+    {
+      "lambda_N0V": 0.1,
+      "Delta0_over_hbar_omegaD": 9.079985971212217e-05,
+      "kB_Tc_over_hbar_omegaD": 5.147743300599929e-05,
+      "ratio_2Delta0_over_kB_Tc": 3.527753984995334
+    },
+    {
+      "lambda_N0V": 0.15,
+      "Delta0_over_hbar_omegaD": 0.0025452717249935374,
+      "kB_Tc_over_hbar_omegaD": 0.0014429960925572704,
+      "ratio_2Delta0_over_kB_Tc": 3.5277596912723714
+    },
+    {
+      "lambda_N0V": 0.2,
+      "Delta0_over_hbar_omegaD": 0.013476505830589089,
+      "kB_Tc_over_hbar_omegaD": 0.0076399284549116,
+      "ratio_2Delta0_over_kB_Tc": 3.5279141447784728
+    },
+    {
+      "lambda_N0V": 0.25,
+      "Delta0_over_hbar_omegaD": 0.03664357032586561,
+      "kB_Tc_over_hbar_omegaD": 0.020767478689713393,
+      "ratio_2Delta0_over_kB_Tc": 3.528937804473685
+    },
+    {
+      "lambda_N0V": 0.3,
+      "Delta0_over_hbar_omegaD": 0.07143890225624669,
+      "kB_Tc_over_hbar_omegaD": 0.04044952519083233,
+      "ratio_2Delta0_over_kB_Tc": 3.532249237498488
+    }
+  ],
+  "tin_example": {
+    "Tc_K": 3.72,
+    "kB_meV_per_K": 0.08617333262145178,
+    "predicted_2Delta0_meV": 1.1308737389761319,
+    "source_note": "Tc 3.72 K and 1.13 meV rounded value in search result giophysics.com, crawled 1 day before 2026-12-29 search"
+  },
+  "interpretation": "Material parameters cancel only in weak coupling s-wave BCS. Deviation in a real material does not falsify superconductivity, it falsifies weak coupling applicability for that material. Cuprate and hydride cases need separate mechanisms and data.",
+  "falsifier": "If a verified weak coupling s-wave superconductor with lambda much less than 1, clean tunnelling gap and Tc measured on same sample, gives ratio outside experimental error of 3.5277..., the weak coupling BCS derivation or its assumptions fail for that case.",
+  "solved": 0,
+  "claims": 0,
+  "spend_usd": 0
+}

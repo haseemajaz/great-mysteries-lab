@@ -1,0 +1,105 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "human_genetic_data_used": false,
+  "inputs": {
+    "worm_neurons": 302,
+    "worm_chemical_synapses_somatic": 6393,
+    "fly_neurons": 139255,
+    "fly_synapses_approx": 54500000,
+    "microns_cells_lower_bound": 200000,
+    "microns_synapses_approx": 523000000,
+    "microns_petabytes_decimal": 1.6,
+    "microns_fraction_of_mouse_brain_approx": 0.002,
+    "mouse_neurons_approx": 70000000,
+    "h01_cells_approx": 57000,
+    "h01_synapses_approx": 150000000,
+    "h01_petabytes_per_mm3_decimal": 1.4,
+    "human_neurons_approx": 86000000000,
+    "human_synapses_order_estimate": 100000000000000,
+    "human_brain_mm3_approx": 1200000,
+    "fly_proofreading_person_years_approx": 33
+  },
+  "exact_arithmetic": {
+    "synapses_per_neuron": {
+      "worm": {
+        "fraction": "6393/302",
+        "decimal": 21.16887417218543
+      },
+      "fly": {
+        "fraction": "10900000/27851",
+        "decimal": 391.3683530214355
+      },
+      "microns_per_cell_not_per_neuron": {
+        "fraction": "2615/1",
+        "decimal": 2615.0
+      },
+      "h01_per_cell_not_per_neuron": {
+        "fraction": "50000/19",
+        "decimal": 2631.5789473684213
+      },
+      "human_order_estimate": {
+        "fraction": "50000/43",
+        "decimal": 1162.7906976744187
+      }
+    },
+    "neuron_count_ratios": {
+      "fly_over_worm": {
+        "fraction": "139255/302",
+        "decimal": 461.1092715231788
+      },
+      "mouse_over_fly": {
+        "fraction": "14000000/27851",
+        "decimal": 502.67494883487126
+      },
+      "human_over_mouse": {
+        "fraction": "8600/7",
+        "decimal": 1228.5714285714287
+      },
+      "human_over_fly": {
+        "fraction": "17200000000/27851",
+        "decimal": 617572.0799971275
+      },
+      "human_over_worm": {
+        "fraction": "43000000000/151",
+        "decimal": 284768211.9205298
+      }
+    },
+    "naive_human_em_data_from_h01": {
+      "petabytes": 1680000.0,
+      "exabytes": 1680.0,
+      "zettabytes": 1.68,
+      "formula": "1.4 PB per mm3 times 1200000 mm3"
+    },
+    "naive_mouse_em_data_from_microns": {
+      "petabytes": 800.0,
+      "exabytes": 0.8,
+      "formula": "1.6 PB divided by 0.002"
+    },
+    "linear_proofreading_scaling": {
+      "minutes_per_fly_neuron": {
+        "fraction": "792000/27851",
+        "decimal": 28.43703996265843
+      },
+      "mouse_person_years_at_fly_rate": 16588.27331155075,
+      "human_person_years_at_fly_rate": 20379878.63990521,
+      "work_hours_per_person_year_assumption": 2000,
+      "note": "Linear extrapolation only. Automation, better segmentation, or lower proofreading standard breaks it. That break is the point to test."
+    },
+    "bare_synapse_list_16_bytes_each_assumption": {
+      "fly": {
+        "bytes": 872000000,
+        "terabytes_decimal": 0.000872,
+        "petabytes_decimal": 8.72e-07
+      },
+      "human_order": {
+        "bytes": 1600000000000000,
+        "terabytes_decimal": 1600.0,
+        "petabytes_decimal": 1.6
+      }
+    },
+    "identity_check": "fly/worm times mouse/fly times human/mouse equals human/worm, exact in rationals: PASS"
+  }
+}

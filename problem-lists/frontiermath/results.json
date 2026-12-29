@@ -1,0 +1,76 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "spend_usd": 0,
+  "note": "Original replica-style problems only. No FrontierMath problem used, entered, or solved.",
+  "problems": [
+    {
+      "id": "GML-FM-01",
+      "title": "Optimal-length 8-mark Golomb ruler",
+      "field": "combinatorics",
+      "tier_style": "Tier 1 to 2 style (construction, exact check)",
+      "statement": "Give 8 distinct integers a0<...<a7, a0=0, a7<=34, all 28 pairwise differences distinct.",
+      "candidate_format": "JSON list of 8 integers",
+      "pass_candidate_accepted": true,
+      "fail_candidates_rejected": [
+        true,
+        true,
+        true
+      ],
+      "n_fail_candidates": 3,
+      "demo_exact": true,
+      "verify_ms": 0.053,
+      "pass_candidate": [
+        0,
+        1,
+        4,
+        9,
+        15,
+        22,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "GML-FM-02",
+      "title": "Large fundamental unit, Pell equation x^2-61y^2=1",
+      "field": "number theory",
+      "tier_style": "Tier 2 style (exact integer, guess resistant)",
+      "statement": "Give integers (x,y), y>0, x^2-61y^2=1, 10^9<x<2*10^9.",
+      "candidate_format": "JSON list [x, y] of integers",
+      "pass_candidate_accepted": true,
+      "fail_candidates_rejected": [
+        true,
+        true,
+        true
+      ],
+      "n_fail_candidates": 3,
+      "demo_exact": true,
+      "verify_ms": 0.017,
+      "pass_candidate": [
+        1766319049,
+        226153980
+      ]
+    },
+    {
+      "id": "GML-FM-03",
+      "title": "Hadamard matrix of order 12",
+      "field": "combinatorics / linear algebra",
+      "tier_style": "Tier 1 to 2 style (matrix construction)",
+      "statement": "Give 12x12 matrix H, entries +1/-1, with H H^T = 12 I exactly.",
+      "candidate_format": "JSON list of 12 lists of 12 integers in {1,-1}",
+      "pass_candidate_accepted": true,
+      "fail_candidates_rejected": [
+        true,
+        true
+      ],
+      "n_fail_candidates": 2,
+      "demo_exact": true,
+      "verify_ms": 0.212,
+      "pass_candidate": "12x12 Paley matrix generated in code (see verifier_demo.py)"
+    }
+  ],
+  "all_demos_exact": true,
+  "pipeline_verdict": "PASS: verifier accepts exact constructions and rejects every near miss, no partial credit"
+}

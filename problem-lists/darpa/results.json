@@ -1,0 +1,63 @@
+{
+  "challenge": "DARPA 7, Occam's Razor in Many Dimensions (toy instance only)",
+  "n": 12,
+  "m_measurements": 5,
+  "k_sparsity": 2,
+  "matrix": "A[i][j] = (j+1)^i, i=0..4, j=0..11, exact integers",
+  "arithmetic": "exact rational (fractions.Fraction), no floating point",
+  "four_column_subsets_checked": 495,
+  "all_four_column_subsets_rank_4": true,
+  "planted_x_0based": {
+    "2": "3/2",
+    "9": "-5"
+  },
+  "measurements_y": [
+    "-7/2",
+    "-91/2",
+    "-973/2",
+    "-9919/2",
+    "-99757/2"
+  ],
+  "supports_size_le_2_searched": 78,
+  "exact_solutions_found": 1,
+  "recovered_support_0based": [
+    2,
+    9
+  ],
+  "recovered_values": [
+    "3/2",
+    "-5"
+  ],
+  "sharpness_k3": {
+    "claim": "m=5 cannot uniformly recover all 3-sparse vectors (2k=6>m)",
+    "null_vector_first_6_coords": [
+      "-1",
+      "5",
+      "-10",
+      "10",
+      "-5",
+      "1"
+    ],
+    "left_3sparse": {
+      "0": "-1",
+      "1": "5",
+      "2": "-10"
+    },
+    "right_3sparse": {
+      "3": "-10",
+      "4": "5",
+      "5": "-1"
+    },
+    "identical_measurements": [
+      "-6",
+      "-21",
+      "-71",
+      "-231",
+      "-731"
+    ],
+    "verified_exactly": true
+  },
+  "conclusion": "In this instance m=5 measurements uniquely and exactly recover every 2-sparse vector (spark condition verified on all 495 4-column subsets), and m=5 provably fails for 3-sparse vectors. Textbook threshold, small instance. No claim about Challenge 7 in general, noisy sensing, or efficient algorithms.",
+  "cost_usd": 0,
+  "solved_claims": 0
+}

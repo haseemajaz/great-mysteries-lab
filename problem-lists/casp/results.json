@@ -1,0 +1,71 @@
+{
+  "label": "SYNTHETIC ONLY, invented helix, no CASP target, no prediction",
+  "n_points": 50,
+  "units": "angstrom",
+  "definition": "Kabsch fit then mean percent within 1,2,4,8 A",
+  "cases": {
+    "identical": {
+      "rmsd_angstrom": 0.0,
+      "p1": 100.0,
+      "p2": 100.0,
+      "p4": 100.0,
+      "p8": 100.0,
+      "gdt_ts_style": 100.0,
+      "max_dev_angstrom": 0.0
+    },
+    "rigid_rotation_translation": {
+      "rmsd_angstrom": 0.0,
+      "p1": 100.0,
+      "p2": 100.0,
+      "p4": 100.0,
+      "p8": 100.0,
+      "gdt_ts_style": 100.0,
+      "max_dev_angstrom": 0.0
+    },
+    "gaussian_noise_sigma_0.5A_seed20261229": {
+      "rmsd_angstrom": 0.797075,
+      "p1": 78.0,
+      "p2": 100.0,
+      "p4": 100.0,
+      "p8": 100.0,
+      "gdt_ts_style": 94.5,
+      "max_dev_angstrom": 1.592271
+    },
+    "gaussian_noise_sigma_2A_seed20261229": {
+      "rmsd_angstrom": 3.331814,
+      "p1": 4.0,
+      "p2": 26.0,
+      "p4": 76.0,
+      "p8": 100.0,
+      "gdt_ts_style": 51.5,
+      "max_dev_angstrom": 6.122919
+    },
+    "second_half_shifted_6A_in_x": {
+      "rmsd_angstrom": 1.519213,
+      "p1": 40.0,
+      "p2": 78.0,
+      "p4": 100.0,
+      "p8": 100.0,
+      "gdt_ts_style": 79.5,
+      "max_dev_angstrom": 2.951478
+    },
+    "mirror_x_reflection_improper": {
+      "rmsd_angstrom": 3.23113,
+      "p1": 12.0,
+      "p2": 36.0,
+      "p4": 68.0,
+      "p8": 100.0,
+      "gdt_ts_style": 54.0,
+      "max_dev_angstrom": 4.571191
+    },
+    "z_stretched_10_percent": {
+      "rmsd_angstrom": 2.16461,
+      "p1": 28.0,
+      "p2": 52.0,
+      "p4": 100.0,
+      "p8": 100.0,
+      "gdt_ts_style": 70.0,
+      "max_dev_angstrom": 3.674146
+    }
+  }
+}

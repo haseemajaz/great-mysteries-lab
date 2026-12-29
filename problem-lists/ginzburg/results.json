@@ -1,0 +1,385 @@
+{
+  "ai_declared": true,
+  "lane": "Great Mysteries Lab problem-lists",
+  "list": "Ginzburg 30 problems in physics",
+  "date_run": "2026-12-29",
+  "solved": 0,
+  "claims": 0,
+  "spend_usd": 0,
+  "posting_submission_entry_signup_outreach": "none, local only",
+  "prizes": {
+    "dedicated_ginzburg_list_prize": "none found in sources checked, unverified, do not assume a prize exists",
+    "related_prizes_seen": [
+      "Nobel Prize in Physics 2003 to Ginzburg, Abrikosov, Leggett for superconductors and superfluids theory",
+      "Nobel Prize in Physics 2013 Englert and Higgs, Higgs boson found 2012",
+      "Nobel Prize in Physics 2017 Weiss, Barish, Thorne, gravitational waves detected 2015"
+    ],
+    "note": "These are honours for subproblems, not a payable prize for this catalogue. No entry made."
+  },
+  "three_great_problems_also_discussed": [
+    "increase in entropy, time irreversibility, time arrow",
+    "interpretation of nonrelativistic quantum mechanics",
+    "emergence of life and thought from physics alone"
+  ],
+  "problems": [
+    {
+      "n": 1,
+      "title": "Controlled nuclear fusion",
+      "status": "partial",
+      "verified_in_this_run": true,
+      "note": "NIF target gain above 1 first 5 Dec 2022, 3.15 MJ out / 2.05 MJ on target, record 8.6/2.08 MJ 7 Apr 2025 in sources; no net electricity, facility gain far below 1."
+    },
+    {
+      "n": 2,
+      "title": "High-temperature and room-temperature superconductivity",
+      "status": "open",
+      "verified_in_this_run": true,
+      "note": "Mechanism for cuprates still listed unsolved in source; LK-99 ambient claim refuted 2023 to 2024, Cu2S impurity. Hydride high Tc needs high pressure per source."
+    },
+    {
+      "n": 3,
+      "title": "Metallic hydrogen. Other exotic substances",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "No verified ambient metallic hydrogen in sources checked. Unverified."
+    },
+    {
+      "n": 4,
+      "title": "Two-dimensional electron liquid (anomalous Hall effect and other effects)",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Quantum Hall physics established, fractional and anomalous details remain active. Unverified in this run."
+    },
+    {
+      "n": 5,
+      "title": "Some questions of solid-state physics (heterostructures, quantum wells and dots, metal-dielectric transitions, charge- and spin-density waves, mesoscopics)",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Broad field, many devices, no single closure. Unverified."
+    },
+    {
+      "n": 6,
+      "title": "Second-order and related phase transitions. Cooling to superlow temperatures. Bose-Einstein condensation in gases",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "BEC in gases achieved in 1990s from general knowledge, critical phenomena remain. Unverified date in this run."
+    },
+    {
+      "n": 7,
+      "title": "Surface physics. Clusters",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Broad active field, no single closure. Unverified."
+    },
+    {
+      "n": 8,
+      "title": "Liquid crystals. Ferroelectrics. Ferrotoroics",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Broad active field. Unverified."
+    },
+    {
+      "n": 9,
+      "title": "Fullerenes. Nanotubes",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Discovered and applied, properties and scalable control remain. Unverified."
+    },
+    {
+      "n": 10,
+      "title": "Behavior of matter in superstrong magnetic fields",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "Magnetar and lab extreme fields remain frontier. Unverified."
+    },
+    {
+      "n": 11,
+      "title": "Nonlinear physics. Turbulence. Solitons. Chaos. Strange attractors",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "Turbulence closure remains open; related Navier-Stokes smoothness is a Millennium problem per source list page."
+    },
+    {
+      "n": 12,
+      "title": "X-ray lasers, gamma-ray lasers, superhigh-power lasers",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "X-ray free electron lasers exist from general knowledge, gamma-ray laser not established. Unverified."
+    },
+    {
+      "n": 13,
+      "title": "Superheavy elements. Exotic nuclei",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Elements to 118 named from general knowledge, island of stability and 119 plus open. Unverified."
+    },
+    {
+      "n": 14,
+      "title": "Mass spectrum. Quarks and gluons. Quantum chromodynamics. Quark-gluon plasma",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "QCD established, confinement proof, mass spectrum calculation and plasma details remain. Unverified."
+    },
+    {
+      "n": 15,
+      "title": "Unified theory of weak and electromagnetic interactions. W and Z bosons. Leptons",
+      "status": "partial",
+      "verified_in_this_run": true,
+      "note": "Electroweak unification and Higgs found 4 Jul 2012 in sources, Nobel 2013. Lepton flavour and masses remain."
+    },
+    {
+      "n": 16,
+      "title": "Standard Model. Grand unification. Superunification. Proton decay. Neutrino mass. Magnetic monopoles",
+      "status": "open",
+      "verified_in_this_run": true,
+      "note": "Higgs completed Standard Model particle set in sources; proton decay, monopoles, grand unification not established in sources checked."
+    },
+    {
+      "n": 17,
+      "title": "Fundamental length. Particle interaction at high and superhigh energies. Colliders",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "LHC operating, no fundamental length found. Unverified."
+    },
+    {
+      "n": 18,
+      "title": "Nonconservation of CP invariance",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "CP violation observed in mesons, baryon asymmetry explanation open. Unverified."
+    },
+    {
+      "n": 19,
+      "title": "Nonlinear phenomena in vacuum and in superstrong electromagnetic fields. Phase transitions in a vacuum",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "Vacuum birefringence hints, Schwinger pair creation not directly established. Unverified."
+    },
+    {
+      "n": 20,
+      "title": "Strings. M-theory",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "No experimental confirmation in sources checked. Unverified."
+    },
+    {
+      "n": 21,
+      "title": "Experimental verification of the general theory of relativity",
+      "status": "partial",
+      "verified_in_this_run": true,
+      "note": "Gravitational wave detection 14 Sep 2015 supports GR in sources; quantum gravity and strong field precision remain."
+    },
+    {
+      "n": 22,
+      "title": "Gravitational waves and their detection",
+      "status": "solved_as_stated",
+      "verified_in_this_run": true,
+      "note": "Direct detection 14 Sep 2015, Nobel Prize in Physics 2017 to Weiss, Barish, Thorne in sources. Astronomy continues, detection wording is met."
+    },
+    {
+      "n": 23,
+      "title": "Cosmological problem. Inflation. Lambda term and quintessence. Relationship between cosmology and high-energy physics",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "Dark energy nature and inflation mechanism open. Unverified."
+    },
+    {
+      "n": 24,
+      "title": "Neutron stars and pulsars. Supernova stars",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Many observed, equation of state and explosion mechanism details remain. Unverified."
+    },
+    {
+      "n": 25,
+      "title": "Black holes. Cosmic strings",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Black hole imaging and mergers from general knowledge, cosmic strings not confirmed. Unverified in this run."
+    },
+    {
+      "n": 26,
+      "title": "Quasars and galactic nuclei. Formation of galaxies",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "AGN model established, formation and feedback details remain. Unverified."
+    },
+    {
+      "n": 27,
+      "title": "Problem of dark matter (hidden mass) and its detection",
+      "status": "open",
+      "verified_in_this_run": true,
+      "note": "Nature of dark matter listed open in source list page; no direct detection established in sources checked."
+    },
+    {
+      "n": 28,
+      "title": "Origin of superhigh-energy cosmic rays",
+      "status": "open",
+      "verified_in_this_run": false,
+      "note": "Sources and acceleration limits remain debated. Unverified."
+    },
+    {
+      "n": 29,
+      "title": "Gamma-ray bursts. Hypernovae",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Long and short burst progenitor classes largely identified from general knowledge, details remain. Unverified."
+    },
+    {
+      "n": 30,
+      "title": "Neutrino physics and astronomy. Neutrino oscillations",
+      "status": "partial",
+      "verified_in_this_run": false,
+      "note": "Oscillations established from general knowledge, absolute mass, ordering, CP phase and Majorana nature remain. Unverified dates in this run."
+    }
+  ],
+  "status_counts": {
+    "open": 11,
+    "partial": 18,
+    "solved_as_stated": 1
+  },
+  "checkable_dents_ranked_usd0": [
+    {
+      "rank": 1,
+      "dent": "BCS ratio audit: exact ratio plus published Tc and gap table for weak coupling elements, flag strong coupling outliers",
+      "cost_usd": 0,
+      "check": "recompute ratio and residuals from cited table values",
+      "status": "seed done in compute.py, table audit next"
+    },
+    {
+      "rank": 2,
+      "dent": "Fusion gain audit: target gain versus facility gain arithmetic from public NIF numbers, Lawson style bookkeeping with units",
+      "cost_usd": 0,
+      "check": "3.15/2.05 and 8.6/2.08 and grid draw ratios recomputed",
+      "status": "not done"
+    },
+    {
+      "rank": 3,
+      "dent": "Neutrino oscillation probability exact two flavour computation and parameter sensitivity grid",
+      "cost_usd": 0,
+      "check": "probability bounded 0 to 1, limits at zero baseline",
+      "status": "not done"
+    },
+    {
+      "rank": 4,
+      "dent": "Gravitational wave chirp frequency evolution toy integration from public masses, compare scaling only",
+      "cost_usd": 0,
+      "check": "dimensional analysis and monotonic chirp",
+      "status": "not done"
+    },
+    {
+      "rank": 5,
+      "dent": "Turbulence Kolmogorov spectrum slope fit on a public open dataset with uncertainty",
+      "cost_usd": 0,
+      "check": "fit residuals and range sensitivity reported, no claim",
+      "status": "not done, needs dataset licence check first"
+    }
+  ],
+  "computation": {
+    "ai_declared": true,
+    "problem": "Ginzburg 2: high-temperature and room-temperature superconductivity",
+    "computation": "Weak coupling BCS universal ratio 2*Delta(0)/(kB*Tc) = 2*pi/exp(gamma)",
+    "gamma_euler_mascheroni": "0.57721566490153286060651209008240243104215933593992",
+    "ratio_decimal_50digit": "3.5277539777240913813853242690866790701720544579336",
+    "ratio_float": 3.527753977724091,
+    "Tc_prefactor_2exp_gamma_over_pi_decimal": "1.1338659173110975311157503448088410494048886241475",
+    "Tc_prefactor_float": 1.1338659173110976,
+    "numeric_gap_equation_rows": [
+      {
+        "lambda_N0V": 0.1,
+        "Delta0_over_hbar_omegaD": 9.079985971212217e-05,
+        "kB_Tc_over_hbar_omegaD": 5.147743300599929e-05,
+        "ratio_2Delta0_over_kB_Tc": 3.527753984995334
+      },
+      {
+        "lambda_N0V": 0.15,
+        "Delta0_over_hbar_omegaD": 0.0025452717249935374,
+        "kB_Tc_over_hbar_omegaD": 0.0014429960925572704,
+        "ratio_2Delta0_over_kB_Tc": 3.5277596912723714
+      },
+      {
+        "lambda_N0V": 0.2,
+        "Delta0_over_hbar_omegaD": 0.013476505830589089,
+        "kB_Tc_over_hbar_omegaD": 0.0076399284549116,
+        "ratio_2Delta0_over_kB_Tc": 3.5279141447784728
+      },
+      {
+        "lambda_N0V": 0.25,
+        "Delta0_over_hbar_omegaD": 0.03664357032586561,
+        "kB_Tc_over_hbar_omegaD": 0.020767478689713393,
+        "ratio_2Delta0_over_kB_Tc": 3.528937804473685
+      },
+      {
+        "lambda_N0V": 0.3,
+        "Delta0_over_hbar_omegaD": 0.07143890225624669,
+        "kB_Tc_over_hbar_omegaD": 0.04044952519083233,
+        "ratio_2Delta0_over_kB_Tc": 3.532249237498488
+      }
+    ],
+    "tin_example": {
+      "Tc_K": 3.72,
+      "kB_meV_per_K": 0.08617333262145178,
+      "predicted_2Delta0_meV": 1.1308737389761319,
+      "source_note": "Tc 3.72 K and 1.13 meV rounded value in search result giophysics.com, crawled 1 day before 2026-12-29 search"
+    },
+    "interpretation": "Material parameters cancel only in weak coupling s-wave BCS. Deviation in a real material does not falsify superconductivity, it falsifies weak coupling applicability for that material. Cuprate and hydride cases need separate mechanisms and data.",
+    "falsifier": "If a verified weak coupling s-wave superconductor with lambda much less than 1, clean tunnelling gap and Tc measured on same sample, gives ratio outside experimental error of 3.5277..., the weak coupling BCS derivation or its assumptions fail for that case.",
+    "solved": 0,
+    "claims": 0,
+    "spend_usd": 0
+  },
+  "falsifier": "If a verified weak coupling s-wave superconductor with lambda much less than 1, clean tunnelling gap and Tc measured on same sample, gives ratio outside experimental error of 3.5277..., the weak coupling BCS derivation or its assumptions fail for that case.",
+  "next_criterion": "Next dent passes only if it uses cited primary or reputable table values, shows residuals with units, and states what result would make us drop the interpretation. No solved claim without independent replication or peer reviewed source.",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spend_usd": 0,
+    "submissions": 0,
+    "postings": 0,
+    "signups": 0,
+    "outreach": 0
+  },
+  "sources": [
+    {
+      "name": "Vitaly Ginzburg, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vitaly_Ginzburg",
+      "date_note": "Page crawled 2026-12-27 00:46 UTC in browser.open; list 17 in 1971, 20 in 1985, 30 in 1999, Nobel lecture 2003, book 2005"
+    },
+    {
+      "name": "List of unsolved problems in physics, Wikipedia search result",
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_unsolved_problems_in_physics&printable=yes",
+      "date_note": "Search result last updated 97 days before 2026-12-29, crawled 87 days before; high Tc mechanism, dark matter, Navier-Stokes and Yang-Mills noted"
+    },
+    {
+      "name": "Ginzburg list reproduction, viXra PDF",
+      "url": "https://mail.vixra.org/pdf/1910.0388v1.pdf",
+      "date_note": "Search result cites Uspekhi Fizicheskikh Nauk 172 no 2, 2002, pp 213-219; low authority, used only as cross check of titles"
+    },
+    {
+      "name": "Gravitational waves and Higgs summary",
+      "url": "https://papex.org/blog/hypotheses-shared-before-the-evidence",
+      "date_note": "Checked 13 Oct 2026 per page; LIGO 14 Sep 2015, Nobel 2017, Higgs observed 2012"
+    },
+    {
+      "name": "NIF ignition summary",
+      "url": "https://cyphrq.com/posts/fusion-energy-progress/",
+      "date_note": "Last updated 44 days before 2026-12-29 search; LLNL figures 5 Dec 2022 and 7 Apr 2025, grid draw 300 to 400 MJ"
+    },
+    {
+      "name": "LK-99 replication, Superconductor Science and Technology 2024",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6668/ad2b78/ampdf",
+      "date_note": "Habamahoro et al 2024, 37 045004; anomalies from Cu2S impurity, not superconductivity"
+    },
+    {
+      "name": "BCS gap ratio source",
+      "url": "https://physics2u.com/vault/bcs-gap-equation.html",
+      "date_note": "Crawled 2 days before 2026-12-29 search; ratio 2 pi / exp(gamma) about 3.528"
+    },
+    {
+      "name": "BCS tin example",
+      "url": "https://giophysics.com/university-physics/topics/cooper-pairing-bcs-gap-and-high-tc/",
+      "date_note": "Crawled 1 day before search; Sn Tc 3.72 K, 2Delta 1.13 meV rounded"
+    }
+  ],
+  "honesty_note": "Statuses marked unverified are catalogue judgements from general knowledge, not live verified in this run. Only entries with verified_in_this_run true are tied to the sources above."
+}
