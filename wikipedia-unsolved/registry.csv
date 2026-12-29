@@ -1,0 +1,535 @@
+# Great Mysteries Lab Wikipedia unsolved registry, source https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics crawled 2026-12-29 04:48 UTC, read 29-30 Dec 2026
+# AI declared: Muse (Meta AI) prepared with Haseem Ajaz directing. Solved 0 claims 0 spent USD 0 earned USD 0. Dec 2026 AI claims provisional.
+id,category,subcategory,problem,status,prize,checkability,lab_coverage,notes
+WIKI-A-001,Algebra,number theory,Birch-Tate conjecture,open,none_known,formal_proof,none,K2 of number fields and zeta values
+WIKI-A-002,Algebra,polynomials,Casas-Alvero conjecture,open,none_known,finite_certificate,none,Counterexample polynomial would refute; proof needs theory
+WIKI-A-003,Algebra,matrices,Determinantal sum of normal matrices problem,open,none_known,formal_proof,none,Determinant inequality for sums of normal matrices
+WIKI-A-004,Algebra,topology and K-theory,Farrell-Jones conjecture,open,none_known,formal_proof,none,Assembly maps; many cases proved
+WIKI-A-005,Algebra,C-star algebras,Bost conjecture,open,none_known,formal_proof,none,Baum-Connes type assembly for groups
+WIKI-A-006,Algebra,lattices,Finite lattice representation problem,open,none_known,mixed,problem-lists,Covered in problem-lists birkhoff; finite cases checkable
+WIKI-A-007,Algebra,motivic cohomology,Goncharov conjecture,open,none_known,formal_proof,none,Motivic complexes and L values
+WIKI-A-008,Algebra,algebraic geometry,Green conjecture on Clifford index,open,none_known,formal_proof,none,Syzygies of curves; many cases proved
+WIKI-A-009,Algebra,differential algebra,Grothendieck-Katz p-curvature conjecture,open,none_known,formal_proof,none,Algebraicity of differential equations
+WIKI-A-010,Algebra,matrices,Hadamard matrix conjecture order 4k,partial,none_known,finite_certificate,none,Aug 2026 constructions below 2000 claimed; general case open; related Hadamard rows below
+WIKI-A-011,Algebra,matrices,Williamson matrices conjecture,open,none_known,finite_certificate,none,Would give Hadamard matrices; finite search per order
+WIKI-A-012,Algebra,design theory,Lander difference set conjecture,open,none_known,finite_certificate,none,Abelian difference sets; finite parameters checkable
+WIKI-A-013,Algebra,matrices,Ryser circulant Hadamard conjecture,open,none_known,finite_certificate,none,No circulant Hadamard matrix beyond trivial orders expected
+WIKI-A-014,Algebra,sequences,Barker sequence conjecture,open,none_known,finite_certificate,none,No Barker sequence beyond length 13 expected; search refutable
+WIKI-A-015,Algebra,matrices,Hadamard maximal determinant problem,open,none_known,computation,none,Exact maximum determinant per order; related Hadamard rows above
+WIKI-A-016,Algebra,algebraic geometry,Hilbert 15 Schubert calculus problem,open,none_known,formal_proof,problem-lists,Covered in problem-lists hilbert; rigorous Schubert foundations
+WIKI-A-017,Algebra,algebraic geometry,Hilbert 16 M-curves problem,open,none_known,mixed,problem-lists,Covered in problem-lists hilbert; overlaps Hilbert-Arnold row in Dynamical
+WIKI-A-018,Algebra,commutative algebra,Homological conjectures in commutative algebra,open,none_known,formal_proof,none,Bundled set of conjectures; split before any claim
+WIKI-A-019,Algebra,ring theory,Jacobson radical conjecture,open,none_known,formal_proof,none,Intersection of powers of Jacobson radical in Noetherian rings
+WIKI-A-020,Algebra,group rings,Kaplansky conjectures,open,none_known,mixed,none,"Bundled; unit, zero divisor and idempotent parts have different status"
+WIKI-A-021,Algebra,ring theory,Kothe conjecture,open,none_known,formal_proof,none,Nil one-sided ideals and nil radical
+WIKI-A-022,Algebra,commutative algebra,Monomial conjecture,open,none_known,formal_proof,none,Part of homological conjectures family; duplicate overlap flag
+WIKI-A-023,Algebra,number theory,Perfect cuboid problem,open,none_known,finite_certificate,none,Integer box with all diagonals integral; example would settle existence
+WIKI-A-024,Algebra,real algebra,Pierce-Birkhoff conjecture,open,none_known,finite_certificate,none,Piecewise polynomial functions; counterexample would refute
+WIKI-A-025,Algebra,matroids,Rota basis conjecture,open,none_known,finite_certificate,none,Finite counterexample or proof; many cases proved
+WIKI-A-026,Algebra,algebraic groups,Serre conjecture II,open,none_known,formal_proof,none,Galois cohomology of semisimple groups; distinct from Serre positivity
+WIKI-A-027,Algebra,representation theory,Serre positivity conjecture,open,none_known,formal_proof,none,Positivity in cluster and related settings; distinct from Serre II
+WIKI-A-028,Algebra,arithmetic geometry,Uniform boundedness conjecture for rational points,open,none_known,formal_proof,none,Bound by genus and degree over number fields
+WIKI-A-029,Algebra,matrices,Wild problems for matrix pairs,open,none_known,theory_only,none,Bundled classification problems; wildness is a meta classification
+WIKI-A-030,Algebra,commutative algebra,Zariski-Lipman conjecture,open,none_known,formal_proof,none,Derivations and smoothness
+WIKI-A-031,Algebra,quantum information,Zauner conjecture SIC-POVM,open,none_known,finite_certificate,none,Exact SIC in each dimension; finite certificate per dimension
+WIKI-A-032,Group theory,geometric group theory,Andrews-Curtis conjecture,open,none_known,finite_certificate,none,Counterexample presentation would refute
+WIKI-A-033,Group theory,finite groups,"Bounded Burnside problem B(2,5)",open,none_known,computation,none,Finiteness and order of 2-generator exponent 5 group
+WIKI-A-034,Group theory,finite groups,Guralnick-Thompson conjecture,open,none_known,formal_proof,none,Genus and generation of finite simple groups
+WIKI-A-035,Group theory,finite groups,Herzog-Schonheim conjecture,open,none_known,finite_certificate,none,Coset partitions; finite counterexample would refute
+WIKI-A-036,Group theory,Galois theory,Inverse Galois problem,open,none_known,mixed,none,Every finite group over rationals; explicit polynomials per group
+WIKI-A-037,Group theory,geometric group theory,Isomorphism problem for Coxeter groups,open,none_known,formal_proof,none,Classification of isomorphisms between Coxeter groups
+WIKI-A-038,Group theory,finite groups,Leinster groups infinite existence problem,open,none_known,finite_certificate,none,New Leinster group example would extend known finite list
+WIKI-A-039,Group theory,moonshine,Generalized moonshine conjecture,open,none_known,formal_proof,none,Monstrous moonshine generalisations
+WIKI-A-040,Group theory,geometric group theory,Finitely presented periodic group finiteness problem,open,none_known,formal_proof,none,Whether such a group must be finite
+WIKI-A-041,Group theory,symbolic dynamics,Surjunctive groups conjecture,open,none_known,formal_proof,none,Injective cellular automata over groups are surjective
+WIKI-A-042,Group theory,quasigroups,Loop and quasigroup problems,open,none_known,mixed,none,Bundled set; split before any claim
+WIKI-A-043,Representation theory,automorphic forms,Arthur conjectures,open,none_known,formal_proof,none,Bundled packet and multiplicity conjectures
+WIKI-A-044,Representation theory,finite groups,Dade conjecture,open,none_known,formal_proof,none,Alternating sum over chains of p-subgroups
+WIKI-A-045,Representation theory,algebraic groups,Demazure conjecture,open,none_known,formal_proof,none,Demazure modules and related character formulas
+WIKI-A-046,Representation theory,finite groups,McKay conjecture,open,none_known,formal_proof,none,Local-global character counts; major reductions proved
+WIKI-A-047,Analysis,complex analysis,Brennan conjecture,open,none_known,formal_proof,none,Integral means of conformal maps
+WIKI-A-048,Analysis,harmonic analysis,Fuglede spectral tiling conjecture,open,none_known,finite_certificate,none,Finite abelian cases checkable; general case needs proof
+WIKI-A-049,Analysis,complex analysis,Goodman conjecture on coefficients,open,none_known,formal_proof,none,Coefficients of multivalent functions
+WIKI-A-050,Analysis,numerical analysis,Kung-Traub conjecture,open,none_known,formal_proof,none,Optimal order of multipoint iteration methods
+WIKI-A-051,Analysis,number theory,Lehmer Mahler measure problem,open,none_known,finite_certificate,none,Smallest Mahler measure above 1; distinct from Lehmer pairs row
+WIKI-A-052,Analysis,complex analysis,Mean value problem,open,none_known,formal_proof,none,Harmonic functions with mean value property on domains
+WIKI-A-053,Analysis,PDE,Pompeiu problem,open,none_known,finite_certificate,none,Counterexample domain would refute; related to Schiffer conjecture
+WIKI-A-054,Analysis,complex analysis,Vitushkin conjecture,open,none_known,formal_proof,none,Analytic capacity and removable sets
+WIKI-A-055,Analysis,complex analysis,Landau constants Bloch exact value problem,open,none_known,formal_proof,none,Exact Bloch and Landau constants; distinct from Landau prime problems
+WIKI-A-056,Analysis,PDE,Euler equations regularity problem,open,none_known,formal_proof,none,Global regularity or blowup; distinct from Navier-Stokes Clay problem
+WIKI-A-057,Analysis,series,Flint Hills series convergence problem,open,none_known,computation,none,Convergence depends on Diophantine approximation of pi
+WIKI-A-058,Analysis,PDE,Vlasov-Maxwell regularity problem,open,none_known,formal_proof,none,Global smooth solutions for relativistic plasma equations
+WIKI-A-059,Analysis,number theory,Lehmer pairs infinite problem,open,none_known,formal_proof,none,Infinitely many Lehmer pairs; distinct from Mahler measure row
+WIKI-A-060,Combinatorics,posets,1/3-2/3 conjecture for posets,open,none_known,finite_certificate,none,Finite poset counterexample would refute
+WIKI-A-061,Combinatorics,matrices,Dittert conjecture,open,none_known,finite_certificate,none,Permanent maximisation; finite counterexample would refute
+WIKI-A-062,Combinatorics,design theory,Latin squares open problems,open,none_known,mixed,none,Bundled set; split by order and property before any claim
+WIKI-A-063,Combinatorics,Diophantine approximation,Lonely runner conjecture,open,none_known,mixed,problem-lists,Covered in problem-lists standalone; exact certificates for speed sets
+WIKI-A-064,Combinatorics,permutations,Superpermutations minimal length problem,open,none_known,computation,none,Exact minimum per n; finite search and bounds
+WIKI-A-065,Combinatorics,enumerative combinatorics,Map folding problems,open,none_known,computation,none,Bundled counting problems by stamp and map type
+WIKI-A-066,Combinatorics,discrete geometry,No-three-in-line problem,open,none_known,finite_certificate,none,Largest cap in grid per n; constructions are certificates
+WIKI-A-067,Combinatorics,additive combinatorics,Rudin conjecture squares in arithmetic progression,open,none_known,formal_proof,none,Squares in arithmetic progressions in sets
+WIKI-A-068,Combinatorics,set theory,Sunflower conjecture,open,USD 1000 Erdos problem 20,formal_proof,problem-lists,Covered in problem-lists erdos; improved bounds known
+WIKI-A-069,Combinatorics,set theory,Frankl union-closed sets conjecture,open,none_known,finite_certificate,none,Finite family counterexample would refute
+WIKI-A-070,Combinatorics,representation theory,Kronecker coefficients combinatorial interpretation,open,none_known,theory_only,none,Positive combinatorial rule sought; computation alone does not settle
+WIKI-A-071,Combinatorics,hypergraphs,Property B m(n) for n>=5,open,none_known,computation,none,Exact minimum edges forcing non-2-colourable n-uniform hypergraph
+WIKI-A-072,Combinatorics,Boolean functions,Dedekind numbers M(n) for n>=10,open,none_known,computation,none,Exact count of monotone Boolean functions
+WIKI-A-073,Combinatorics,Ramsey theory,"Ramsey numbers R(5,5) and asymptotics",open,none_known,mixed,hands-on,Covered in hands-on ramsey-python; bundled exact value plus asymptotics
+WIKI-A-074,Combinatorics,Ramsey theory,Van der Waerden numbers exact values,open,none_known,computation,none,Exact values grow fast; finite computation per parameters
+WIKI-A-075,Combinatorics,statistical mechanics,Self-avoiding walks model problems,open,none_known,mixed,none,Bundled exponents and universality questions
+WIKI-A-076,Dynamical systems,symplectic geometry,Arnold-Givental and Arnold conjectures,open,none_known,formal_proof,none,Bundled pair of symplectic fixed point conjectures
+WIKI-A-077,Dynamical systems,quantum chaos,Berry-Tabor conjecture,open,none_known,formal_proof,none,Level spacing in integrable quantum systems
+WIKI-A-078,Dynamical systems,ergodic theory,Banach ergodic problem simple Lebesgue spectrum,open,none_known,formal_proof,none,Existence of ergodic transformation with simple Lebesgue spectrum
+WIKI-A-079,Dynamical systems,billiards,Birkhoff billiard ellipse conjecture,open,none_known,formal_proof,none,Integrable convex billiards are ellipses
+WIKI-A-080,Dynamical systems,number theory,Collatz conjecture,open,none_known,mixed,problem-lists,Covered in problem-lists standalone; counterexample would be finite certificate
+WIKI-A-081,Dynamical systems,growth models,Eden model Lyapunov dimension problem,open,none_known,mixed,none,Exact shape and fluctuation exponents
+WIKI-A-082,Dynamical systems,complex dynamics,Fatou hyperbolic density conjecture,open,none_known,formal_proof,none,Hyperbolicity density in rational dynamics
+WIKI-A-083,Dynamical systems,ergodic theory,Furstenberg x2 x3 conjecture,open,none_known,formal_proof,none,Invariant measures for times 2 and times 3 maps
+WIKI-A-084,Dynamical systems,chaos,Kaplan-Yorke conjecture,open,none_known,formal_proof,none,Lyapunov dimension equals information dimension
+WIKI-A-085,Dynamical systems,homogeneous dynamics,Margulis measure classification conjecture,open,none_known,formal_proof,none,Classification of invariant measures in higher rank settings
+WIKI-A-086,Dynamical systems,ODE,Hilbert-Arnold limit cycles bound problem,open,none_known,formal_proof,problem-lists,Covered in problem-lists smale and hilbert; overlaps Hilbert 16 row
+WIKI-A-087,Dynamical systems,complex dynamics,MLC conjecture Mandelbrot set locally connected,open,none_known,formal_proof,problem-lists,Covered in problem-lists smale as part of hyperbolicity problem
+WIKI-A-088,Dynamical systems,billiards,Outer billiards unbounded orbits problem,open,none_known,mixed,none,Existence of unbounded orbits for convex tables
+WIKI-A-089,Dynamical systems,quantum chaos,Quantum unique ergodicity conjecture,open,none_known,formal_proof,none,Arithmetic case proved; general manifolds open
+WIKI-A-090,Dynamical systems,ergodic theory,Rokhlin multiple mixing problem,open,none_known,formal_proof,none,Mixing implies multiple mixing
+WIKI-A-091,Dynamical systems,billiards,Triangular billiards periodic trajectories problem,open,none_known,mixed,none,Periodic billiard paths in all triangles; obtuse case hard
+WIKI-A-092,Dynamical systems,symplectic geometry,Weinstein conjecture periodic orbits,open,none_known,formal_proof,none,Periodic Reeb orbits on contact manifolds; many cases proved
+WIKI-A-093,Dynamical systems,number theory,Juggler sequence termination problem,open,none_known,mixed,none,Counterexample orbit would refute; resembles Collatz row
+WIKI-A-094,Dynamical systems,control theory,Lyapunov second method scope problem,open,none_known,theory_only,none,Scope and converse questions; statement needs sharpening
+WIKI-A-095,Dynamical systems,cellular automata,Reversible cellular automaton 3d locally reversible problem,open,none_known,finite_certificate,none,Finite local rule counterexample or construction would settle cases
+WIKI-A-096,Games,puzzles,Sudoku number of unique solution grids problem,open,none_known,computation,none,Exact counts by grid type; distinct from minimal givens rows
+WIKI-A-097,Games,puzzles,Sudoku minimal number of givens for unique solution,open,none_known,computation,none,Known minimum 17 for standard Sudoku; variants open; check variant before claim
+WIKI-A-098,Games,puzzles,Sudoku maximum givens in a minimal puzzle,open,none_known,computation,none,Largest minimal uniquely solvable puzzle; distinct Sudoku rows above
+WIKI-A-099,Games,combinatorial games,Tic-tac-toe dimension threshold problem,open,none_known,computation,none,Hales-Jewett type threshold for higher dimensional boards
+WIKI-A-100,Games,board games,Chess perfect play outcome problem,open,none_known,computation,none,Game theoretic value of standard chess; computation infeasible at present
+WIKI-A-101,Games,board games,Go perfect komi problem,open,none_known,computation,none,Fair komi under perfect play by board size
+WIKI-A-102,Games,card games and caps,Set game cap set maximum problem,open,none_known,computation,none,Largest cap in finite geometry setting per dimension
+WIKI-A-103,Games,combinatorial games,Octal games nim sequence periodicity,open,none_known,finite_certificate,none,Period certificate per game; general periodicity open
+WIKI-A-104,Games,combinatorial games,Grundy game nim sequence periodicity,open,none_known,computation,none,Periodicity of Grundy splitting game sequence
+WIKI-A-105,Games,search games,Rendezvous problem,open,none_known,formal_proof,none,Optimal rendezvous search strategies
+partB-001,geometry,algebraic,Abundance conjecture,partial,none_known,theory_only,none,Known in low dimensions; general case open
+partB-002,geometry,algebraic,Bass conjecture on K-groups,open,none_known,theory_only,none,Finite generation of K-groups of rings of integers type statements
+partB-003,geometry,algebraic,Bass-Quillen conjecture,partial,none_known,theory_only,none,Known in many cases; general regular local ring case open
+partB-004,geometry,algebraic,Deligne conjectures (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work
+partB-005,geometry,algebraic,Deligne conjecture on Hochschild cohomology,partial,none_known,formal_proof,none,Hochschild cochain complex carries algebra structure up to homotopy; variants remain
+partB-006,geometry,algebraic,Dixmier conjecture for Weyl algebra n=1 and n=2,partial,none_known,formal_proof,none,FLAG: n>=3 claimed disproof 2026 in solved section; verify claim before use; n=1 and n=2 remain
+partB-007,geometry,algebraic,Froberg conjecture,partial,none_known,mixed,none,Hilbert series of generic forms; known in some cases; counterexample would be finite
+partB-008,geometry,algebraic,Fujita conjecture,partial,none_known,theory_only,none,Freeness and very ampleness bounds; known in low dimensions
+partB-009,geometry,algebraic,General elephant conjecture,partial,none_known,theory_only,none,Known in many cases; general statement open
+partB-010,geometry,algebraic,Hartshorne conjectures (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work
+partB-011,geometry,algebraic,Spherical and hyperbolic scissors congruence,open,none_known,formal_proof,none,DUPLICATE FLAG: duplicate of Hilbert third problem non-Euclidean partB-092; keep one canonical row
+partB-012,geometry,algebraic,Jacobian conjecture in dimension 2,partial,none_known,finite_certificate,problem-lists/smale,FLAG: higher dimension claimed disproof 2026 in solved section; verify claim before use; dimension 2 remains; a counterexample map is finitely checkable
+partB-013,geometry,algebraic,MNOP conjecture Gromov-Witten and Donaldson-Thomas correspondence,partial,none_known,theory_only,none,Proved in many cases; full generality open
+partB-014,geometry,algebraic,Nagata conjecture on curves,partial,none_known,mixed,none,Seshadri constants and curves through generic points; some cases known
+partB-015,geometry,algebraic,Nagata-Biran conjecture on Seshadri constants,open,none_known,mixed,none,Packing interpretation gives computational dents; proof is theoretical
+partB-016,geometry,algebraic,Nakai conjecture,partial,none_known,theory_only,none,Known in some dimensions; general case open
+partB-017,geometry,algebraic,Parshin conjecture,open,none_known,theory_only,none,K-theory of smooth projective varieties over finite fields
+partB-018,geometry,algebraic,Section conjecture,partial,none_known,theory_only,none,Anabelian geometry; known for some classes of curves
+partB-019,geometry,algebraic,Standard conjectures on algebraic cycles (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work; adjacent to Hodge lane but not covered by it
+partB-020,geometry,algebraic,Tate conjecture on algebraic cycles,partial,none_known,theory_only,none,Known in some cases; adjacent to Hodge lane but not covered by it
+partB-021,geometry,algebraic,Virasoro conjecture,partial,none_known,theory_only,none,Gromov-Witten theory; known in some cases
+partB-022,geometry,algebraic,Zariski multiplicity conjecture,partial,none_known,theory_only,none,Known in some dimensions
+partB-023,geometry,algebraic,Infinite flips in dimension greater than 3,open,none_known,theory_only,none,Termination of flips known in dimension 3; higher dimensions open
+partB-024,geometry,algebraic,Resolution of singularities in characteristic p,partial,none_known,theory_only,none,Known in low dimensions; general positive characteristic case open
+partB-025,geometry,covering_packing,Borsuk conjecture,partial,none_known,finite_certificate,none,False in high dimensions; remaining dimensions open; a counterexample set is finitely checkable
+partB-026,geometry,covering_packing,Rado conjecture on covering squares,open,none_known,mixed,none,"Covering a square by smaller squares; explicit coverings checkable, optimality needs proof"
+partB-027,geometry,covering_packing,Erdos-Oler conjecture on circle packing,partial,none_known,mixed,none,Optimal packing of equal circles in a triangle type bounds
+partB-028,geometry,covering_packing,Disk covering problem r(n),partial,none_known,computation,none,Smallest disk covering n unit disks; exact values known only for small n; candidate configurations computable
+partB-029,geometry,covering_packing,Kissing number in other dimensions,partial,none_known,mixed,none,"Exact values known in few dimensions; explicit configurations checkable, upper bounds need proof"
+partB-030,geometry,covering_packing,Reinhardt conjecture smoothed octagon,open,none_known,mixed,none,"Worst packing shape in the plane; candidate shape computable, optimality needs proof"
+partB-031,geometry,covering_packing,Sphere packing in other dimensions,partial,none_known,mixed,none,"Solved in dimensions 3, 8 and 24; other dimensions open"
+partB-032,geometry,covering_packing,Square packing wasted space,partial,none_known,computation,none,Packing unit squares in a square; exact optima known for small n; search and certificates possible for fixed n
+partB-033,geometry,covering_packing,Ulam worst packing solid conjecture,open,none_known,mixed,none,Sphere conjectured worst packing convex solid in 3 dimensions
+partB-034,geometry,covering_packing,Tammes problem for nodes greater than 14 except 24,partial,none_known,computation,none,Exact solutions known up to 14 and for 24 points; fixed n candidates computable and checkable
+partB-035,geometry,differential,Differential Poincare conjecture in remaining dimensions,partial,none_known,theory_only,none,Exotic spheres and smooth structures; adjacent to millennium poincare lane but not covered by it
+partB-036,geometry,differential,Spherical Bernstein problem,partial,none_known,formal_proof,none,Known in some dimensions
+partB-037,geometry,differential,Caratheodory conjecture on umbilical points,partial,none_known,formal_proof,none,FLAG: C4 case claimed 2025 in solved section; verify claim before use; general case open
+partB-038,geometry,differential,Cartan-Hadamard conjecture isoperimetric inequality,partial,none_known,formal_proof,none,Known in low dimensions
+partB-039,geometry,differential,Chern conjecture on affine Euler characteristic,partial,none_known,formal_proof,none,Known in some cases
+partB-040,geometry,differential,Chern conjectures on hypersurfaces in spheres (bundled),partial,none_known,formal_proof,none,Bundled entry; split into individual conjectures before work
+partB-041,geometry,differential,Closed curve conditions problem,open,none_known,formal_proof,none,Conditions for a closed curve in space; formulation varies by source
+partB-042,geometry,differential,Filling area conjecture hemisphere,partial,none_known,formal_proof,none,Known in some cases
+partB-043,geometry,differential,Hopf conjectures on curvature and Euler characteristic (bundled),partial,none_known,formal_proof,none,Bundled entry; split into individual conjectures before work
+partB-044,geometry,differential,Landsberg-Berwald problem,open,none_known,formal_proof,none,Finsler geometry; Landsberg spaces that are not Berwald
+partB-045,geometry,differential,Osserman conjecture,partial,none_known,formal_proof,none,Known in many dimensions
+partB-046,geometry,differential,Yau conjecture on first eigenvalue,partial,none_known,formal_proof,none,Known in some cases; eigenvalue bounds for minimal hypersurfaces
+partB-047,geometry,differential,Kao-Lai-Osting conjecture on torus eigenvalue,partial,none_known,mixed,none,k=1 theorem; k=2 preprint 2026 to verify; k>=3 open
+partB-048,geometry,discrete,Big-line-big-clique conjecture,open,none_known,finite_certificate,none,A finite counterexample configuration would be checkable
+partB-049,geometry,discrete,Dirac-Motzkin conjecture on ordinary lines,partial,none_known,finite_certificate,none,Lower bound on ordinary lines; extremal configurations finite and checkable
+partB-050,geometry,discrete,General realizability problem acoptic polyhedra,open,none_known,finite_certificate,none,Realizability of acoptic polyhedra; a realization is finitely checkable
+partB-051,geometry,discrete,Hadwiger conjecture on covering convex bodies,partial,none_known,mixed,none,Covering number of convex bodies; known in plane and special cases; explicit coverings checkable
+partB-052,geometry,discrete,Happy ending problem for arbitrary n,partial,none_known,mixed,none,Exact values known for small n; general formula open; fixed n configurations and searches finite
+partB-053,geometry,discrete,Heilbronn triangle problem bounds,partial,none_known,mixed,none,Bounds known; exact asymptotics open; fixed n point sets computable
+partB-054,geometry,discrete,Kalai conjecture on 3-dimensional centrally symmetric polytopes,open,none_known,finite_certificate,none,A counterexample polytope would be finitely checkable
+partB-055,geometry,discrete,Kobon triangle problem,partial,none_known,finite_certificate,none,Maximum non-overlapping triangles from line arrangements; exact for small n; arrangements finitely checkable
+partB-056,geometry,discrete,Kusner conjecture equidistant sets in L1,partial,none_known,finite_certificate,none,Equidistant sets in Manhattan metric; explicit sets checkable
+partB-057,geometry,discrete,McMullen problem projective convex position,partial,none_known,finite_certificate,none,Largest set in general position with no large convex subset; configurations finite
+partB-058,geometry,discrete,Opaque forest problem,partial,none_known,mixed,none,"Shortest opaque forest for a region; candidate forests computable, optimality needs proof"
+partB-059,geometry,discrete,Orchard planting problem 3-point lines,partial,none_known,finite_certificate,none,Maximum 3-point lines for n points; constructions finite and checkable for fixed n
+partB-060,geometry,discrete,Unit distances problem maximum,partial,none_known,mixed,none,"Maximum unit distances among n points; constructions finite, general bound open"
+partB-061,geometry,discrete,k-sets and halving lines bounds,partial,none_known,mixed,none,Bounds known; exact maxima open in general; fixed n configurations finite
+partB-062,geometry,discrete,Rectilinear crossing number versus halving lines,open,none_known,mixed,none,Relation between crossing number and halving lines; fixed n values computable
+partB-063,geometry,discrete,Tripod packing in a cube,partial,none_known,computation,none,Largest tripod fitting in a unit cube; candidate placements computable
+partB-064,geometry,euclidean,Atiyah conjecture on configurations,partial,none_known,finite_certificate,none,Determinant and configuration statements; finite configurations checkable
+partB-065,geometry,euclidean,Bellman lost in forest problem,partial,none_known,mixed,none,Shortest escape path for unknown position and orientation; solved for some shapes
+partB-066,geometry,euclidean,Borromean rings from non-circular unknots,open,none_known,finite_certificate,none,Whether Borromean rings can be built from congruent non-circular unknots; explicit construction checkable
+partB-067,geometry,euclidean,Connelly blooming net conjecture,open,none_known,finite_certificate,none,Blooming of polyhedral nets; explicit blooming motion checkable
+partB-068,geometry,euclidean,Danzer problem and Conway dead fly problem,partial,none_known,mixed,none,Danzer sets and density; bounds known; finite point sets checkable
+partB-069,geometry,euclidean,Dissection into orthoschemes,partial,none_known,finite_certificate,none,Which simplices dissect into orthoschemes; explicit dissections checkable
+partB-070,geometry,euclidean,Ehrhart volume conjecture,partial,none_known,mixed,none,Volume bound for lattice-free convex bodies; known in some cases
+partB-071,geometry,euclidean,Falconer distance set problem,partial,none_known,formal_proof,none,Hausdorff dimension threshold for distance sets; bounds known
+partB-072,geometry,euclidean,Hermite constants in other dimensions,partial,none_known,mixed,none,Exact values known in few dimensions; lattice candidates computable
+partB-073,geometry,euclidean,Holyhedron minimum faces,partial,none_known,finite_certificate,none,Holyhedron with fewest faces; explicit polyhedron checkable; lower bound needs proof
+partB-074,geometry,euclidean,Inscribed square problem Toeplitz,partial,none_known,formal_proof,none,Known for many curve classes; general Jordan curve case open
+partB-075,geometry,euclidean,Kakeya dimension conjecture,partial,none_known,formal_proof,none,3 dimensions proved 2025 per task note; higher dimensions open
+partB-076,geometry,euclidean,Kelvin problem Weaire-Phelan optimality,open,none_known,mixed,none,"Weaire-Phelan structure conjectured optimal foam; candidate structures computable, optimality needs proof"
+partB-077,geometry,euclidean,Lebesgue universal covering problem,partial,none_known,mixed,none,Smallest universal cover; bounds known; candidate covers checkable
+partB-078,geometry,euclidean,Mahler volume product conjecture,partial,none_known,mixed,none,Known in plane and some cases; candidate bodies computable
+partB-079,geometry,euclidean,Meissner bodies minimum volume constant width,open,none_known,mixed,none,Meissner bodies conjectured volume minimizers among constant width bodies
+partB-080,geometry,euclidean,Moser worm problem,partial,none_known,mixed,none,Smallest universal cover for unit length curves; bounds known; candidate covers checkable
+partB-081,geometry,euclidean,Moving sofa problem,open,none_known,mixed,none,"Largest sofa moving around a corner; candidate shapes computable, optimality needs proof"
+partB-082,geometry,euclidean,Parallelohedron spherical tiling patches problem,open,none_known,finite_certificate,none,Spherical tiling patches from parallelohedra; explicit patches checkable
+partB-083,geometry,euclidean,Parallelohedron Voronoi affine conjecture,partial,none_known,formal_proof,none,Every parallelohedron is an affine image of a Voronoi parallelohedron type statement; known in low dimensions
+partB-084,geometry,euclidean,Ropelength general expression,open,none_known,mixed,none,No general formula for minimum ropelength of a knot type
+partB-085,geometry,euclidean,Ropelength lower bound constant,partial,none_known,mixed,none,Best constant in ropelength lower bounds open; bounds known
+partB-086,geometry,euclidean,Ropelength upper bound linear,partial,none_known,mixed,none,Linear upper bound constants open; explicit embeddings computable
+partB-087,geometry,euclidean,Ropelength of open knots and ends,open,none_known,mixed,none,Ropelength behaviour for open knots and end conditions
+partB-088,geometry,euclidean,Shephard problem Durer net unfolding,partial,none_known,finite_certificate,none,"Every convex polyhedron has an edge unfolding; explicit unfoldings checkable, general proof open"
+partB-089,geometry,euclidean,Non-convex polyhedron with more than 7 faces pairwise sharing an edge,open,none_known,finite_certificate,none,Existence question; an explicit example would be finitely checkable
+partB-090,geometry,euclidean,Thomson problem sphere energy,partial,none_known,computation,none,Minimum energy of n electrons on a sphere; exact only for small n; fixed n candidates computable
+partB-091,geometry,euclidean,Classification of convex uniform 5-polytopes,open,none_known,mixed,none,Enumeration and classification open; candidate polytopes checkable
+partB-092,geometry,non_euclidean,Hilbert third problem in non-Euclidean geometry,duplicate_of_partB-011,none_known,formal_proof,none,DUPLICATE FLAG: duplicate of spherical and hyperbolic scissors congruence partB-011; keep one canonical row
+C001,graph_theory,algebraic,Babai invariant groups conjecture,open,none_known,formal_proof,none,Whether invariant groups of graphs have bounded composition factors in the Babai sense; counterexample would be finite but search space is not bounded a priori
+C002,graph_theory,algebraic,Brouwer Laplacian eigenvalue sums conjecture,open,none_known,mixed,none,"Sum of largest k Laplacian eigenvalues at most edges plus k(k+1)/2; finite counterexample checkable, general proof needed"
+C003,graph_theory,games_on_graphs,Gamma-theta eternal domination conjecture,open,none_known,finite_certificate,none,Eternal domination number equals clique cover related theta parameter for all graphs; finite counterexample possible
+C004,graph_theory,games_on_graphs,Graham pebbling Cartesian product conjecture,open,none_known,finite_certificate,none,Pebbling number of Cartesian product bounded by product of pebbling numbers; finite counterexample possible
+C005,graph_theory,games_on_graphs,Target pebbling single vertex conjecture,open,none_known,finite_certificate,none,Target pebbling bound when all pebbles must reach one specified vertex
+C006,graph_theory,games_on_graphs,Meyniel cop number conjecture,open,none_known,mixed,none,Cop number of connected n vertex graph is O(sqrt n); asymptotic statement
+C007,graph_theory,games_on_graphs,Vertex coloring game k to k+1 conjecture,open,none_known,finite_certificate,none,Game chromatic number exceeds ordinary chromatic number by at most one in the stated form
+C008,graph_theory,coloring_labeling,1-factorization of regular graphs conjecture,open,none_known,mixed,none,Edge colouring and 1-factorization bounds for regular graphs in the stated degree range
+C009,graph_theory,coloring_labeling,Perfect 1-factorization of complete graphs conjecture,open,none_known,mixed,none,Every 1-factorization of K_{2n} has a perfect pair of 1-factors for n beyond small cases
+C010,graph_theory,coloring_labeling,Cereceda coloring diameter degenerate graphs conjecture,open,none_known,mixed,none,Reconfiguration diameter bound for colourings of degenerate graphs
+C011,graph_theory,coloring_labeling,Earth-Moon biplanar chromatic number problem,open,none_known,finite_certificate,none,Chromatic number of union of two planar graphs; known bounds leave a small finite gap in colours
+C012,graph_theory,coloring_labeling,Erdos-Faber-Lovasz clique unions conjecture,partially_resolved,historical_erdos_reward_reported_current_route_not_verified,mixed,none,"Union of n cliques of size n pairwise sharing at most one vertex is n colourable; proved for sufficiently large n, intermediate finite range remains in standard accounts"
+C013,graph_theory,coloring_labeling,Graceful tree conjecture,open,none_known,finite_certificate,none,"Every tree has a graceful labelling; each finite tree is checkable, universal statement is not"
+C014,graph_theory,coloring_labeling,Rosa triangular cacti graceful labelling conjecture,open,none_known,finite_certificate,none,Triangular cacti are graceful in the Rosa form
+C015,graph_theory,coloring_labeling,Gyarfas-Sumner chi-bounded conjecture,open,none_known,formal_proof,none,"For fixed tree H, H-free graphs are chi-bounded; proved for many H, not all"
+C016,graph_theory,coloring_labeling,Hadwiger minor coloring conjecture,open,none_known,formal_proof,none,K_t minor free graphs are (t-1) colourable; major open general case
+C017,graph_theory,coloring_labeling,Hadwiger-Nelson unit distance chromatic number problem,open,none_known,finite_certificate,none,"Chromatic number of plane unit distance graph; known between 4 and 7 in standard accounts, finite unit distance graphs give lower bounds"
+C018,graph_theory,coloring_labeling,List coloring edge conjecture,open,none_known,mixed,none,List chromatic index equals chromatic index for multigraphs in the stated form
+C019,graph_theory,coloring_labeling,Overfull class 2 conjecture,open,none_known,mixed,none,Overfull condition characterises class 2 graphs in the stated degree range
+C020,graph_theory,coloring_labeling,Total coloring Behzad-Vizing conjecture,open,none_known,mixed,none,Total chromatic number at most Delta plus 2
+C021,graph_theory,drawing_embedding,Albertson crossing number conjecture,open,none_known,mixed,none,Crossing number at least that of complete graph on chromatic number of vertices
+C022,graph_theory,drawing_embedding,Conway thrackle conjecture,open,conway_1000_usd_historical_offer_verify_current_claim_route,finite_certificate,none,Thrackle has at most as many edges as vertices; finite counterexample drawing would refute
+C023,graph_theory,drawing_embedding,GNRS l1 embedding conjecture,open,none_known,formal_proof,none,Minor closed families embed into l1 with bounded distortion in Goemans-Linial form
+C024,graph_theory,drawing_embedding,Harborth integer edge planar graph problem,open,none_known,mixed,none,Which planar graphs have integer edge lengths in a straight line drawing; characterisation open
+C025,graph_theory,drawing_embedding,Negami projective planar cover conjecture,open,none_known,mixed,none,Graphs with projective planar covers are projective planar in the stated covering form
+C026,graph_theory,drawing_embedding,Strong Papadimitriou-Ratajczak greedy embedding conjecture,open,none_known,mixed,none,Strong form of greedy embedding of planar triangulations and related graphs
+C027,graph_theory,drawing_embedding,Turan brick factory Zarankiewicz crossing problem,open,none_known,mixed,none,Crossing number of complete bipartite graphs equals Zarankiewicz number
+C028,graph_theory,drawing_embedding,Guy complete graph crossing number conjecture,open,none_known,mixed,none,Crossing number formula for complete graphs
+C029,graph_theory,drawing_embedding,Universal point sets subquadratic planar graphs problem,open,none_known,mixed,none,Subquadratic size universal point set for planar graphs; existence and size bounds open
+C030,graph_theory,restriction_parameters,Conference graph existence problem,open,none_known,mixed,none,Existence of conference graphs for admissible parameters beyond known constructions
+C031,graph_theory,restriction_parameters,"Conway 99-graph SRG(99,14,1,2) existence problem",open,conway_1000_usd_historical_offer_verify_current_claim_route,finite_certificate,none,"Strongly regular graph with parameters 99 14 1 2; a single explicit graph would be a finite certificate, nonexistence needs proof"
+C032,graph_theory,restriction_parameters,Degree diameter largest graph problem,open,none_known,mixed,none,Largest order of graph with given degree and diameter; many parameter pairs unresolved
+C033,graph_theory,restriction_parameters,Jorgensen K6 minor apex conjecture,open,none_known,mixed,none,K6 minor free graphs have apex structure in Jorgensen form
+C034,graph_theory,restriction_parameters,Moore graph degree 57 girth 5 existence problem,open,none_known,finite_certificate,none,Existence of Moore graph of degree 57 and girth 5; explicit graph would certify existence
+C035,graph_theory,restriction_parameters,Strongly regular geodetic graphs classification problem,open,none_known,mixed,none,Classification and existence of strongly regular geodetic graphs beyond known families
+C036,graph_theory,subgraphs,Barnette Hamiltonian cubic bipartite planar conjecture,open,none_known,mixed,none,Every cubic bipartite planar 3-connected graph is Hamiltonian
+C037,graph_theory,subgraphs,Gilbert-Pollak Steiner ratio conjecture,open,none_known,mixed,none,"Steiner ratio in Euclidean plane equals sqrt(3)/2; partial progress known, full statement historically open in standard lists"
+C038,graph_theory,subgraphs,Chvatal toughness Hamiltonian conjecture,open,none_known,mixed,none,Sufficient toughness threshold forcing Hamiltonicity
+C039,graph_theory,subgraphs,Cycle double cover conjecture,open,none_known,mixed,none,Every bridgeless graph has a cycle double cover
+C040,graph_theory,subgraphs,Erdos-Gyarfas power of two cycles in cubic graphs conjecture,open,none_known,finite_certificate,mathematics_lane,Every cubic graph contains a cycle whose length is a power of two
+C041,graph_theory,subgraphs,Erdos-Hajnal forbidden induced subgraph conjecture,open,none_known,formal_proof,none,Polynomial chi bound for graphs excluding a fixed induced subgraph; proved for some forbidden graphs
+C042,graph_theory,subgraphs,Grunbaum-Nash-Williams toroidal Hamiltonian conjecture,open,none_known,mixed,none,Hamiltonian cycles in toroidal triangulations in the stated form
+C043,graph_theory,subgraphs,Linear arboricity paths conjecture,open,none_known,mixed,none,Linear arboricity bound ceil((Delta+1)/2) in the stated form
+C044,graph_theory,subgraphs,Lovasz Hamiltonian symmetric graphs conjecture,open,none_known,mixed,none,"Connected vertex transitive graphs have Hamiltonian path, with Hamiltonian cycle form for many cases"
+C045,graph_theory,subgraphs,Oberwolfach decomposition problem,open,none_known,mixed,none,"Decomposition of complete graphs into given 2-regular spanning subgraphs; many cases resolved, general form tracked as open in lists"
+C046,graph_theory,subgraphs,Pathwidth of cubic graphs maximum problem,open,none_known,computation,none,Maximum pathwidth of cubic graphs on n vertices and exact extremal structure
+C047,graph_theory,subgraphs,Graph reconstruction and digraph reconstruction conjectures,open,none_known,mixed,none,Graphs and digraphs determined by vertex deleted subgraphs; digraph form has counterexamples in some variants so exact variant matters
+C048,graph_theory,subgraphs,Snake in the box induced path hypercube problem,open,none_known,computation,none,Longest induced path in hypercube; exact values unknown for larger dimensions
+C049,graph_theory,subgraphs,Sumner tournament oriented tree conjecture,open,none_known,mixed,none,Every tournament on 2n-2 vertices contains every oriented tree on n vertices; large n progress known
+C050,graph_theory,subgraphs,Szymanski hypercube routing conjecture,open,none_known,mixed,none,Permutation routing on hypercube by dimension order variants; exact form and dimension range matter
+C051,graph_theory,subgraphs,Tuza triangles hitting edges conjecture,open,none_known,mixed,none,Edges needed to hit all triangles at most twice size of maximum triangle packing
+C052,graph_theory,subgraphs,Unfriendly partition countable graphs conjecture,open,none_known,formal_proof,none,"Countable graphs have unfriendly partition; finite case known, infinite case is the issue"
+C053,graph_theory,subgraphs,Vizing domination Cartesian product conjecture,open,none_known,mixed,none,Domination number of Cartesian product at least product of domination numbers
+C054,graph_theory,subgraphs,Walecki hypergraph Hamiltonian tight cycles problem,open,none_known,mixed,none,Hamiltonian tight cycle decomposition of complete hypergraphs in Walecki form
+C055,graph_theory,subgraphs,Zarankiewicz bipartite edges problem,open,none_known,computation,none,"Maximum edges in bipartite graph with no complete bipartite subgraph K_{s,t}; exact values mostly unknown"
+C056,graph_theory,word_representation,Word representation copies greater than floor(n/2) problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C057,graph_theory,word_representation,Characterise non-word-representable planar graphs problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C058,graph_theory,word_representation,Forbidden induced subgraphs characterisation of word-representable graphs problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C059,graph_theory,word_representation,Near-triangulations K4 characterisation word representation problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C060,graph_theory,word_representation,Representation number 3 classification problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C061,graph_theory,word_representation,Crown graphs longest word-representants bipartite problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C062,graph_theory,word_representation,Line graph non-word-representable characterisation problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C063,graph_theory,word_representation,Hard graph problems via word representations problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C064,graph_theory,miscellaneous,Delta conjecture rainbow triangle problem,open,none_known,mixed,none,Rainbow triangle and delta system form as listed; exact variant must be pinned before work
+C065,graph_theory,miscellaneous,Imbalance graphic multiset problem,open,none_known,mixed,none,Which imbalance multisets are graphic in the stated sense
+C066,graph_theory,miscellaneous,Implicit graph hereditary classes problem,open,none_known,formal_proof,none,Implicit representation of hereditary graph classes and label size bounds
+C067,graph_theory,miscellaneous,Ryser matching transversal hypergraph conjecture,open,none_known,mixed,none,"Matching and transversal numbers in r-partite hypergraphs, tau at most (r-1) nu form"
+C068,graph_theory,miscellaneous,Second neighborhood oriented graphs conjecture,open,none_known,mixed,none,Every oriented graph has a vertex whose second out-neighbourhood is at least its first
+C069,graph_theory,miscellaneous,Sidorenko homomorphism densities conjecture,open,none_known,formal_proof,none,Homomorphism density lower bound for bipartite graphs in Sidorenko form
+C070,graph_theory,miscellaneous,Teschner bondage number conjecture,open,none_known,mixed,none,Bondage number bound in terms of maximum degree
+C071,graph_theory,miscellaneous,Tutte nowhere-zero 5-flow conjecture,open,none_known,mixed,none,Every bridgeless graph has a nowhere-zero 5-flow
+C072,graph_theory,miscellaneous,Tutte Petersen-minor-free 4-flow conjecture,open,none_known,mixed,none,Bridgeless Petersen minor free graphs have nowhere-zero 4-flow
+C073,graph_theory,miscellaneous,Woodall dicut dijoins conjecture,open,none_known,mixed,none,Dicut packing and dijoin covering bound in directed graphs
+C074,model_theory,model_theory,Cherlin-Zilber conjecture,open,none_known,theory_only,none,Infinite simple groups of finite Morley rank are algebraic groups over algebraically closed fields
+C075,model_theory,model_theory,Generalized star height problem,open,none_known,theory_only,none,Decidability and characterisation for generalized star height of regular languages
+C076,model_theory,model_theory,Hilbert tenth problem over number fields,open,none_known,theory_only,none,Decidability of Diophantine equations over rings of integers of number fields; varies by field
+C077,model_theory,model_theory,Kueker conjecture,open,none_known,theory_only,none,Uncountably categorical theories and finite language or related Kueker form as listed
+C078,model_theory,model_theory,Main gap bundled problems,open,none_known,theory_only,none,Bundled main gap and structure theory questions for first order theories as listed
+C079,model_theory,model_theory,"Shelah categoricity conjecture for L_{omega1,omega}",open,none_known,theory_only,none,"Categoricity transfer in infinitary logic L_{omega1,omega}"
+C080,model_theory,model_theory,Shelah eventual categoricity conjecture for AECs,open,none_known,theory_only,none,Eventual categoricity in abstract elementary classes above a threshold cardinal
+C081,model_theory,model_theory,Stable field separably closed conjecture,open,none_known,theory_only,none,Stable fields are separably closed in the stated form
+C082,model_theory,model_theory,Stable forking conjecture,open,none_known,theory_only,none,Forking equals dividing in stable theories in the relevant form as listed
+C083,model_theory,model_theory,Tarski exponential function decidability problem,open,none_known,theory_only,none,Decidability of real exponential field; conditional results via Schanuel type assumptions
+C084,model_theory,model_theory,Universality of C-free graphs problem,open,none_known,theory_only,none,Universal graphs for classes excluding a fixed graph C and optimal size
+C085,model_theory,model_theory,Universality spectrum minimum problem,open,none_known,theory_only,none,Minimum of universality spectrum for first order theories as listed
+C086,model_theory,model_theory,AEC omitting types from aleph_{omega1} to continuum problem,open,none_known,theory_only,none,Omitting types and categoricity range problem in abstract elementary classes as listed
+C087,model_theory,model_theory,Henson graphs finite model property problem,open,none_known,theory_only,none,Finite model property questions for Henson graphs and related universal homogeneous graphs
+C088,model_theory,model_theory,Homogeneous structure reducts finite problem,open,none_known,theory_only,none,Reducts of homogeneous structures and finiteness of the reduct lattice in stated cases
+C089,model_theory,model_theory,O-minimal trans-exponential function problem,open,none_known,theory_only,none,Model theory of trans-exponential and related o-minimal expansions
+C090,model_theory,model_theory,Atomic models categoricity in aleph_n problem,open,none_known,theory_only,none,Categoricity of atomic models in aleph_n for n beyond known cases
+C091,model_theory,model_theory,Infinite minimal field characteristic 0 algebraically closed problem,open,none_known,theory_only,none,Whether an infinite minimal field of characteristic 0 must be algebraically closed
+C092,model_theory,model_theory,Borel monadic real order and well-ordering decidability problem,open,none_known,theory_only,none,Decidability of Borel monadic theories of real order and well-orderings as listed
+C093,model_theory,model_theory,Laurent series and polynomial field decidability problems,open,none_known,theory_only,none,Decidability of theories of Laurent series fields and polynomial rings or fields as listed
+C094,model_theory,model_theory,Beth definability and delta interpolation logic problem,open,none_known,theory_only,none,Beth definability and interpolation variants in the stated logic
+C095,model_theory,model_theory,Keisler order structure problem,open,none_known,theory_only,none,Structure of Keisler order on countable complete theories
+C096,model_theory,model_theory,Proof-theoretic ordinal of second-order arithmetic in ZFC problem,open,none_known,theory_only,none,Exact proof theoretic ordinal and strength calibration as listed
+C097,probability,probability,Ibragimov-Iosifescu phi-mixing problem,open,none_known,theory_only,none,Phi-mixing and central limit or invariance principle conditions in Ibragimov-Iosifescu form as listed
+D001,number_theory,general,Carmichael totient function conjecture: every value has multiplicity at least 2,open,none_known,formal_proof,none,Counterexample would be finite; proof is universal
+D002,number_theory,general,Catalan-Dickson conjecture: aliquot sequences terminate,open,none_known,computation,none,One nonterminating sequence is hard to certify; bounded search only
+D003,number_theory,general,Exponent pair conjecture: optimal exponent pairs exist,open,none_known,formal_proof,none,Analytic estimate
+D004,number_theory,general,Gauss circle problem: optimal error exponent for lattice points in a circle,open,none_known,mixed,none,Exponent determination; computation supports bounds
+D005,number_theory,general,Grimm conjecture: consecutive composites have distinct prime divisors,open,none_known,formal_proof,none,Counterexample finite in principle
+D006,number_theory,general,Hall conjecture: |y^2-x^3| lower bound for nonzero values,open,none_known,formal_proof,none,Diophantine inequality
+D007,number_theory,general,Lehmer totient problem: composite n with phi(n) dividing n-1,open,none_known,finite_certificate,none,One example would settle existence; none known
+D008,number_theory,general,Magic square of squares: 3x3 magic square of distinct squares,open,none_known,finite_certificate,none,One square is a finite certificate; impossibility is proof
+D009,number_theory,general,Mahler 3/2 problem: fractional parts of (3/2)^n stay away from 0 and 1 in stated sense,open,none_known,formal_proof,none,Dynamical Diophantine
+D010,number_theory,general,Newman partition congruences conjecture,open,none_known,formal_proof,none,Partition congruences for primes
+D011,number_theory,general,Scholz conjecture: addition chain length bound l(2^n-1),open,none_known,mixed,none,Finite cases computable; general bound proof
+D012,number_theory,general,Singmaster conjecture: bounded multiplicity of entries in Pascal triangle,open,none_known,mixed,none,Counterexample search plus proof
+D013,number_theory,general,Sister Beiter conjecture: cyclotomic polynomial coefficient bound,open,none_known,formal_proof,none,Coefficient estimate
+D014,number_theory,general,Perfect numbers: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D015,number_theory,general,Odd perfect number exists,open,none_known,finite_certificate,none,One example settles; nonexistence is proof
+D016,number_theory,general,Quasiperfect number exists,open,none_known,finite_certificate,none,One example settles
+D017,number_theory,general,Almost perfect number not a power of 2 exists,open,none_known,finite_certificate,none,One example settles
+D018,number_theory,general,Amicable pair of opposite parity exists,open,none_known,finite_certificate,none,One pair settles
+D019,number_theory,general,Betrothed pair of same parity exists,open,none_known,finite_certificate,none,One pair settles
+D020,number_theory,general,Relatively prime amicable pair exists,open,none_known,finite_certificate,none,One pair settles
+D021,number_theory,general,Amicable pairs: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D022,number_theory,general,Betrothed pairs: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D023,number_theory,general,Giuga numbers: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D024,number_theory,general,"Lychrel numbers in base 10 exist, notably 196",open,none_known,computation,none,No finite iteration proves nontermination
+D025,number_theory,general,Odd noncototient exists,open,none_known,finite_certificate,none,One example with proof of noncototient status
+D026,number_theory,general,Odd weird number exists,open,none_known,finite_certificate,none,One example settles
+D027,number_theory,general,"(2,5)-perfect number exists",open,none_known,finite_certificate,none,One example settles
+D028,number_theory,general,"Taxicab(5,2,n) exists for n greater than 1 in stated sense",open,none_known,finite_certificate,none,Explicit representations are finite certificate
+D029,number_theory,general,Covering system with odd distinct moduli exists,open,none_known,finite_certificate,none,Explicit covering system settles; impossibility is proof
+D030,number_theory,general,Pi is normal,open,none_known,formal_proof,none,Normality of a specific constant
+D031,number_theory,general,Every irrational algebraic number is normal,open,none_known,formal_proof,none,Universal normality
+D032,number_theory,general,10 is solitary,open,none_known,mixed,none,Friendly number exclusion; finite divisor structure plus proof
+D033,number_theory,additive,Erdos-Turan conjecture on additive bases,open,none_known,formal_proof,none,Representation function unbounded
+D034,number_theory,additive,Gilbreath conjecture: iterated prime differences start with 1,open,none_known,computation,none,Finite verification to bounds; general proof open
+D035,number_theory,additive,Goldbach conjecture: every even integer above 2 is sum of two primes,open,none_known,formal_proof,landau,DUPLICATE FLAG: also Landau problems sub-bullet and primes section row in this part
+D036,number_theory,additive,Lander Parkin Selfridge conjecture: equal sums of like powers,open,none_known,mixed,none,Counterexample finite; general bound proof
+D037,number_theory,additive,"Lemoine conjecture: odd integer above 5 is prime plus twice a prime, even semiprime form as listed",open,none_known,formal_proof,none,Additive prime representation
+D038,number_theory,additive,Minimum overlap problem: optimal partition overlap constant,open,none_known,mixed,none,Exact constant determination
+D039,number_theory,additive,Pollock conjectures on figurate numbers,open,none_known,mixed,none,Bundled conjectures; some cases computational
+D040,number_theory,additive,Recaman sequence: every nonnegative integer appears,open,none_known,computation,none,Appearance of each value finite; all values proof
+D041,number_theory,additive,Waring problem: exact values of g(k) and G(k) for remaining k,open,none_known,mixed,none,Finite cases plus analytic proof
+D042,number_theory,additive,Ulam numbers density conjecture,open,none_known,formal_proof,none,Asymptotic density
+D043,number_theory,additive,Szemeredi theorem refinement: growth of r_k(N),open,none_known,mixed,none,Quantitative bounds; exact growth open
+D044,number_theory,algebraic,Class number problem for real quadratic fields: infinitely many with unique factorization,open,none_known,formal_proof,none,Infinitude of class number 1
+D045,number_theory,algebraic,Fontaine-Mazur conjectures,open,none_known,theory_only,none,Bundled; Galois representations
+D046,number_theory,algebraic,Gan-Gross-Prasad conjectures,open,none_known,theory_only,none,Bundled in source list as single item
+D047,number_theory,algebraic,Greenberg conjectures,open,none_known,theory_only,none,Bundled; Iwasawa theory
+D048,number_theory,algebraic,Hermite problem: periodic sequence characterising algebraic numbers,open,none_known,theory_only,none,Continued fraction generalisation
+D049,number_theory,algebraic,Hilbert ninth problem: general reciprocity law,open,none_known,theory_only,hilbert,Hilbert problem; formulation dependent
+D050,number_theory,algebraic,Hilbert twelfth problem: Kronecker-Weber extension to general number fields,open,none_known,theory_only,hilbert,Hilbert problem; explicit class field theory
+D051,number_theory,algebraic,Kummer-Vandiver conjecture on class numbers of cyclotomic fields,open,none_known,mixed,none,Finite checks for primes; general proof
+D052,number_theory,algebraic,Lang-Trotter conjecture for supersingular primes,open,none_known,formal_proof,none,Density prediction
+D053,number_theory,algebraic,Stark conjectures including Brumer-Stark,open,none_known,theory_only,none,Bundled; L-values and units
+D054,number_theory,algebraic,Power basis fields characterisation,open,none_known,theory_only,none,Characterise fields with power integral basis
+D055,number_theory,analytic,Beilinson conjectures on L-values,open,none_known,theory_only,none,Bundled
+D056,number_theory,analytic,Selberg class equals automorphic L-functions,active_claim,none_known,theory_only,none,"FLAG: claimed disproof listed in solved section 2026; treat as active claim, not settled"
+D057,number_theory,analytic,Hardy-Littlewood conjectures on zeta function,open,none_known,formal_proof,none,Bundled zeta conjectures
+D058,number_theory,analytic,Keating-Snaith conjecture: moments of zeta,open,none_known,formal_proof,none,Random matrix prediction
+D059,number_theory,analytic,Hilbert-Polya conjecture: spectral operator for zeta zeros,open,none_known,theory_only,millennium,Riemann related
+D060,number_theory,analytic,Grand Riemann hypothesis for automorphic L-functions,active_claim,none_known,formal_proof,millennium,FLAG: active claim GRH 2026; not settled
+D061,number_theory,analytic,Montgomery pair correlation conjecture,open,none_known,formal_proof,none,Zeta zero spacing
+D062,number_theory,analytic,Piltz divisor problem: optimal error exponent,open,none_known,mixed,none,Divisor summatory exponent
+D063,number_theory,analytic,Dirichlet divisor problem: optimal error exponent,open,none_known,mixed,none,Divisor summatory exponent
+D064,number_theory,analytic,Ramanujan-Petersson generalisations,open,none_known,theory_only,none,Bundled generalisations
+D065,number_theory,analytic,Selberg quarter conjecture for Maass forms,open,none_known,formal_proof,none,Eigenvalue bound
+D066,number_theory,analytic,Selberg orthogonality conjecture,active_claim,none_known,formal_proof,none,"FLAG: claimed disproof 2026; inconsistency with Selberg class claim to reconcile, not settled"
+D067,number_theory,arithmetic_geometry,Manin conjecture: rational points on Fano varieties,open,none_known,formal_proof,none,Counting asymptotic
+D068,number_theory,arithmetic_geometry,Sato-Tate generalisations,open,none_known,theory_only,none,Bundled generalisations
+D069,number_theory,arithmetic_geometry,Rational distance problem: point at rational distance from all corners of unit square,open,none_known,finite_certificate,none,One point settles existence; nonexistence proof
+D070,number_theory,arithmetic_geometry,n conjecture: abc generalisation to n terms,open,none_known,formal_proof,none,Generalised abc
+D071,number_theory,computational,Integer factorization in polynomial time,open,none_known,mixed,none,Algorithm plus proof; classical or quantum scope must be stated
+D072,number_theory,computational,Discrete logarithm in polynomial time,open,none_known,mixed,none,Algorithm plus proof
+D073,number_theory,computational,Elliptic curve discrete logarithm in subexponential time,open,none_known,mixed,none,Algorithm plus proof
+D074,number_theory,computational,Odd greedy expansion: rationals with odd denominator have finite odd greedy expansion,open,none_known,mixed,none,Counterexample finite; general proof
+D075,number_theory,diophantine_approximation,Littlewood conjecture in Diophantine approximation,open,none_known,formal_proof,none,Simultaneous approximation
+D076,number_theory,diophantine_approximation,Euler-Mascheroni constant gamma irrational or transcendental and Catalan constant G transcendental,open,none_known,formal_proof,none,Bundled two constants in one row as listed
+D077,number_theory,diophantine_approximation,Exponential periods characterisation conjecture,open,none_known,theory_only,none,Kontsevich-Zagier type characterisation
+D078,number_theory,diophantine_approximation,Irrationality measure of gamma and related constants,open,none_known,mixed,none,Exact measures unknown
+D079,number_theory,diophantine_approximation,Khinchin conjecture: geometric mean of continued fraction terms for almost all numbers,open,none_known,formal_proof,none,Metric continued fractions; related constant
+D080,number_theory,diophantine_approximation,Hartmanis-Stearns conjecture on real-time computable irrationals,open,none_known,theory_only,none,Complexity and Diophantine approximation
+D081,number_theory,diophantine_equations,Erdos-Moser problem on unit fractions / power sums uniqueness as listed,open,none_known,formal_proof,none,Uniqueness statement as listed in source
+D082,number_theory,diophantine_equations,Erdos-Straus conjecture: 4/n as sum of three unit fractions,open,none_known,computation,none,Verified to bounds; general proof
+D083,number_theory,diophantine_equations,Goormaghtigh conjecture: repunit equation solutions,open,none_known,mixed,none,Finite solutions prediction
+D084,number_theory,diophantine_equations,Markov uniqueness conjecture,open,none_known,mixed,none,Uniqueness in Markov triples
+D085,number_theory,diophantine_equations,Sum of three cubes: which integers are sum of three rational/integer cubes as listed,open,none_known,computation,standalone,Standalone lab coverage; individual cases finite certificates
+D086,number_theory,diophantine_equations,Sum of four cubes: every integer is sum of four cubes in stated sense,open,none_known,mixed,none,Representation problem
+D087,number_theory,primes,Agoh-Giuga conjecture: Bernoulli number characterisation of primes,open,none_known,mixed,none,Counterexample finite
+D088,number_theory,primes,Agrawal conjecture: polynomial congruence characterisation,open,none_known,mixed,none,Counterexample finite; would affect primality testing
+D089,number_theory,primes,Bunyakovsky conjecture: polynomial takes infinitely many prime values,open,none_known,formal_proof,none,Prime values of polynomials
+D090,number_theory,primes,Catalan Mersenne conjecture: iterated Mersenne numbers eventually composite,open,none_known,computation,none,Sequence reaches composite prediction
+D091,number_theory,primes,Dickson conjecture: linear forms simultaneously prime infinitely often,open,none_known,formal_proof,none,Prime tuples generalisation
+D092,number_theory,primes,Dubner conjecture: even number sum of two twin-having primes,open,none_known,formal_proof,none,Additive prime form
+D093,number_theory,primes,Elliott-Halberstam conjecture: primes in arithmetic progressions,open,none_known,formal_proof,none,Level of distribution
+D094,number_theory,primes,Feit-Thompson conjecture: quotient divisibility for distinct primes,open,none_known,mixed,none,Counterexample finite
+D095,number_theory,primes,Fortune conjecture: fortunate numbers are composite,open,none_known,finite_certificate,none,One prime fortunate number would disprove; proof universal
+D096,number_theory,primes,Gillies conjecture: Mersenne prime divisors distribution,open,none_known,formal_proof,none,Statistical prediction
+D097,number_theory,primes,Goldbach conjecture (primes section listing),duplicate_of_D035,none_known,formal_proof,landau,DUPLICATE FLAG: Landau sub-bullet duplicate of additive row
+D098,number_theory,primes,Legendre conjecture: prime between consecutive squares,open,none_known,formal_proof,landau,Landau problem
+D099,number_theory,primes,Twin prime conjecture: infinitely many twin primes,open,none_known,formal_proof,landau,Landau problem
+D100,number_theory,primes,Primes of form n^2+1: infinitely many,open,none_known,formal_proof,landau,Landau problem
+D101,number_theory,primes,Linnik theorem related problems,open,none_known,mixed,none,Bundled problems around least prime in AP
+D102,number_theory,primes,New Mersenne conjecture,open,none_known,mixed,none,"Characterisation involving Mersenne, Wagstaff, Fermat forms"
+D103,number_theory,primes,Polignac conjecture: infinitely many prime gaps of each even size,open,none_known,formal_proof,none,Prime gaps
+D104,number_theory,primes,Schinzel hypothesis H,open,none_known,formal_proof,none,Prime values of polynomial families
+D105,number_theory,primes,Selfridge conjecture: 78557 is lowest Sierpinski number,open,none_known,computation,none,Remaining candidates to eliminate
+D106,number_theory,primes,Converse of Wolstenholme theorem,open,none_known,mixed,none,Counterexample finite
+D107,number_theory,primes,Euclid numbers are squarefree,open,none_known,mixed,none,Counterexample finite
+D108,number_theory,primes,Fermat numbers are squarefree,open,none_known,mixed,none,Counterexample finite
+D109,number_theory,primes,Mersenne prime index squarefree in stated sense,open,none_known,mixed,none,As listed
+D110,number_theory,primes,Composite c with 2^(c-1) congruent 1 mod c^2 exists / classification as listed,open,none_known,finite_certificate,none,Explicit composite would be finite certificate
+D111,number_theory,primes,Wall-Sun-Sun primes exist,open,none_known,finite_certificate,none,One prime settles existence; none known
+D112,number_theory,primes,Wieferich prime base 47 exists / smallest as listed,open,none_known,finite_certificate,none,One prime settles existence
+D113,number_theory,primes,Balanced primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D114,number_theory,primes,Cluster primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D115,number_theory,primes,Cousin primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D116,number_theory,primes,Cullen primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D117,number_theory,primes,Euclid primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D118,number_theory,primes,Fibonacci primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D119,number_theory,primes,Kummer primes: infinitely many in stated form,open,none_known,formal_proof,none,Infinitude
+D120,number_theory,primes,Kynea primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D121,number_theory,primes,Lucas primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D122,number_theory,primes,Mersenne primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D123,number_theory,primes,Newman-Shanks-Williams primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D124,number_theory,primes,Palindromic primes in every base: infinitely many,open,none_known,formal_proof,none,Infinitude per base
+D125,number_theory,primes,Pell primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D126,number_theory,primes,Pierpont primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D127,number_theory,primes,Prime quadruplets: infinitely many,open,none_known,formal_proof,none,Infinitude
+D128,number_theory,primes,Prime triplets: infinitely many,open,none_known,formal_proof,none,Infinitude
+D129,number_theory,primes,Siegel regular primes density conjecture,open,none_known,formal_proof,none,Density prediction
+D130,number_theory,primes,Sexy primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D131,number_theory,primes,Safe primes and Sophie Germain primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D132,number_theory,primes,Wagstaff primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D133,number_theory,primes,Wieferich primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D134,number_theory,primes,Wilson primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D135,number_theory,primes,Wolstenholme primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D136,number_theory,primes,Woodall primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D137,number_theory,primes,Prime that is Wieferich type for both bases 2 and 3 exists,open,none_known,finite_certificate,none,One prime settles
+D138,number_theory,primes,Euclid-Mullin sequence contains every prime,open,none_known,computation,none,Appearance of each prime finite; all primes proof
+D139,number_theory,primes,Skewes number: smallest x where pi(x) exceeds li(x),open,none_known,mixed,none,Exact smallest value; bounds computational
+D140,number_theory,primes,Lucas-Wieferich pairs: infinitely many,open,none_known,formal_proof,none,Infinitude
+D141,number_theory,primes,"For fixed a, infinitely many primes p with a^(p-1) congruent 1 mod p^2",open,none_known,formal_proof,none,Wieferich type infinitude
+D142,number_theory,primes,Repunit primes in base b: infinitely many for each suitable b,open,none_known,formal_proof,none,Infinitude
+D143,number_theory,primes,General prime form k*b^n + c: infinitely many primes,open,none_known,formal_proof,none,General form as listed; conditions needed
+D144,number_theory,primes,Fermat numbers F_n composite for all n greater than 4,open,none_known,mixed,none,One prime would disprove; proof universal
+D145,number_theory,primes,Riesel conjecture: 509203 is lowest Riesel number,open,none_known,computation,none,Remaining candidates to eliminate
+D146,set_theory,general,Partition principle implies axiom of choice,open,none_known,theory_only,none,Set theory implication
+D147,set_theory,general,Woodin conjecture: GCH below strongly compact cardinal implies GCH everywhere,open,none_known,theory_only,none,Inner model / large cardinals
+D148,set_theory,general,GCH implies diamond on Ecf type sets as listed,open,none_known,theory_only,none,Diamond principles
+D149,set_theory,general,GCH implies aleph_2 Suslin tree statement as listed,open,none_known,theory_only,none,Suslin trees
+D150,set_theory,general,Singular cardinals hypothesis: bound at aleph_omega,open,none_known,theory_only,none,Cardinal arithmetic
+D151,set_theory,general,Woodin Omega conjecture,open,none_known,theory_only,none,Omega logic
+D152,set_theory,general,Consistency of strongly compact cardinal implies consistency of supercompact,open,none_known,theory_only,none,Consistency strength
+D153,set_theory,general,Jonsson algebra on aleph_omega exists,open,none_known,theory_only,none,Jonsson algebras
+D154,set_theory,general,Open coloring axiom consistent with continuum greater than aleph_2,open,none_known,theory_only,none,Consistency
+D155,set_theory,general,Reinhardt cardinals: nontrivial elementary embedding V to V,open,none_known,theory_only,none,Large cardinals; Kunen inconsistency context in ZF
+D156,topology,general,Baum-Connes conjecture: assembly map isomorphism,open,none_known,theory_only,none,K-theory
+D157,topology,general,Berge conjecture: lens space surgeries and knots,open,none_known,theory_only,none,Knot surgery
+D158,topology,general,Bing-Borsuk conjecture: homogeneous ANR is manifold,open,none_known,theory_only,none,Topology
+D159,topology,general,Borel conjecture: aspherical manifolds determined by fundamental group,open,none_known,theory_only,none,Rigidity
+D160,topology,general,Halperin conjecture: rational Serre spectral sequence,open,none_known,theory_only,none,Rational homotopy
+D161,topology,general,Hilbert-Smith conjecture: Lie group actions on manifolds,open,none_known,theory_only,none,Transformation groups
+D162,topology,general,Mazur conjectures in topology,open,none_known,theory_only,none,Bundled
+D163,topology,general,Novikov conjecture: homotopy invariance of higher signatures,open,none_known,theory_only,none,Surgery theory
+D164,topology,general,Quadrisecants conjecture for wild knots,open,none_known,theory_only,none,Knot geometry
+D165,topology,general,Telescope conjecture of Ravenel,open,none_known,theory_only,none,"Chromatic homotopy; note later claimed disproof outside this list scope, verify before reuse"
+D166,topology,general,Unknotting problem in polynomial time,open,none_known,mixed,none,Algorithm plus proof
+D167,topology,general,Volume conjecture: knot complements and quantum invariants,open,none_known,theory_only,none,Quantum topology
+D168,topology,general,Zeeman conjecture: collapsibility of 2-complexes,open,none_known,theory_only,none,PL topology
+D169,topology,general,Nearby Lagrangian conjecture: cotangent bundles,open,none_known,theory_only,none,Symplectic geometry
+L001,notable_lists,millennium,Hodge conjecture,open,Clay USD 1m,mixed,millennium/hodge,Officially unsolved Dec 2026
+L002,notable_lists,millennium,P versus NP,open,Clay USD 1m,formal_proof,millennium/p-vs-np,Officially unsolved
+L003,notable_lists,millennium,Yang-Mills existence and mass gap,open,Clay USD 1m,formal_proof,millennium/yang-mills,Officially unsolved
+L004,notable_lists,millennium,Navier-Stokes existence and smoothness,active_claim,Clay USD 1m,mixed,millennium/navier-stokes,"2026 claims provisional, priority dispute"
+L005,notable_lists,millennium,Riemann hypothesis,active_claim,Clay USD 1m,formal_proof,millennium/riemann,Alpoge Claude Lean claim Nov 2026 provisional
+L006,notable_lists,millennium,Birch and Swinnerton-Dyer conjecture,active_claim,Clay USD 1m,mixed,millennium/birch-swinnerton-dyer,OpenAI Dec 2026 provisional
+L007,notable_lists,millennium,Poincare conjecture,solved,Clay USD 1m declined,formal_proof,millennium/poincare,"Perelman 2003, prize 2010 declined. Smooth 4d variant separate open/active claim"
+L008,notable_lists,lists,Hilbert problems 23,partial,none,mixed,problem-lists/hilbert,"Page table 7 solved 11 partial 2 unsolved 2 indeterminate as of 2026, lab count differs, reconcile"
+L009,notable_lists,lists,Landau problems 4,open,none,computation,problem-lists/landau,"Goldbach Legendre twin n2+1, duplicates in number theory section"
+L010,notable_lists,lists,Taniyama problems 36,indeterminate,none,mixed,problem-lists/taniyama,Full list not recovered
+L011,notable_lists,lists,Thurston 24 questions,partial,none,mixed,problem-lists/thurston,22 resolved 2 open per page
+L012,notable_lists,lists,Smale problems 18,partial,none,mixed,problem-lists/smale,Page 3 solved 6 partial 8 unsolved 1 indeterminate
+L013,notable_lists,lists,Simon problems 15,partial,none,mixed,problem-lists/simon,"Page 4 solved 11 unsolved, lab audit differs"
+L014,notable_lists,lists,DARPA math challenges 23,partial,none,mixed,problem-lists/darpa,"Mostly directions, 1 precise unsolved"
+L015,notable_lists,lists,Erdos problems 1221 plus,partial,114 prizes face USD 59733 in lab registry,mixed,problem-lists/erdos,Page 587 solved 46 partial 570 unsolved 18 indeterminate
+L016,notable_lists,notebooks,Kourovka Notebook group theory,open,none,mixed,problem-lists/notebooks,Alive 21st edition 2026
+L017,notable_lists,notebooks,Sverdlovsk Notebook semigroups,open,none,mixed,problem-lists/notebooks,"1969, releases 1979 1989"
+L018,notable_lists,notebooks,Dniester Notebook rings modules,open,none,mixed,problem-lists/notebooks,"Several hundred, frozen"
+L019,notable_lists,notebooks,Erlagol Notebook algebra model theory,open,none,mixed,problem-lists/notebooks,Dormant
+L020,notable_lists,notebooks,Lyapin Notebook semigroups,open,none,mixed,problem-lists/notebooks,"Newer analogue, arXiv 2026 in page refs"
+S001,solved_since_2020,algebra,Jacobian conjecture dimension above 2 disproof,active_claim_2026,none,formal_proof,problem-lists/smale,"Alpoge Claude 2026 provisional, dimension 2 remains open row in geometry"
+S002,solved_since_2020,algebra,Dixmier conjecture n at least 3 disproof,active_claim_2026,none,formal_proof,none,"Stably equivalent Jacobian, provisional. n=1,2 open"
+S003,solved_since_2020,algebra,Mazur conjecture B,solved_2020,none,formal_proof,none,Dimitrov Gao Habegger 2020
+S004,solved_since_2020,algebra,Connes embedding disproof via MIP*=RE,solved_2020,none,formal_proof,none,Ji et al 2020
+S005,solved_since_2020,group_theory,Non-sofic discrete countable group existence,active_claim_2026,none,formal_proof,none,OpenAI anonymized 2026 provisional
+S006,solved_since_2020,analysis,Invariant subspace problem,active_claim_2026,none,formal_proof,none,"Internal Claude 2026 provisional, scope audit needed"
+S007,solved_since_2020,analysis,Sendov and Phelps-Rodriguez,active_claim_2026,none,formal_proof,none,GPT-5.6 Pro 2026 provisional
+S008,solved_since_2020,analysis,Crouzeix conjecture,active_claim_2026,none,formal_proof,none,"GPT-5.6 Sol 2026, second proof claimed, provisional"
+S009,solved_since_2020,analysis,Heil-Ramanathan-Topiwala,active_claim_2026,none,formal_proof,none,GPT-5.6 Pro 2026 provisional
+S010,solved_since_2020,analysis,Mizohata-Takeuchi disproof,solved_2025,none,finite_certificate,none,Cairo 2025 counterexample
+S011,solved_since_2020,combinatorics,Erdos unit distance conjecture disproof,active_claim_2026,none,finite_certificate,problem-lists/erdos,"OpenAI anonymized May 2026 provisional, finite construction audit route"
+S012,solved_since_2020,combinatorics,Bunkbed conjecture disproof,solved_2025,none,finite_certificate,none,Gladkov Pak Zimin PNAS 2025
+S013,solved_since_2020,dynamical,Eremenko conjecture,solved_2025,none,formal_proof,none,Marti-Pete Rempe Waterman JAMS 2025
+S014,solved_since_2020,dynamical,Exact overlaps conjecture,active_claim_2026,none,formal_proof,none,Kittle Kogler arXiv Oct 2026 provisional
+S015,solved_since_2020,games,Non-terminating beggar-my-neighbour game,solved_2024,none,finite_certificate,none,"Casella 2024, finite state certificate lesson"
+S016,solved_since_2020,geometry,Complex structure on S6 existence,active_claim_2026,none,formal_proof,none,"Alpoge Claude 2026 provisional, Hopf problem"
+S017,solved_since_2020,geometry,Talagrand convexity conjecture,active_claim_2026,none,formal_proof,none,GPT-5.5 Pro 2026 provisional
+S018,solved_since_2020,geometry,Caratheodory C4 smoothness case,partial_2025,none,formal_proof,none,"Guilfoyle Klingenberg 2025, general case open"
+S019,solved_since_2020,geometry,Einstein problem aperiodic monotile,solved_2024,none,finite_certificate,none,Smith et al Combinatorial Theory 2024
+S020,solved_since_2020,geometry,Egan conjecture,solved_2023,none,formal_proof,none,Drozdov 2023
+S021,solved_since_2020,graph_theory,Jaeger Petersen-coloring disproof,active_claim_2026,none,finite_certificate,none,"NeuralReformist Jul 2026, Goedgebeur et al Aug 2026 infinite family, audit finite counterexample"
+S022,solved_since_2020,graph_theory,Dinitz-Garg-Goemans,active_claim_2026,none,formal_proof,none,GPT-5.6 Pro 2026 provisional
+S023,solved_since_2020,graph_theory,Kahn-Kalai conjecture,solved_2022,none,formal_proof,none,Park Pham JAMS 2024
+S024,solved_since_2020,graph_theory,Blankenship-Oporowski book thickness,solved_2021,none,formal_proof,none,Dujmovic et al 2021
+S025,solved_since_2020,graph_theory,Ringel tree decomposition,solved_2020,none,formal_proof,none,Montgomery Sudakov Pokrovskiy 2020
+S026,solved_since_2020,model_theory,Vaught conjecture disproof,active_claim_2026,none,formal_proof,none,GPT-6.3 Astra 2026 provisional
+S027,solved_since_2020,number_theory,Selberg orthogonality disproof,active_claim_2026,none,formal_proof,none,"Rubinstein 22 Dec 2026 provisional, conflicts unsolved listing"
+S028,solved_since_2020,number_theory,Riemann hypothesis for Selberg class disproof,active_claim_2026,none,formal_proof,none,"Degree 4 function zeros off line, provisional"
+S029,solved_since_2020,number_theory,Selberg class not automorphic L-functions,active_claim_2026,none,formal_proof,none,Same source provisional
+S030,solved_since_2020,number_theory,Erdos-Mollin-Walsh conjecture,active_claim_2026,none,formal_proof,problem-lists/erdos,OpenAI internal model 15 Dec 2026 provisional
+S031,solved_since_2020,number_theory,Beal conjecture,active_claim_2026,"USD 1m prize historically, claim route verify",formal_proof,none,"OpenAI 15 Dec 2026 provisional, prize not awarded"
+S032,solved_since_2020,number_theory,Schanuel conjecture,active_claim_2026,none,formal_proof,none,OpenAI Dec 2026 provisional
+S033,solved_since_2020,number_theory,Algebraic independence pi and e,active_claim_2026,none,formal_proof,none,"Consequence of Schanuel claim, provisional"
+S034,solved_since_2020,number_theory,"Transcendentality e+pi, e pi, pi^e, pi^pi, e^e",active_claim_2026,none,formal_proof,none,"Bundled consequences, provisional"
+S035,solved_since_2020,number_theory,Vojta conjecture,active_claim_2026,none,formal_proof,none,OpenAI Dec 2026 provisional
+S036,solved_since_2020,number_theory,Bombieri-Lang conjecture,active_claim_2026,none,formal_proof,none,Consequence Vojta claim
+S037,solved_since_2020,number_theory,abc conjecture,active_claim_2026,none,formal_proof,none,"Consequence Vojta claim, provisional"
+S038,solved_since_2020,number_theory,Pillai conjecture,active_claim_2026,none,formal_proof,none,Follows abc claim
+S039,solved_since_2020,number_theory,Modified Szpiro conjecture,active_claim_2026,none,formal_proof,none,Consequence Vojta claim
+S040,solved_since_2020,number_theory,Extended Riemann hypothesis Dedekind zeta,active_claim_2026,none,formal_proof,millennium/riemann,OpenAI Dec 2026 provisional
+S041,solved_since_2020,number_theory,Generalized Riemann hypothesis,active_claim_2026,none,formal_proof,millennium/riemann,Alpoge Claude 2026 provisional
+S042,solved_since_2020,number_theory,Lindelof hypothesis,active_claim_2026,none,formal_proof,millennium/riemann,"Consequence GRH claim, RH itself in L005"
+S043,solved_since_2020,number_theory,Brocard conjecture,active_claim_2026,none,formal_proof,none,Consequence GRH claim
+S044,solved_since_2020,number_theory,Non-existence Siegel zeros,active_claim_2026,none,formal_proof,none,"OpenAI Oct 2026, Tao and Green sketches, strongest audit trail in wave, still provisional"
+S045,solved_since_2020,number_theory,Andre-Oort conjecture,solved_2021,none,formal_proof,none,Pila Shankar Tsimerman 2021
+S046,solved_since_2020,set_theory,Ultimate-L conjecture disproof,active_claim_2026,none,formal_proof,none,Poveda 21 Dec 2026 provisional
+S047,solved_since_2020,set_theory,Berkeley cardinals inconsistency,active_claim_2026,none,formal_proof,none,"GitHub source in page, provisional"
+S048,solved_since_2020,topology,"Whitehead conjecture proof, Eilenberg-Ganea disproof",active_claim_2026,none,formal_proof,none,Bartholdi et al GPT-6.3 Astra arXiv Dec 2026 provisional
+S049,solved_since_2020,topology,Conway knot not slice,solved_2020,none,formal_proof,none,Piccirillo Annals 2020

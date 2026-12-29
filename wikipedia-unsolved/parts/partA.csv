@@ -1,0 +1,109 @@
+# Great Mysteries Lab, Wikipedia unsolved registry part A
+# AI declared: this CSV fragment was prepared with AI assistance for local registry use. No posting.
+# Solved 0, claims 0. Status and prize fields are registry notes, not solution claims.
+id,category,subcategory,problem,status,prize,checkability,lab_coverage,notes
+WIKI-A-001,Algebra,number theory,Birch-Tate conjecture,open,none_known,formal_proof,none,K2 of number fields and zeta values
+WIKI-A-002,Algebra,polynomials,Casas-Alvero conjecture,open,none_known,finite_certificate,none,Counterexample polynomial would refute; proof needs theory
+WIKI-A-003,Algebra,matrices,Determinantal sum of normal matrices problem,open,none_known,formal_proof,none,Determinant inequality for sums of normal matrices
+WIKI-A-004,Algebra,topology and K-theory,Farrell-Jones conjecture,open,none_known,formal_proof,none,Assembly maps; many cases proved
+WIKI-A-005,Algebra,C-star algebras,Bost conjecture,open,none_known,formal_proof,none,Baum-Connes type assembly for groups
+WIKI-A-006,Algebra,lattices,Finite lattice representation problem,open,none_known,mixed,problem-lists,Covered in problem-lists birkhoff; finite cases checkable
+WIKI-A-007,Algebra,motivic cohomology,Goncharov conjecture,open,none_known,formal_proof,none,Motivic complexes and L values
+WIKI-A-008,Algebra,algebraic geometry,Green conjecture on Clifford index,open,none_known,formal_proof,none,Syzygies of curves; many cases proved
+WIKI-A-009,Algebra,differential algebra,Grothendieck-Katz p-curvature conjecture,open,none_known,formal_proof,none,Algebraicity of differential equations
+WIKI-A-010,Algebra,matrices,Hadamard matrix conjecture order 4k,partial,none_known,finite_certificate,none,Aug 2026 constructions below 2000 claimed; general case open; related Hadamard rows below
+WIKI-A-011,Algebra,matrices,Williamson matrices conjecture,open,none_known,finite_certificate,none,Would give Hadamard matrices; finite search per order
+WIKI-A-012,Algebra,design theory,Lander difference set conjecture,open,none_known,finite_certificate,none,Abelian difference sets; finite parameters checkable
+WIKI-A-013,Algebra,matrices,Ryser circulant Hadamard conjecture,open,none_known,finite_certificate,none,No circulant Hadamard matrix beyond trivial orders expected
+WIKI-A-014,Algebra,sequences,Barker sequence conjecture,open,none_known,finite_certificate,none,No Barker sequence beyond length 13 expected; search refutable
+WIKI-A-015,Algebra,matrices,Hadamard maximal determinant problem,open,none_known,computation,none,Exact maximum determinant per order; related Hadamard rows above
+WIKI-A-016,Algebra,algebraic geometry,Hilbert 15 Schubert calculus problem,open,none_known,formal_proof,problem-lists,Covered in problem-lists hilbert; rigorous Schubert foundations
+WIKI-A-017,Algebra,algebraic geometry,Hilbert 16 M-curves problem,open,none_known,mixed,problem-lists,Covered in problem-lists hilbert; overlaps Hilbert-Arnold row in Dynamical
+WIKI-A-018,Algebra,commutative algebra,Homological conjectures in commutative algebra,open,none_known,formal_proof,none,Bundled set of conjectures; split before any claim
+WIKI-A-019,Algebra,ring theory,Jacobson radical conjecture,open,none_known,formal_proof,none,Intersection of powers of Jacobson radical in Noetherian rings
+WIKI-A-020,Algebra,group rings,Kaplansky conjectures,open,none_known,mixed,none,"Bundled; unit, zero divisor and idempotent parts have different status"
+WIKI-A-021,Algebra,ring theory,Kothe conjecture,open,none_known,formal_proof,none,Nil one-sided ideals and nil radical
+WIKI-A-022,Algebra,commutative algebra,Monomial conjecture,open,none_known,formal_proof,none,Part of homological conjectures family; duplicate overlap flag
+WIKI-A-023,Algebra,number theory,Perfect cuboid problem,open,none_known,finite_certificate,none,Integer box with all diagonals integral; example would settle existence
+WIKI-A-024,Algebra,real algebra,Pierce-Birkhoff conjecture,open,none_known,finite_certificate,none,Piecewise polynomial functions; counterexample would refute
+WIKI-A-025,Algebra,matroids,Rota basis conjecture,open,none_known,finite_certificate,none,Finite counterexample or proof; many cases proved
+WIKI-A-026,Algebra,algebraic groups,Serre conjecture II,open,none_known,formal_proof,none,Galois cohomology of semisimple groups; distinct from Serre positivity
+WIKI-A-027,Algebra,representation theory,Serre positivity conjecture,open,none_known,formal_proof,none,Positivity in cluster and related settings; distinct from Serre II
+WIKI-A-028,Algebra,arithmetic geometry,Uniform boundedness conjecture for rational points,open,none_known,formal_proof,none,Bound by genus and degree over number fields
+WIKI-A-029,Algebra,matrices,Wild problems for matrix pairs,open,none_known,theory_only,none,Bundled classification problems; wildness is a meta classification
+WIKI-A-030,Algebra,commutative algebra,Zariski-Lipman conjecture,open,none_known,formal_proof,none,Derivations and smoothness
+WIKI-A-031,Algebra,quantum information,Zauner conjecture SIC-POVM,open,none_known,finite_certificate,none,Exact SIC in each dimension; finite certificate per dimension
+WIKI-A-032,Group theory,geometric group theory,Andrews-Curtis conjecture,open,none_known,finite_certificate,none,Counterexample presentation would refute
+WIKI-A-033,Group theory,finite groups,"Bounded Burnside problem B(2,5)",open,none_known,computation,none,Finiteness and order of 2-generator exponent 5 group
+WIKI-A-034,Group theory,finite groups,Guralnick-Thompson conjecture,open,none_known,formal_proof,none,Genus and generation of finite simple groups
+WIKI-A-035,Group theory,finite groups,Herzog-Schonheim conjecture,open,none_known,finite_certificate,none,Coset partitions; finite counterexample would refute
+WIKI-A-036,Group theory,Galois theory,Inverse Galois problem,open,none_known,mixed,none,Every finite group over rationals; explicit polynomials per group
+WIKI-A-037,Group theory,geometric group theory,Isomorphism problem for Coxeter groups,open,none_known,formal_proof,none,Classification of isomorphisms between Coxeter groups
+WIKI-A-038,Group theory,finite groups,Leinster groups infinite existence problem,open,none_known,finite_certificate,none,New Leinster group example would extend known finite list
+WIKI-A-039,Group theory,moonshine,Generalized moonshine conjecture,open,none_known,formal_proof,none,Monstrous moonshine generalisations
+WIKI-A-040,Group theory,geometric group theory,Finitely presented periodic group finiteness problem,open,none_known,formal_proof,none,Whether such a group must be finite
+WIKI-A-041,Group theory,symbolic dynamics,Surjunctive groups conjecture,open,none_known,formal_proof,none,Injective cellular automata over groups are surjective
+WIKI-A-042,Group theory,quasigroups,Loop and quasigroup problems,open,none_known,mixed,none,Bundled set; split before any claim
+WIKI-A-043,Representation theory,automorphic forms,Arthur conjectures,open,none_known,formal_proof,none,Bundled packet and multiplicity conjectures
+WIKI-A-044,Representation theory,finite groups,Dade conjecture,open,none_known,formal_proof,none,Alternating sum over chains of p-subgroups
+WIKI-A-045,Representation theory,algebraic groups,Demazure conjecture,open,none_known,formal_proof,none,Demazure modules and related character formulas
+WIKI-A-046,Representation theory,finite groups,McKay conjecture,open,none_known,formal_proof,none,Local-global character counts; major reductions proved
+WIKI-A-047,Analysis,complex analysis,Brennan conjecture,open,none_known,formal_proof,none,Integral means of conformal maps
+WIKI-A-048,Analysis,harmonic analysis,Fuglede spectral tiling conjecture,open,none_known,finite_certificate,none,Finite abelian cases checkable; general case needs proof
+WIKI-A-049,Analysis,complex analysis,Goodman conjecture on coefficients,open,none_known,formal_proof,none,Coefficients of multivalent functions
+WIKI-A-050,Analysis,numerical analysis,Kung-Traub conjecture,open,none_known,formal_proof,none,Optimal order of multipoint iteration methods
+WIKI-A-051,Analysis,number theory,Lehmer Mahler measure problem,open,none_known,finite_certificate,none,Smallest Mahler measure above 1; distinct from Lehmer pairs row
+WIKI-A-052,Analysis,complex analysis,Mean value problem,open,none_known,formal_proof,none,Harmonic functions with mean value property on domains
+WIKI-A-053,Analysis,PDE,Pompeiu problem,open,none_known,finite_certificate,none,Counterexample domain would refute; related to Schiffer conjecture
+WIKI-A-054,Analysis,complex analysis,Vitushkin conjecture,open,none_known,formal_proof,none,Analytic capacity and removable sets
+WIKI-A-055,Analysis,complex analysis,Landau constants Bloch exact value problem,open,none_known,formal_proof,none,Exact Bloch and Landau constants; distinct from Landau prime problems
+WIKI-A-056,Analysis,PDE,Euler equations regularity problem,open,none_known,formal_proof,none,Global regularity or blowup; distinct from Navier-Stokes Clay problem
+WIKI-A-057,Analysis,series,Flint Hills series convergence problem,open,none_known,computation,none,Convergence depends on Diophantine approximation of pi
+WIKI-A-058,Analysis,PDE,Vlasov-Maxwell regularity problem,open,none_known,formal_proof,none,Global smooth solutions for relativistic plasma equations
+WIKI-A-059,Analysis,number theory,Lehmer pairs infinite problem,open,none_known,formal_proof,none,Infinitely many Lehmer pairs; distinct from Mahler measure row
+WIKI-A-060,Combinatorics,posets,1/3-2/3 conjecture for posets,open,none_known,finite_certificate,none,Finite poset counterexample would refute
+WIKI-A-061,Combinatorics,matrices,Dittert conjecture,open,none_known,finite_certificate,none,Permanent maximisation; finite counterexample would refute
+WIKI-A-062,Combinatorics,design theory,Latin squares open problems,open,none_known,mixed,none,Bundled set; split by order and property before any claim
+WIKI-A-063,Combinatorics,Diophantine approximation,Lonely runner conjecture,open,none_known,mixed,problem-lists,Covered in problem-lists standalone; exact certificates for speed sets
+WIKI-A-064,Combinatorics,permutations,Superpermutations minimal length problem,open,none_known,computation,none,Exact minimum per n; finite search and bounds
+WIKI-A-065,Combinatorics,enumerative combinatorics,Map folding problems,open,none_known,computation,none,Bundled counting problems by stamp and map type
+WIKI-A-066,Combinatorics,discrete geometry,No-three-in-line problem,open,none_known,finite_certificate,none,Largest cap in grid per n; constructions are certificates
+WIKI-A-067,Combinatorics,additive combinatorics,Rudin conjecture squares in arithmetic progression,open,none_known,formal_proof,none,Squares in arithmetic progressions in sets
+WIKI-A-068,Combinatorics,set theory,Sunflower conjecture,open,USD 1000 Erdos problem 20,formal_proof,problem-lists,Covered in problem-lists erdos; improved bounds known
+WIKI-A-069,Combinatorics,set theory,Frankl union-closed sets conjecture,open,none_known,finite_certificate,none,Finite family counterexample would refute
+WIKI-A-070,Combinatorics,representation theory,Kronecker coefficients combinatorial interpretation,open,none_known,theory_only,none,Positive combinatorial rule sought; computation alone does not settle
+WIKI-A-071,Combinatorics,hypergraphs,Property B m(n) for n>=5,open,none_known,computation,none,Exact minimum edges forcing non-2-colourable n-uniform hypergraph
+WIKI-A-072,Combinatorics,Boolean functions,Dedekind numbers M(n) for n>=10,open,none_known,computation,none,Exact count of monotone Boolean functions
+WIKI-A-073,Combinatorics,Ramsey theory,"Ramsey numbers R(5,5) and asymptotics",open,none_known,mixed,hands-on,Covered in hands-on ramsey-python; bundled exact value plus asymptotics
+WIKI-A-074,Combinatorics,Ramsey theory,Van der Waerden numbers exact values,open,none_known,computation,none,Exact values grow fast; finite computation per parameters
+WIKI-A-075,Combinatorics,statistical mechanics,Self-avoiding walks model problems,open,none_known,mixed,none,Bundled exponents and universality questions
+WIKI-A-076,Dynamical systems,symplectic geometry,Arnold-Givental and Arnold conjectures,open,none_known,formal_proof,none,Bundled pair of symplectic fixed point conjectures
+WIKI-A-077,Dynamical systems,quantum chaos,Berry-Tabor conjecture,open,none_known,formal_proof,none,Level spacing in integrable quantum systems
+WIKI-A-078,Dynamical systems,ergodic theory,Banach ergodic problem simple Lebesgue spectrum,open,none_known,formal_proof,none,Existence of ergodic transformation with simple Lebesgue spectrum
+WIKI-A-079,Dynamical systems,billiards,Birkhoff billiard ellipse conjecture,open,none_known,formal_proof,none,Integrable convex billiards are ellipses
+WIKI-A-080,Dynamical systems,number theory,Collatz conjecture,open,none_known,mixed,problem-lists,Covered in problem-lists standalone; counterexample would be finite certificate
+WIKI-A-081,Dynamical systems,growth models,Eden model Lyapunov dimension problem,open,none_known,mixed,none,Exact shape and fluctuation exponents
+WIKI-A-082,Dynamical systems,complex dynamics,Fatou hyperbolic density conjecture,open,none_known,formal_proof,none,Hyperbolicity density in rational dynamics
+WIKI-A-083,Dynamical systems,ergodic theory,Furstenberg x2 x3 conjecture,open,none_known,formal_proof,none,Invariant measures for times 2 and times 3 maps
+WIKI-A-084,Dynamical systems,chaos,Kaplan-Yorke conjecture,open,none_known,formal_proof,none,Lyapunov dimension equals information dimension
+WIKI-A-085,Dynamical systems,homogeneous dynamics,Margulis measure classification conjecture,open,none_known,formal_proof,none,Classification of invariant measures in higher rank settings
+WIKI-A-086,Dynamical systems,ODE,Hilbert-Arnold limit cycles bound problem,open,none_known,formal_proof,problem-lists,Covered in problem-lists smale and hilbert; overlaps Hilbert 16 row
+WIKI-A-087,Dynamical systems,complex dynamics,MLC conjecture Mandelbrot set locally connected,open,none_known,formal_proof,problem-lists,Covered in problem-lists smale as part of hyperbolicity problem
+WIKI-A-088,Dynamical systems,billiards,Outer billiards unbounded orbits problem,open,none_known,mixed,none,Existence of unbounded orbits for convex tables
+WIKI-A-089,Dynamical systems,quantum chaos,Quantum unique ergodicity conjecture,open,none_known,formal_proof,none,Arithmetic case proved; general manifolds open
+WIKI-A-090,Dynamical systems,ergodic theory,Rokhlin multiple mixing problem,open,none_known,formal_proof,none,Mixing implies multiple mixing
+WIKI-A-091,Dynamical systems,billiards,Triangular billiards periodic trajectories problem,open,none_known,mixed,none,Periodic billiard paths in all triangles; obtuse case hard
+WIKI-A-092,Dynamical systems,symplectic geometry,Weinstein conjecture periodic orbits,open,none_known,formal_proof,none,Periodic Reeb orbits on contact manifolds; many cases proved
+WIKI-A-093,Dynamical systems,number theory,Juggler sequence termination problem,open,none_known,mixed,none,Counterexample orbit would refute; resembles Collatz row
+WIKI-A-094,Dynamical systems,control theory,Lyapunov second method scope problem,open,none_known,theory_only,none,Scope and converse questions; statement needs sharpening
+WIKI-A-095,Dynamical systems,cellular automata,Reversible cellular automaton 3d locally reversible problem,open,none_known,finite_certificate,none,Finite local rule counterexample or construction would settle cases
+WIKI-A-096,Games,puzzles,Sudoku number of unique solution grids problem,open,none_known,computation,none,Exact counts by grid type; distinct from minimal givens rows
+WIKI-A-097,Games,puzzles,Sudoku minimal number of givens for unique solution,open,none_known,computation,none,Known minimum 17 for standard Sudoku; variants open; check variant before claim
+WIKI-A-098,Games,puzzles,Sudoku maximum givens in a minimal puzzle,open,none_known,computation,none,Largest minimal uniquely solvable puzzle; distinct Sudoku rows above
+WIKI-A-099,Games,combinatorial games,Tic-tac-toe dimension threshold problem,open,none_known,computation,none,Hales-Jewett type threshold for higher dimensional boards
+WIKI-A-100,Games,board games,Chess perfect play outcome problem,open,none_known,computation,none,Game theoretic value of standard chess; computation infeasible at present
+WIKI-A-101,Games,board games,Go perfect komi problem,open,none_known,computation,none,Fair komi under perfect play by board size
+WIKI-A-102,Games,card games and caps,Set game cap set maximum problem,open,none_known,computation,none,Largest cap in finite geometry setting per dimension
+WIKI-A-103,Games,combinatorial games,Octal games nim sequence periodicity,open,none_known,finite_certificate,none,Period certificate per game; general periodicity open
+WIKI-A-104,Games,combinatorial games,Grundy game nim sequence periodicity,open,none_known,computation,none,Periodicity of Grundy splitting game sequence
+WIKI-A-105,Games,search games,Rendezvous problem,open,none_known,formal_proof,none,Optimal rendezvous search strategies

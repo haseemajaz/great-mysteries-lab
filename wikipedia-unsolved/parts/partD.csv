@@ -1,0 +1,173 @@
+# Great Mysteries Lab, Wikipedia unsolved registry part D
+# AI declared: compiled with AI assistance. Local registry only, no posting.
+# Solved 0, claims 0. Active claim rows are flagged, not settled.
+id,category,subcategory,problem,status,prize,checkability,lab_coverage,notes
+D001,number_theory,general,Carmichael totient function conjecture: every value has multiplicity at least 2,open,none_known,formal_proof,none,Counterexample would be finite; proof is universal
+D002,number_theory,general,Catalan-Dickson conjecture: aliquot sequences terminate,open,none_known,computation,none,One nonterminating sequence is hard to certify; bounded search only
+D003,number_theory,general,Exponent pair conjecture: optimal exponent pairs exist,open,none_known,formal_proof,none,Analytic estimate
+D004,number_theory,general,Gauss circle problem: optimal error exponent for lattice points in a circle,open,none_known,mixed,none,Exponent determination; computation supports bounds
+D005,number_theory,general,Grimm conjecture: consecutive composites have distinct prime divisors,open,none_known,formal_proof,none,Counterexample finite in principle
+D006,number_theory,general,Hall conjecture: |y^2-x^3| lower bound for nonzero values,open,none_known,formal_proof,none,Diophantine inequality
+D007,number_theory,general,Lehmer totient problem: composite n with phi(n) dividing n-1,open,none_known,finite_certificate,none,One example would settle existence; none known
+D008,number_theory,general,Magic square of squares: 3x3 magic square of distinct squares,open,none_known,finite_certificate,none,One square is a finite certificate; impossibility is proof
+D009,number_theory,general,Mahler 3/2 problem: fractional parts of (3/2)^n stay away from 0 and 1 in stated sense,open,none_known,formal_proof,none,Dynamical Diophantine
+D010,number_theory,general,Newman partition congruences conjecture,open,none_known,formal_proof,none,Partition congruences for primes
+D011,number_theory,general,Scholz conjecture: addition chain length bound l(2^n-1),open,none_known,mixed,none,Finite cases computable; general bound proof
+D012,number_theory,general,Singmaster conjecture: bounded multiplicity of entries in Pascal triangle,open,none_known,mixed,none,Counterexample search plus proof
+D013,number_theory,general,Sister Beiter conjecture: cyclotomic polynomial coefficient bound,open,none_known,formal_proof,none,Coefficient estimate
+D014,number_theory,general,Perfect numbers: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D015,number_theory,general,Odd perfect number exists,open,none_known,finite_certificate,none,One example settles; nonexistence is proof
+D016,number_theory,general,Quasiperfect number exists,open,none_known,finite_certificate,none,One example settles
+D017,number_theory,general,Almost perfect number not a power of 2 exists,open,none_known,finite_certificate,none,One example settles
+D018,number_theory,general,Amicable pair of opposite parity exists,open,none_known,finite_certificate,none,One pair settles
+D019,number_theory,general,Betrothed pair of same parity exists,open,none_known,finite_certificate,none,One pair settles
+D020,number_theory,general,Relatively prime amicable pair exists,open,none_known,finite_certificate,none,One pair settles
+D021,number_theory,general,Amicable pairs: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D022,number_theory,general,Betrothed pairs: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D023,number_theory,general,Giuga numbers: infinitely many exist,open,none_known,formal_proof,none,Infinitude
+D024,number_theory,general,"Lychrel numbers in base 10 exist, notably 196",open,none_known,computation,none,No finite iteration proves nontermination
+D025,number_theory,general,Odd noncototient exists,open,none_known,finite_certificate,none,One example with proof of noncototient status
+D026,number_theory,general,Odd weird number exists,open,none_known,finite_certificate,none,One example settles
+D027,number_theory,general,"(2,5)-perfect number exists",open,none_known,finite_certificate,none,One example settles
+D028,number_theory,general,"Taxicab(5,2,n) exists for n greater than 1 in stated sense",open,none_known,finite_certificate,none,Explicit representations are finite certificate
+D029,number_theory,general,Covering system with odd distinct moduli exists,open,none_known,finite_certificate,none,Explicit covering system settles; impossibility is proof
+D030,number_theory,general,Pi is normal,open,none_known,formal_proof,none,Normality of a specific constant
+D031,number_theory,general,Every irrational algebraic number is normal,open,none_known,formal_proof,none,Universal normality
+D032,number_theory,general,10 is solitary,open,none_known,mixed,none,Friendly number exclusion; finite divisor structure plus proof
+D033,number_theory,additive,Erdos-Turan conjecture on additive bases,open,none_known,formal_proof,none,Representation function unbounded
+D034,number_theory,additive,Gilbreath conjecture: iterated prime differences start with 1,open,none_known,computation,none,Finite verification to bounds; general proof open
+D035,number_theory,additive,Goldbach conjecture: every even integer above 2 is sum of two primes,open,none_known,formal_proof,landau,DUPLICATE FLAG: also Landau problems sub-bullet and primes section row in this part
+D036,number_theory,additive,Lander Parkin Selfridge conjecture: equal sums of like powers,open,none_known,mixed,none,Counterexample finite; general bound proof
+D037,number_theory,additive,"Lemoine conjecture: odd integer above 5 is prime plus twice a prime, even semiprime form as listed",open,none_known,formal_proof,none,Additive prime representation
+D038,number_theory,additive,Minimum overlap problem: optimal partition overlap constant,open,none_known,mixed,none,Exact constant determination
+D039,number_theory,additive,Pollock conjectures on figurate numbers,open,none_known,mixed,none,Bundled conjectures; some cases computational
+D040,number_theory,additive,Recaman sequence: every nonnegative integer appears,open,none_known,computation,none,Appearance of each value finite; all values proof
+D041,number_theory,additive,Waring problem: exact values of g(k) and G(k) for remaining k,open,none_known,mixed,none,Finite cases plus analytic proof
+D042,number_theory,additive,Ulam numbers density conjecture,open,none_known,formal_proof,none,Asymptotic density
+D043,number_theory,additive,Szemeredi theorem refinement: growth of r_k(N),open,none_known,mixed,none,Quantitative bounds; exact growth open
+D044,number_theory,algebraic,Class number problem for real quadratic fields: infinitely many with unique factorization,open,none_known,formal_proof,none,Infinitude of class number 1
+D045,number_theory,algebraic,Fontaine-Mazur conjectures,open,none_known,theory_only,none,Bundled; Galois representations
+D046,number_theory,algebraic,Gan-Gross-Prasad conjectures,open,none_known,theory_only,none,Bundled in source list as single item
+D047,number_theory,algebraic,Greenberg conjectures,open,none_known,theory_only,none,Bundled; Iwasawa theory
+D048,number_theory,algebraic,Hermite problem: periodic sequence characterising algebraic numbers,open,none_known,theory_only,none,Continued fraction generalisation
+D049,number_theory,algebraic,Hilbert ninth problem: general reciprocity law,open,none_known,theory_only,hilbert,Hilbert problem; formulation dependent
+D050,number_theory,algebraic,Hilbert twelfth problem: Kronecker-Weber extension to general number fields,open,none_known,theory_only,hilbert,Hilbert problem; explicit class field theory
+D051,number_theory,algebraic,Kummer-Vandiver conjecture on class numbers of cyclotomic fields,open,none_known,mixed,none,Finite checks for primes; general proof
+D052,number_theory,algebraic,Lang-Trotter conjecture for supersingular primes,open,none_known,formal_proof,none,Density prediction
+D053,number_theory,algebraic,Stark conjectures including Brumer-Stark,open,none_known,theory_only,none,Bundled; L-values and units
+D054,number_theory,algebraic,Power basis fields characterisation,open,none_known,theory_only,none,Characterise fields with power integral basis
+D055,number_theory,analytic,Beilinson conjectures on L-values,open,none_known,theory_only,none,Bundled
+D056,number_theory,analytic,Selberg class equals automorphic L-functions,active_claim,none_known,theory_only,none,"FLAG: claimed disproof listed in solved section 2026; treat as active claim, not settled"
+D057,number_theory,analytic,Hardy-Littlewood conjectures on zeta function,open,none_known,formal_proof,none,Bundled zeta conjectures
+D058,number_theory,analytic,Keating-Snaith conjecture: moments of zeta,open,none_known,formal_proof,none,Random matrix prediction
+D059,number_theory,analytic,Hilbert-Polya conjecture: spectral operator for zeta zeros,open,none_known,theory_only,millennium,Riemann related
+D060,number_theory,analytic,Grand Riemann hypothesis for automorphic L-functions,active_claim,none_known,formal_proof,millennium,FLAG: active claim GRH 2026; not settled
+D061,number_theory,analytic,Montgomery pair correlation conjecture,open,none_known,formal_proof,none,Zeta zero spacing
+D062,number_theory,analytic,Piltz divisor problem: optimal error exponent,open,none_known,mixed,none,Divisor summatory exponent
+D063,number_theory,analytic,Dirichlet divisor problem: optimal error exponent,open,none_known,mixed,none,Divisor summatory exponent
+D064,number_theory,analytic,Ramanujan-Petersson generalisations,open,none_known,theory_only,none,Bundled generalisations
+D065,number_theory,analytic,Selberg quarter conjecture for Maass forms,open,none_known,formal_proof,none,Eigenvalue bound
+D066,number_theory,analytic,Selberg orthogonality conjecture,active_claim,none_known,formal_proof,none,"FLAG: claimed disproof 2026; inconsistency with Selberg class claim to reconcile, not settled"
+D067,number_theory,arithmetic_geometry,Manin conjecture: rational points on Fano varieties,open,none_known,formal_proof,none,Counting asymptotic
+D068,number_theory,arithmetic_geometry,Sato-Tate generalisations,open,none_known,theory_only,none,Bundled generalisations
+D069,number_theory,arithmetic_geometry,Rational distance problem: point at rational distance from all corners of unit square,open,none_known,finite_certificate,none,One point settles existence; nonexistence proof
+D070,number_theory,arithmetic_geometry,n conjecture: abc generalisation to n terms,open,none_known,formal_proof,none,Generalised abc
+D071,number_theory,computational,Integer factorization in polynomial time,open,none_known,mixed,none,Algorithm plus proof; classical or quantum scope must be stated
+D072,number_theory,computational,Discrete logarithm in polynomial time,open,none_known,mixed,none,Algorithm plus proof
+D073,number_theory,computational,Elliptic curve discrete logarithm in subexponential time,open,none_known,mixed,none,Algorithm plus proof
+D074,number_theory,computational,Odd greedy expansion: rationals with odd denominator have finite odd greedy expansion,open,none_known,mixed,none,Counterexample finite; general proof
+D075,number_theory,diophantine_approximation,Littlewood conjecture in Diophantine approximation,open,none_known,formal_proof,none,Simultaneous approximation
+D076,number_theory,diophantine_approximation,Euler-Mascheroni constant gamma irrational or transcendental and Catalan constant G transcendental,open,none_known,formal_proof,none,Bundled two constants in one row as listed
+D077,number_theory,diophantine_approximation,Exponential periods characterisation conjecture,open,none_known,theory_only,none,Kontsevich-Zagier type characterisation
+D078,number_theory,diophantine_approximation,Irrationality measure of gamma and related constants,open,none_known,mixed,none,Exact measures unknown
+D079,number_theory,diophantine_approximation,Khinchin conjecture: geometric mean of continued fraction terms for almost all numbers,open,none_known,formal_proof,none,Metric continued fractions; related constant
+D080,number_theory,diophantine_approximation,Hartmanis-Stearns conjecture on real-time computable irrationals,open,none_known,theory_only,none,Complexity and Diophantine approximation
+D081,number_theory,diophantine_equations,Erdos-Moser problem on unit fractions / power sums uniqueness as listed,open,none_known,formal_proof,none,Uniqueness statement as listed in source
+D082,number_theory,diophantine_equations,Erdos-Straus conjecture: 4/n as sum of three unit fractions,open,none_known,computation,none,Verified to bounds; general proof
+D083,number_theory,diophantine_equations,Goormaghtigh conjecture: repunit equation solutions,open,none_known,mixed,none,Finite solutions prediction
+D084,number_theory,diophantine_equations,Markov uniqueness conjecture,open,none_known,mixed,none,Uniqueness in Markov triples
+D085,number_theory,diophantine_equations,Sum of three cubes: which integers are sum of three rational/integer cubes as listed,open,none_known,computation,standalone,Standalone lab coverage; individual cases finite certificates
+D086,number_theory,diophantine_equations,Sum of four cubes: every integer is sum of four cubes in stated sense,open,none_known,mixed,none,Representation problem
+D087,number_theory,primes,Agoh-Giuga conjecture: Bernoulli number characterisation of primes,open,none_known,mixed,none,Counterexample finite
+D088,number_theory,primes,Agrawal conjecture: polynomial congruence characterisation,open,none_known,mixed,none,Counterexample finite; would affect primality testing
+D089,number_theory,primes,Bunyakovsky conjecture: polynomial takes infinitely many prime values,open,none_known,formal_proof,none,Prime values of polynomials
+D090,number_theory,primes,Catalan Mersenne conjecture: iterated Mersenne numbers eventually composite,open,none_known,computation,none,Sequence reaches composite prediction
+D091,number_theory,primes,Dickson conjecture: linear forms simultaneously prime infinitely often,open,none_known,formal_proof,none,Prime tuples generalisation
+D092,number_theory,primes,Dubner conjecture: even number sum of two twin-having primes,open,none_known,formal_proof,none,Additive prime form
+D093,number_theory,primes,Elliott-Halberstam conjecture: primes in arithmetic progressions,open,none_known,formal_proof,none,Level of distribution
+D094,number_theory,primes,Feit-Thompson conjecture: quotient divisibility for distinct primes,open,none_known,mixed,none,Counterexample finite
+D095,number_theory,primes,Fortune conjecture: fortunate numbers are composite,open,none_known,finite_certificate,none,One prime fortunate number would disprove; proof universal
+D096,number_theory,primes,Gillies conjecture: Mersenne prime divisors distribution,open,none_known,formal_proof,none,Statistical prediction
+D097,number_theory,primes,Goldbach conjecture (primes section listing),open,none_known,formal_proof,landau,DUPLICATE FLAG: Landau sub-bullet duplicate of additive row
+D098,number_theory,primes,Legendre conjecture: prime between consecutive squares,open,none_known,formal_proof,landau,Landau problem
+D099,number_theory,primes,Twin prime conjecture: infinitely many twin primes,open,none_known,formal_proof,landau,Landau problem
+D100,number_theory,primes,Primes of form n^2+1: infinitely many,open,none_known,formal_proof,landau,Landau problem
+D101,number_theory,primes,Linnik theorem related problems,open,none_known,mixed,none,Bundled problems around least prime in AP
+D102,number_theory,primes,New Mersenne conjecture,open,none_known,mixed,none,"Characterisation involving Mersenne, Wagstaff, Fermat forms"
+D103,number_theory,primes,Polignac conjecture: infinitely many prime gaps of each even size,open,none_known,formal_proof,none,Prime gaps
+D104,number_theory,primes,Schinzel hypothesis H,open,none_known,formal_proof,none,Prime values of polynomial families
+D105,number_theory,primes,Selfridge conjecture: 78557 is lowest Sierpinski number,open,none_known,computation,none,Remaining candidates to eliminate
+D106,number_theory,primes,Converse of Wolstenholme theorem,open,none_known,mixed,none,Counterexample finite
+D107,number_theory,primes,Euclid numbers are squarefree,open,none_known,mixed,none,Counterexample finite
+D108,number_theory,primes,Fermat numbers are squarefree,open,none_known,mixed,none,Counterexample finite
+D109,number_theory,primes,Mersenne prime index squarefree in stated sense,open,none_known,mixed,none,As listed
+D110,number_theory,primes,Composite c with 2^(c-1) congruent 1 mod c^2 exists / classification as listed,open,none_known,finite_certificate,none,Explicit composite would be finite certificate
+D111,number_theory,primes,Wall-Sun-Sun primes exist,open,none_known,finite_certificate,none,One prime settles existence; none known
+D112,number_theory,primes,Wieferich prime base 47 exists / smallest as listed,open,none_known,finite_certificate,none,One prime settles existence
+D113,number_theory,primes,Balanced primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D114,number_theory,primes,Cluster primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D115,number_theory,primes,Cousin primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D116,number_theory,primes,Cullen primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D117,number_theory,primes,Euclid primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D118,number_theory,primes,Fibonacci primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D119,number_theory,primes,Kummer primes: infinitely many in stated form,open,none_known,formal_proof,none,Infinitude
+D120,number_theory,primes,Kynea primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D121,number_theory,primes,Lucas primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D122,number_theory,primes,Mersenne primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D123,number_theory,primes,Newman-Shanks-Williams primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D124,number_theory,primes,Palindromic primes in every base: infinitely many,open,none_known,formal_proof,none,Infinitude per base
+D125,number_theory,primes,Pell primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D126,number_theory,primes,Pierpont primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D127,number_theory,primes,Prime quadruplets: infinitely many,open,none_known,formal_proof,none,Infinitude
+D128,number_theory,primes,Prime triplets: infinitely many,open,none_known,formal_proof,none,Infinitude
+D129,number_theory,primes,Siegel regular primes density conjecture,open,none_known,formal_proof,none,Density prediction
+D130,number_theory,primes,Sexy primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D131,number_theory,primes,Safe primes and Sophie Germain primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D132,number_theory,primes,Wagstaff primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D133,number_theory,primes,Wieferich primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D134,number_theory,primes,Wilson primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D135,number_theory,primes,Wolstenholme primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D136,number_theory,primes,Woodall primes: infinitely many,open,none_known,formal_proof,none,Infinitude
+D137,number_theory,primes,Prime that is Wieferich type for both bases 2 and 3 exists,open,none_known,finite_certificate,none,One prime settles
+D138,number_theory,primes,Euclid-Mullin sequence contains every prime,open,none_known,computation,none,Appearance of each prime finite; all primes proof
+D139,number_theory,primes,Skewes number: smallest x where pi(x) exceeds li(x),open,none_known,mixed,none,Exact smallest value; bounds computational
+D140,number_theory,primes,Lucas-Wieferich pairs: infinitely many,open,none_known,formal_proof,none,Infinitude
+D141,number_theory,primes,"For fixed a, infinitely many primes p with a^(p-1) congruent 1 mod p^2",open,none_known,formal_proof,none,Wieferich type infinitude
+D142,number_theory,primes,Repunit primes in base b: infinitely many for each suitable b,open,none_known,formal_proof,none,Infinitude
+D143,number_theory,primes,General prime form k*b^n + c: infinitely many primes,open,none_known,formal_proof,none,General form as listed; conditions needed
+D144,number_theory,primes,Fermat numbers F_n composite for all n greater than 4,open,none_known,mixed,none,One prime would disprove; proof universal
+D145,number_theory,primes,Riesel conjecture: 509203 is lowest Riesel number,open,none_known,computation,none,Remaining candidates to eliminate
+D146,set_theory,general,Partition principle implies axiom of choice,open,none_known,theory_only,none,Set theory implication
+D147,set_theory,general,Woodin conjecture: GCH below strongly compact cardinal implies GCH everywhere,open,none_known,theory_only,none,Inner model / large cardinals
+D148,set_theory,general,GCH implies diamond on Ecf type sets as listed,open,none_known,theory_only,none,Diamond principles
+D149,set_theory,general,GCH implies aleph_2 Suslin tree statement as listed,open,none_known,theory_only,none,Suslin trees
+D150,set_theory,general,Singular cardinals hypothesis: bound at aleph_omega,open,none_known,theory_only,none,Cardinal arithmetic
+D151,set_theory,general,Woodin Omega conjecture,open,none_known,theory_only,none,Omega logic
+D152,set_theory,general,Consistency of strongly compact cardinal implies consistency of supercompact,open,none_known,theory_only,none,Consistency strength
+D153,set_theory,general,Jonsson algebra on aleph_omega exists,open,none_known,theory_only,none,Jonsson algebras
+D154,set_theory,general,Open coloring axiom consistent with continuum greater than aleph_2,open,none_known,theory_only,none,Consistency
+D155,set_theory,general,Reinhardt cardinals: nontrivial elementary embedding V to V,open,none_known,theory_only,none,Large cardinals; Kunen inconsistency context in ZF
+D156,topology,general,Baum-Connes conjecture: assembly map isomorphism,open,none_known,theory_only,none,K-theory
+D157,topology,general,Berge conjecture: lens space surgeries and knots,open,none_known,theory_only,none,Knot surgery
+D158,topology,general,Bing-Borsuk conjecture: homogeneous ANR is manifold,open,none_known,theory_only,none,Topology
+D159,topology,general,Borel conjecture: aspherical manifolds determined by fundamental group,open,none_known,theory_only,none,Rigidity
+D160,topology,general,Halperin conjecture: rational Serre spectral sequence,open,none_known,theory_only,none,Rational homotopy
+D161,topology,general,Hilbert-Smith conjecture: Lie group actions on manifolds,open,none_known,theory_only,none,Transformation groups
+D162,topology,general,Mazur conjectures in topology,open,none_known,theory_only,none,Bundled
+D163,topology,general,Novikov conjecture: homotopy invariance of higher signatures,open,none_known,theory_only,none,Surgery theory
+D164,topology,general,Quadrisecants conjecture for wild knots,open,none_known,theory_only,none,Knot geometry
+D165,topology,general,Telescope conjecture of Ravenel,open,none_known,theory_only,none,"Chromatic homotopy; note later claimed disproof outside this list scope, verify before reuse"
+D166,topology,general,Unknotting problem in polynomial time,open,none_known,mixed,none,Algorithm plus proof
+D167,topology,general,Volume conjecture: knot complements and quantum invariants,open,none_known,theory_only,none,Quantum topology
+D168,topology,general,Zeeman conjecture: collapsibility of 2-complexes,open,none_known,theory_only,none,PL topology
+D169,topology,general,Nearby Lagrangian conjecture: cotangent bundles,open,none_known,theory_only,none,Symplectic geometry

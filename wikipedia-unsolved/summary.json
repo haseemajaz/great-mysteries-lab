@@ -1,0 +1,76 @@
+{
+  "total_rows": 532,
+  "by_category": {
+    "Algebra": 31,
+    "Group theory": 11,
+    "Representation theory": 4,
+    "Analysis": 13,
+    "Combinatorics": 16,
+    "Dynamical systems": 20,
+    "Games": 10,
+    "geometry": 92,
+    "graph_theory": 73,
+    "model_theory": 23,
+    "probability": 1,
+    "number_theory": 145,
+    "set_theory": 10,
+    "topology": 14,
+    "notable_lists": 20,
+    "solved_since_2020": 49
+  },
+  "by_status": {
+    "open": 398,
+    "partial": 74,
+    "duplicate_of_partB-011": 1,
+    "partially_resolved": 1,
+    "active_claim": 6,
+    "duplicate_of_D035": 1,
+    "solved": 1,
+    "indeterminate": 1,
+    "active_claim_2026": 35,
+    "solved_2020": 4,
+    "solved_2025": 3,
+    "solved_2024": 2,
+    "partial_2025": 1,
+    "solved_2023": 1,
+    "solved_2022": 1,
+    "solved_2021": 2
+  },
+  "by_checkability": {
+    "formal_proof": 194,
+    "finite_certificate": 77,
+    "mixed": 143,
+    "computation": 35,
+    "theory_only": 83
+  },
+  "lab_coverage_none": 485,
+  "lab_coverage_some": 47,
+  "duplicates_marked": [
+    [
+      "partB-092",
+      "partB-011",
+      "Hilbert third problem in non-Euclidean geometry"
+    ],
+    [
+      "D097",
+      "D035",
+      "Goldbach conjecture (primes section listing)"
+    ]
+  ],
+  "bundled_flagged": 29,
+  "prize_rows": [
+    "WIKI-A-068 Sunflower conjecture | USD 1000 Erdos problem 20",
+    "C012 Erdos-Faber-Lovasz clique unions conjecture | historical_erdos_reward_reported_current_route_not_verified",
+    "C022 Conway thrackle conjecture | conway_1000_usd_historical_offer_verify_current_claim_route",
+    "C031 Conway 99-graph SRG(99,14,1,2) existence problem | conway_1000_usd_historical_offer_verify_current_claim_route",
+    "L001 Hodge conjecture | Clay USD 1m",
+    "L002 P versus NP | Clay USD 1m",
+    "L003 Yang-Mills existence and mass gap | Clay USD 1m",
+    "L004 Navier-Stokes existence and smoothness | Clay USD 1m",
+    "L005 Riemann hypothesis | Clay USD 1m",
+    "L006 Birch and Swinnerton-Dyer conjecture | Clay USD 1m",
+    "L007 Poincare conjecture | Clay USD 1m declined",
+    "L015 Erdos problems 1221 plus | 114 prizes face USD 59733 in lab registry",
+    "S031 Beal conjecture | USD 1m prize historically, claim route verify"
+  ]
+}

@@ -1,0 +1,97 @@
+# Great Mysteries Lab, Wikipedia unsolved registry part B
+# AI declared: compiled with AI assistance, local registry only, no posting, cost $0
+# Solved 0, claims 0. Status and notes are registry flags to verify, not solutions or claims.
+# No em dash used. Duplicate and claimed-disproof flags are in notes.
+id,category,subcategory,problem,status,prize,checkability,lab_coverage,notes
+partB-001,geometry,algebraic,Abundance conjecture,partial,none_known,theory_only,none,Known in low dimensions; general case open
+partB-002,geometry,algebraic,Bass conjecture on K-groups,open,none_known,theory_only,none,Finite generation of K-groups of rings of integers type statements
+partB-003,geometry,algebraic,Bass-Quillen conjecture,partial,none_known,theory_only,none,Known in many cases; general regular local ring case open
+partB-004,geometry,algebraic,Deligne conjectures (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work
+partB-005,geometry,algebraic,Deligne conjecture on Hochschild cohomology,partial,none_known,formal_proof,none,Hochschild cochain complex carries algebra structure up to homotopy; variants remain
+partB-006,geometry,algebraic,Dixmier conjecture for Weyl algebra n=1 and n=2,partial,none_known,formal_proof,none,FLAG: n>=3 claimed disproof 2026 in solved section; verify claim before use; n=1 and n=2 remain
+partB-007,geometry,algebraic,Froberg conjecture,partial,none_known,mixed,none,Hilbert series of generic forms; known in some cases; counterexample would be finite
+partB-008,geometry,algebraic,Fujita conjecture,partial,none_known,theory_only,none,Freeness and very ampleness bounds; known in low dimensions
+partB-009,geometry,algebraic,General elephant conjecture,partial,none_known,theory_only,none,Known in many cases; general statement open
+partB-010,geometry,algebraic,Hartshorne conjectures (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work
+partB-011,geometry,algebraic,Spherical and hyperbolic scissors congruence,open,none_known,formal_proof,none,DUPLICATE FLAG: duplicate of Hilbert third problem non-Euclidean partB-092; keep one canonical row
+partB-012,geometry,algebraic,Jacobian conjecture in dimension 2,partial,none_known,finite_certificate,problem-lists/smale,FLAG: higher dimension claimed disproof 2026 in solved section; verify claim before use; dimension 2 remains; a counterexample map is finitely checkable
+partB-013,geometry,algebraic,MNOP conjecture Gromov-Witten and Donaldson-Thomas correspondence,partial,none_known,theory_only,none,Proved in many cases; full generality open
+partB-014,geometry,algebraic,Nagata conjecture on curves,partial,none_known,mixed,none,Seshadri constants and curves through generic points; some cases known
+partB-015,geometry,algebraic,Nagata-Biran conjecture on Seshadri constants,open,none_known,mixed,none,Packing interpretation gives computational dents; proof is theoretical
+partB-016,geometry,algebraic,Nakai conjecture,partial,none_known,theory_only,none,Known in some dimensions; general case open
+partB-017,geometry,algebraic,Parshin conjecture,open,none_known,theory_only,none,K-theory of smooth projective varieties over finite fields
+partB-018,geometry,algebraic,Section conjecture,partial,none_known,theory_only,none,Anabelian geometry; known for some classes of curves
+partB-019,geometry,algebraic,Standard conjectures on algebraic cycles (bundled),partial,none_known,theory_only,none,Bundled entry; split into individual conjectures before work; adjacent to Hodge lane but not covered by it
+partB-020,geometry,algebraic,Tate conjecture on algebraic cycles,partial,none_known,theory_only,none,Known in some cases; adjacent to Hodge lane but not covered by it
+partB-021,geometry,algebraic,Virasoro conjecture,partial,none_known,theory_only,none,Gromov-Witten theory; known in some cases
+partB-022,geometry,algebraic,Zariski multiplicity conjecture,partial,none_known,theory_only,none,Known in some dimensions
+partB-023,geometry,algebraic,Infinite flips in dimension greater than 3,open,none_known,theory_only,none,Termination of flips known in dimension 3; higher dimensions open
+partB-024,geometry,algebraic,Resolution of singularities in characteristic p,partial,none_known,theory_only,none,Known in low dimensions; general positive characteristic case open
+partB-025,geometry,covering_packing,Borsuk conjecture,partial,none_known,finite_certificate,none,False in high dimensions; remaining dimensions open; a counterexample set is finitely checkable
+partB-026,geometry,covering_packing,Rado conjecture on covering squares,open,none_known,mixed,none,"Covering a square by smaller squares; explicit coverings checkable, optimality needs proof"
+partB-027,geometry,covering_packing,Erdos-Oler conjecture on circle packing,partial,none_known,mixed,none,Optimal packing of equal circles in a triangle type bounds
+partB-028,geometry,covering_packing,Disk covering problem r(n),partial,none_known,computation,none,Smallest disk covering n unit disks; exact values known only for small n; candidate configurations computable
+partB-029,geometry,covering_packing,Kissing number in other dimensions,partial,none_known,mixed,none,"Exact values known in few dimensions; explicit configurations checkable, upper bounds need proof"
+partB-030,geometry,covering_packing,Reinhardt conjecture smoothed octagon,open,none_known,mixed,none,"Worst packing shape in the plane; candidate shape computable, optimality needs proof"
+partB-031,geometry,covering_packing,Sphere packing in other dimensions,partial,none_known,mixed,none,"Solved in dimensions 3, 8 and 24; other dimensions open"
+partB-032,geometry,covering_packing,Square packing wasted space,partial,none_known,computation,none,Packing unit squares in a square; exact optima known for small n; search and certificates possible for fixed n
+partB-033,geometry,covering_packing,Ulam worst packing solid conjecture,open,none_known,mixed,none,Sphere conjectured worst packing convex solid in 3 dimensions
+partB-034,geometry,covering_packing,Tammes problem for nodes greater than 14 except 24,partial,none_known,computation,none,Exact solutions known up to 14 and for 24 points; fixed n candidates computable and checkable
+partB-035,geometry,differential,Differential Poincare conjecture in remaining dimensions,partial,none_known,theory_only,none,Exotic spheres and smooth structures; adjacent to millennium poincare lane but not covered by it
+partB-036,geometry,differential,Spherical Bernstein problem,partial,none_known,formal_proof,none,Known in some dimensions
+partB-037,geometry,differential,Caratheodory conjecture on umbilical points,partial,none_known,formal_proof,none,FLAG: C4 case claimed 2025 in solved section; verify claim before use; general case open
+partB-038,geometry,differential,Cartan-Hadamard conjecture isoperimetric inequality,partial,none_known,formal_proof,none,Known in low dimensions
+partB-039,geometry,differential,Chern conjecture on affine Euler characteristic,partial,none_known,formal_proof,none,Known in some cases
+partB-040,geometry,differential,Chern conjectures on hypersurfaces in spheres (bundled),partial,none_known,formal_proof,none,Bundled entry; split into individual conjectures before work
+partB-041,geometry,differential,Closed curve conditions problem,open,none_known,formal_proof,none,Conditions for a closed curve in space; formulation varies by source
+partB-042,geometry,differential,Filling area conjecture hemisphere,partial,none_known,formal_proof,none,Known in some cases
+partB-043,geometry,differential,Hopf conjectures on curvature and Euler characteristic (bundled),partial,none_known,formal_proof,none,Bundled entry; split into individual conjectures before work
+partB-044,geometry,differential,Landsberg-Berwald problem,open,none_known,formal_proof,none,Finsler geometry; Landsberg spaces that are not Berwald
+partB-045,geometry,differential,Osserman conjecture,partial,none_known,formal_proof,none,Known in many dimensions
+partB-046,geometry,differential,Yau conjecture on first eigenvalue,partial,none_known,formal_proof,none,Known in some cases; eigenvalue bounds for minimal hypersurfaces
+partB-047,geometry,differential,Kao-Lai-Osting conjecture on torus eigenvalue,partial,none_known,mixed,none,k=1 theorem; k=2 preprint 2026 to verify; k>=3 open
+partB-048,geometry,discrete,Big-line-big-clique conjecture,open,none_known,finite_certificate,none,A finite counterexample configuration would be checkable
+partB-049,geometry,discrete,Dirac-Motzkin conjecture on ordinary lines,partial,none_known,finite_certificate,none,Lower bound on ordinary lines; extremal configurations finite and checkable
+partB-050,geometry,discrete,General realizability problem acoptic polyhedra,open,none_known,finite_certificate,none,Realizability of acoptic polyhedra; a realization is finitely checkable
+partB-051,geometry,discrete,Hadwiger conjecture on covering convex bodies,partial,none_known,mixed,none,Covering number of convex bodies; known in plane and special cases; explicit coverings checkable
+partB-052,geometry,discrete,Happy ending problem for arbitrary n,partial,none_known,mixed,none,Exact values known for small n; general formula open; fixed n configurations and searches finite
+partB-053,geometry,discrete,Heilbronn triangle problem bounds,partial,none_known,mixed,none,Bounds known; exact asymptotics open; fixed n point sets computable
+partB-054,geometry,discrete,Kalai conjecture on 3-dimensional centrally symmetric polytopes,open,none_known,finite_certificate,none,A counterexample polytope would be finitely checkable
+partB-055,geometry,discrete,Kobon triangle problem,partial,none_known,finite_certificate,none,Maximum non-overlapping triangles from line arrangements; exact for small n; arrangements finitely checkable
+partB-056,geometry,discrete,Kusner conjecture equidistant sets in L1,partial,none_known,finite_certificate,none,Equidistant sets in Manhattan metric; explicit sets checkable
+partB-057,geometry,discrete,McMullen problem projective convex position,partial,none_known,finite_certificate,none,Largest set in general position with no large convex subset; configurations finite
+partB-058,geometry,discrete,Opaque forest problem,partial,none_known,mixed,none,"Shortest opaque forest for a region; candidate forests computable, optimality needs proof"
+partB-059,geometry,discrete,Orchard planting problem 3-point lines,partial,none_known,finite_certificate,none,Maximum 3-point lines for n points; constructions finite and checkable for fixed n
+partB-060,geometry,discrete,Unit distances problem maximum,partial,none_known,mixed,none,"Maximum unit distances among n points; constructions finite, general bound open"
+partB-061,geometry,discrete,k-sets and halving lines bounds,partial,none_known,mixed,none,Bounds known; exact maxima open in general; fixed n configurations finite
+partB-062,geometry,discrete,Rectilinear crossing number versus halving lines,open,none_known,mixed,none,Relation between crossing number and halving lines; fixed n values computable
+partB-063,geometry,discrete,Tripod packing in a cube,partial,none_known,computation,none,Largest tripod fitting in a unit cube; candidate placements computable
+partB-064,geometry,euclidean,Atiyah conjecture on configurations,partial,none_known,finite_certificate,none,Determinant and configuration statements; finite configurations checkable
+partB-065,geometry,euclidean,Bellman lost in forest problem,partial,none_known,mixed,none,Shortest escape path for unknown position and orientation; solved for some shapes
+partB-066,geometry,euclidean,Borromean rings from non-circular unknots,open,none_known,finite_certificate,none,Whether Borromean rings can be built from congruent non-circular unknots; explicit construction checkable
+partB-067,geometry,euclidean,Connelly blooming net conjecture,open,none_known,finite_certificate,none,Blooming of polyhedral nets; explicit blooming motion checkable
+partB-068,geometry,euclidean,Danzer problem and Conway dead fly problem,partial,none_known,mixed,none,Danzer sets and density; bounds known; finite point sets checkable
+partB-069,geometry,euclidean,Dissection into orthoschemes,partial,none_known,finite_certificate,none,Which simplices dissect into orthoschemes; explicit dissections checkable
+partB-070,geometry,euclidean,Ehrhart volume conjecture,partial,none_known,mixed,none,Volume bound for lattice-free convex bodies; known in some cases
+partB-071,geometry,euclidean,Falconer distance set problem,partial,none_known,formal_proof,none,Hausdorff dimension threshold for distance sets; bounds known
+partB-072,geometry,euclidean,Hermite constants in other dimensions,partial,none_known,mixed,none,Exact values known in few dimensions; lattice candidates computable
+partB-073,geometry,euclidean,Holyhedron minimum faces,partial,none_known,finite_certificate,none,Holyhedron with fewest faces; explicit polyhedron checkable; lower bound needs proof
+partB-074,geometry,euclidean,Inscribed square problem Toeplitz,partial,none_known,formal_proof,none,Known for many curve classes; general Jordan curve case open
+partB-075,geometry,euclidean,Kakeya dimension conjecture,partial,none_known,formal_proof,none,3 dimensions proved 2025 per task note; higher dimensions open
+partB-076,geometry,euclidean,Kelvin problem Weaire-Phelan optimality,open,none_known,mixed,none,"Weaire-Phelan structure conjectured optimal foam; candidate structures computable, optimality needs proof"
+partB-077,geometry,euclidean,Lebesgue universal covering problem,partial,none_known,mixed,none,Smallest universal cover; bounds known; candidate covers checkable
+partB-078,geometry,euclidean,Mahler volume product conjecture,partial,none_known,mixed,none,Known in plane and some cases; candidate bodies computable
+partB-079,geometry,euclidean,Meissner bodies minimum volume constant width,open,none_known,mixed,none,Meissner bodies conjectured volume minimizers among constant width bodies
+partB-080,geometry,euclidean,Moser worm problem,partial,none_known,mixed,none,Smallest universal cover for unit length curves; bounds known; candidate covers checkable
+partB-081,geometry,euclidean,Moving sofa problem,open,none_known,mixed,none,"Largest sofa moving around a corner; candidate shapes computable, optimality needs proof"
+partB-082,geometry,euclidean,Parallelohedron spherical tiling patches problem,open,none_known,finite_certificate,none,Spherical tiling patches from parallelohedra; explicit patches checkable
+partB-083,geometry,euclidean,Parallelohedron Voronoi affine conjecture,partial,none_known,formal_proof,none,Every parallelohedron is an affine image of a Voronoi parallelohedron type statement; known in low dimensions
+partB-084,geometry,euclidean,Ropelength general expression,open,none_known,mixed,none,No general formula for minimum ropelength of a knot type
+partB-085,geometry,euclidean,Ropelength lower bound constant,partial,none_known,mixed,none,Best constant in ropelength lower bounds open; bounds known
+partB-086,geometry,euclidean,Ropelength upper bound linear,partial,none_known,mixed,none,Linear upper bound constants open; explicit embeddings computable
+partB-087,geometry,euclidean,Ropelength of open knots and ends,open,none_known,mixed,none,Ropelength behaviour for open knots and end conditions
+partB-088,geometry,euclidean,Shephard problem Durer net unfolding,partial,none_known,finite_certificate,none,"Every convex polyhedron has an edge unfolding; explicit unfoldings checkable, general proof open"
+partB-089,geometry,euclidean,Non-convex polyhedron with more than 7 faces pairwise sharing an edge,open,none_known,finite_certificate,none,Existence question; an explicit example would be finitely checkable
+partB-090,geometry,euclidean,Thomson problem sphere energy,partial,none_known,computation,none,Minimum energy of n electrons on a sphere; exact only for small n; fixed n candidates computable
+partB-091,geometry,euclidean,Classification of convex uniform 5-polytopes,open,none_known,mixed,none,Enumeration and classification open; candidate polytopes checkable
+partB-092,geometry,non_euclidean,Hilbert third problem in non-Euclidean geometry,open,none_known,formal_proof,none,DUPLICATE FLAG: duplicate of spherical and hyperbolic scissors congruence partB-011; keep one canonical row

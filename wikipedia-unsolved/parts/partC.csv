@@ -1,0 +1,100 @@
+# AI declared: Great Mysteries Lab Wikipedia unsolved registry part C, drafted with AI assistance. Solved 0 claims 0. Local only, no posting.
+# Status and prize fields are registry notes, not claims of solution. Verify current literature and prize claim routes before any external use.
+id,category,subcategory,problem,status,prize,checkability,lab_coverage,notes
+C001,graph_theory,algebraic,Babai invariant groups conjecture,open,none_known,formal_proof,none,Whether invariant groups of graphs have bounded composition factors in the Babai sense; counterexample would be finite but search space is not bounded a priori
+C002,graph_theory,algebraic,Brouwer Laplacian eigenvalue sums conjecture,open,none_known,mixed,none,"Sum of largest k Laplacian eigenvalues at most edges plus k(k+1)/2; finite counterexample checkable, general proof needed"
+C003,graph_theory,games_on_graphs,Gamma-theta eternal domination conjecture,open,none_known,finite_certificate,none,Eternal domination number equals clique cover related theta parameter for all graphs; finite counterexample possible
+C004,graph_theory,games_on_graphs,Graham pebbling Cartesian product conjecture,open,none_known,finite_certificate,none,Pebbling number of Cartesian product bounded by product of pebbling numbers; finite counterexample possible
+C005,graph_theory,games_on_graphs,Target pebbling single vertex conjecture,open,none_known,finite_certificate,none,Target pebbling bound when all pebbles must reach one specified vertex
+C006,graph_theory,games_on_graphs,Meyniel cop number conjecture,open,none_known,mixed,none,Cop number of connected n vertex graph is O(sqrt n); asymptotic statement
+C007,graph_theory,games_on_graphs,Vertex coloring game k to k+1 conjecture,open,none_known,finite_certificate,none,Game chromatic number exceeds ordinary chromatic number by at most one in the stated form
+C008,graph_theory,coloring_labeling,1-factorization of regular graphs conjecture,open,none_known,mixed,none,Edge colouring and 1-factorization bounds for regular graphs in the stated degree range
+C009,graph_theory,coloring_labeling,Perfect 1-factorization of complete graphs conjecture,open,none_known,mixed,none,Every 1-factorization of K_{2n} has a perfect pair of 1-factors for n beyond small cases
+C010,graph_theory,coloring_labeling,Cereceda coloring diameter degenerate graphs conjecture,open,none_known,mixed,none,Reconfiguration diameter bound for colourings of degenerate graphs
+C011,graph_theory,coloring_labeling,Earth-Moon biplanar chromatic number problem,open,none_known,finite_certificate,none,Chromatic number of union of two planar graphs; known bounds leave a small finite gap in colours
+C012,graph_theory,coloring_labeling,Erdos-Faber-Lovasz clique unions conjecture,partially_resolved,historical_erdos_reward_reported_current_route_not_verified,mixed,none,"Union of n cliques of size n pairwise sharing at most one vertex is n colourable; proved for sufficiently large n, intermediate finite range remains in standard accounts"
+C013,graph_theory,coloring_labeling,Graceful tree conjecture,open,none_known,finite_certificate,none,"Every tree has a graceful labelling; each finite tree is checkable, universal statement is not"
+C014,graph_theory,coloring_labeling,Rosa triangular cacti graceful labelling conjecture,open,none_known,finite_certificate,none,Triangular cacti are graceful in the Rosa form
+C015,graph_theory,coloring_labeling,Gyarfas-Sumner chi-bounded conjecture,open,none_known,formal_proof,none,"For fixed tree H, H-free graphs are chi-bounded; proved for many H, not all"
+C016,graph_theory,coloring_labeling,Hadwiger minor coloring conjecture,open,none_known,formal_proof,none,K_t minor free graphs are (t-1) colourable; major open general case
+C017,graph_theory,coloring_labeling,Hadwiger-Nelson unit distance chromatic number problem,open,none_known,finite_certificate,none,"Chromatic number of plane unit distance graph; known between 4 and 7 in standard accounts, finite unit distance graphs give lower bounds"
+C018,graph_theory,coloring_labeling,List coloring edge conjecture,open,none_known,mixed,none,List chromatic index equals chromatic index for multigraphs in the stated form
+C019,graph_theory,coloring_labeling,Overfull class 2 conjecture,open,none_known,mixed,none,Overfull condition characterises class 2 graphs in the stated degree range
+C020,graph_theory,coloring_labeling,Total coloring Behzad-Vizing conjecture,open,none_known,mixed,none,Total chromatic number at most Delta plus 2
+C021,graph_theory,drawing_embedding,Albertson crossing number conjecture,open,none_known,mixed,none,Crossing number at least that of complete graph on chromatic number of vertices
+C022,graph_theory,drawing_embedding,Conway thrackle conjecture,open,conway_1000_usd_historical_offer_verify_current_claim_route,finite_certificate,none,Thrackle has at most as many edges as vertices; finite counterexample drawing would refute
+C023,graph_theory,drawing_embedding,GNRS l1 embedding conjecture,open,none_known,formal_proof,none,Minor closed families embed into l1 with bounded distortion in Goemans-Linial form
+C024,graph_theory,drawing_embedding,Harborth integer edge planar graph problem,open,none_known,mixed,none,Which planar graphs have integer edge lengths in a straight line drawing; characterisation open
+C025,graph_theory,drawing_embedding,Negami projective planar cover conjecture,open,none_known,mixed,none,Graphs with projective planar covers are projective planar in the stated covering form
+C026,graph_theory,drawing_embedding,Strong Papadimitriou-Ratajczak greedy embedding conjecture,open,none_known,mixed,none,Strong form of greedy embedding of planar triangulations and related graphs
+C027,graph_theory,drawing_embedding,Turan brick factory Zarankiewicz crossing problem,open,none_known,mixed,none,Crossing number of complete bipartite graphs equals Zarankiewicz number
+C028,graph_theory,drawing_embedding,Guy complete graph crossing number conjecture,open,none_known,mixed,none,Crossing number formula for complete graphs
+C029,graph_theory,drawing_embedding,Universal point sets subquadratic planar graphs problem,open,none_known,mixed,none,Subquadratic size universal point set for planar graphs; existence and size bounds open
+C030,graph_theory,restriction_parameters,Conference graph existence problem,open,none_known,mixed,none,Existence of conference graphs for admissible parameters beyond known constructions
+C031,graph_theory,restriction_parameters,"Conway 99-graph SRG(99,14,1,2) existence problem",open,conway_1000_usd_historical_offer_verify_current_claim_route,finite_certificate,none,"Strongly regular graph with parameters 99 14 1 2; a single explicit graph would be a finite certificate, nonexistence needs proof"
+C032,graph_theory,restriction_parameters,Degree diameter largest graph problem,open,none_known,mixed,none,Largest order of graph with given degree and diameter; many parameter pairs unresolved
+C033,graph_theory,restriction_parameters,Jorgensen K6 minor apex conjecture,open,none_known,mixed,none,K6 minor free graphs have apex structure in Jorgensen form
+C034,graph_theory,restriction_parameters,Moore graph degree 57 girth 5 existence problem,open,none_known,finite_certificate,none,Existence of Moore graph of degree 57 and girth 5; explicit graph would certify existence
+C035,graph_theory,restriction_parameters,Strongly regular geodetic graphs classification problem,open,none_known,mixed,none,Classification and existence of strongly regular geodetic graphs beyond known families
+C036,graph_theory,subgraphs,Barnette Hamiltonian cubic bipartite planar conjecture,open,none_known,mixed,none,Every cubic bipartite planar 3-connected graph is Hamiltonian
+C037,graph_theory,subgraphs,Gilbert-Pollak Steiner ratio conjecture,open,none_known,mixed,none,"Steiner ratio in Euclidean plane equals sqrt(3)/2; partial progress known, full statement historically open in standard lists"
+C038,graph_theory,subgraphs,Chvatal toughness Hamiltonian conjecture,open,none_known,mixed,none,Sufficient toughness threshold forcing Hamiltonicity
+C039,graph_theory,subgraphs,Cycle double cover conjecture,open,none_known,mixed,none,Every bridgeless graph has a cycle double cover
+C040,graph_theory,subgraphs,Erdos-Gyarfas power of two cycles in cubic graphs conjecture,open,none_known,finite_certificate,mathematics_lane,Every cubic graph contains a cycle whose length is a power of two
+C041,graph_theory,subgraphs,Erdos-Hajnal forbidden induced subgraph conjecture,open,none_known,formal_proof,none,Polynomial chi bound for graphs excluding a fixed induced subgraph; proved for some forbidden graphs
+C042,graph_theory,subgraphs,Grunbaum-Nash-Williams toroidal Hamiltonian conjecture,open,none_known,mixed,none,Hamiltonian cycles in toroidal triangulations in the stated form
+C043,graph_theory,subgraphs,Linear arboricity paths conjecture,open,none_known,mixed,none,Linear arboricity bound ceil((Delta+1)/2) in the stated form
+C044,graph_theory,subgraphs,Lovasz Hamiltonian symmetric graphs conjecture,open,none_known,mixed,none,"Connected vertex transitive graphs have Hamiltonian path, with Hamiltonian cycle form for many cases"
+C045,graph_theory,subgraphs,Oberwolfach decomposition problem,open,none_known,mixed,none,"Decomposition of complete graphs into given 2-regular spanning subgraphs; many cases resolved, general form tracked as open in lists"
+C046,graph_theory,subgraphs,Pathwidth of cubic graphs maximum problem,open,none_known,computation,none,Maximum pathwidth of cubic graphs on n vertices and exact extremal structure
+C047,graph_theory,subgraphs,Graph reconstruction and digraph reconstruction conjectures,open,none_known,mixed,none,Graphs and digraphs determined by vertex deleted subgraphs; digraph form has counterexamples in some variants so exact variant matters
+C048,graph_theory,subgraphs,Snake in the box induced path hypercube problem,open,none_known,computation,none,Longest induced path in hypercube; exact values unknown for larger dimensions
+C049,graph_theory,subgraphs,Sumner tournament oriented tree conjecture,open,none_known,mixed,none,Every tournament on 2n-2 vertices contains every oriented tree on n vertices; large n progress known
+C050,graph_theory,subgraphs,Szymanski hypercube routing conjecture,open,none_known,mixed,none,Permutation routing on hypercube by dimension order variants; exact form and dimension range matter
+C051,graph_theory,subgraphs,Tuza triangles hitting edges conjecture,open,none_known,mixed,none,Edges needed to hit all triangles at most twice size of maximum triangle packing
+C052,graph_theory,subgraphs,Unfriendly partition countable graphs conjecture,open,none_known,formal_proof,none,"Countable graphs have unfriendly partition; finite case known, infinite case is the issue"
+C053,graph_theory,subgraphs,Vizing domination Cartesian product conjecture,open,none_known,mixed,none,Domination number of Cartesian product at least product of domination numbers
+C054,graph_theory,subgraphs,Walecki hypergraph Hamiltonian tight cycles problem,open,none_known,mixed,none,Hamiltonian tight cycle decomposition of complete hypergraphs in Walecki form
+C055,graph_theory,subgraphs,Zarankiewicz bipartite edges problem,open,none_known,computation,none,"Maximum edges in bipartite graph with no complete bipartite subgraph K_{s,t}; exact values mostly unknown"
+C056,graph_theory,word_representation,Word representation copies greater than floor(n/2) problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C057,graph_theory,word_representation,Characterise non-word-representable planar graphs problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C058,graph_theory,word_representation,Forbidden induced subgraphs characterisation of word-representable graphs problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C059,graph_theory,word_representation,Near-triangulations K4 characterisation word representation problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C060,graph_theory,word_representation,Representation number 3 classification problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C061,graph_theory,word_representation,Crown graphs longest word-representants bipartite problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C062,graph_theory,word_representation,Line graph non-word-representable characterisation problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C063,graph_theory,word_representation,Hard graph problems via word representations problem,open,none_known,mixed,none,Word-representable graphs open problem as listed; finite examples checkable but characterisation or bound needs proof
+C064,graph_theory,miscellaneous,Delta conjecture rainbow triangle problem,open,none_known,mixed,none,Rainbow triangle and delta system form as listed; exact variant must be pinned before work
+C065,graph_theory,miscellaneous,Imbalance graphic multiset problem,open,none_known,mixed,none,Which imbalance multisets are graphic in the stated sense
+C066,graph_theory,miscellaneous,Implicit graph hereditary classes problem,open,none_known,formal_proof,none,Implicit representation of hereditary graph classes and label size bounds
+C067,graph_theory,miscellaneous,Ryser matching transversal hypergraph conjecture,open,none_known,mixed,none,"Matching and transversal numbers in r-partite hypergraphs, tau at most (r-1) nu form"
+C068,graph_theory,miscellaneous,Second neighborhood oriented graphs conjecture,open,none_known,mixed,none,Every oriented graph has a vertex whose second out-neighbourhood is at least its first
+C069,graph_theory,miscellaneous,Sidorenko homomorphism densities conjecture,open,none_known,formal_proof,none,Homomorphism density lower bound for bipartite graphs in Sidorenko form
+C070,graph_theory,miscellaneous,Teschner bondage number conjecture,open,none_known,mixed,none,Bondage number bound in terms of maximum degree
+C071,graph_theory,miscellaneous,Tutte nowhere-zero 5-flow conjecture,open,none_known,mixed,none,Every bridgeless graph has a nowhere-zero 5-flow
+C072,graph_theory,miscellaneous,Tutte Petersen-minor-free 4-flow conjecture,open,none_known,mixed,none,Bridgeless Petersen minor free graphs have nowhere-zero 4-flow
+C073,graph_theory,miscellaneous,Woodall dicut dijoins conjecture,open,none_known,mixed,none,Dicut packing and dijoin covering bound in directed graphs
+C074,model_theory,model_theory,Cherlin-Zilber conjecture,open,none_known,theory_only,none,Infinite simple groups of finite Morley rank are algebraic groups over algebraically closed fields
+C075,model_theory,model_theory,Generalized star height problem,open,none_known,theory_only,none,Decidability and characterisation for generalized star height of regular languages
+C076,model_theory,model_theory,Hilbert tenth problem over number fields,open,none_known,theory_only,none,Decidability of Diophantine equations over rings of integers of number fields; varies by field
+C077,model_theory,model_theory,Kueker conjecture,open,none_known,theory_only,none,Uncountably categorical theories and finite language or related Kueker form as listed
+C078,model_theory,model_theory,Main gap bundled problems,open,none_known,theory_only,none,Bundled main gap and structure theory questions for first order theories as listed
+C079,model_theory,model_theory,"Shelah categoricity conjecture for L_{omega1,omega}",open,none_known,theory_only,none,"Categoricity transfer in infinitary logic L_{omega1,omega}"
+C080,model_theory,model_theory,Shelah eventual categoricity conjecture for AECs,open,none_known,theory_only,none,Eventual categoricity in abstract elementary classes above a threshold cardinal
+C081,model_theory,model_theory,Stable field separably closed conjecture,open,none_known,theory_only,none,Stable fields are separably closed in the stated form
+C082,model_theory,model_theory,Stable forking conjecture,open,none_known,theory_only,none,Forking equals dividing in stable theories in the relevant form as listed
+C083,model_theory,model_theory,Tarski exponential function decidability problem,open,none_known,theory_only,none,Decidability of real exponential field; conditional results via Schanuel type assumptions
+C084,model_theory,model_theory,Universality of C-free graphs problem,open,none_known,theory_only,none,Universal graphs for classes excluding a fixed graph C and optimal size
+C085,model_theory,model_theory,Universality spectrum minimum problem,open,none_known,theory_only,none,Minimum of universality spectrum for first order theories as listed
+C086,model_theory,model_theory,AEC omitting types from aleph_{omega1} to continuum problem,open,none_known,theory_only,none,Omitting types and categoricity range problem in abstract elementary classes as listed
+C087,model_theory,model_theory,Henson graphs finite model property problem,open,none_known,theory_only,none,Finite model property questions for Henson graphs and related universal homogeneous graphs
+C088,model_theory,model_theory,Homogeneous structure reducts finite problem,open,none_known,theory_only,none,Reducts of homogeneous structures and finiteness of the reduct lattice in stated cases
+C089,model_theory,model_theory,O-minimal trans-exponential function problem,open,none_known,theory_only,none,Model theory of trans-exponential and related o-minimal expansions
+C090,model_theory,model_theory,Atomic models categoricity in aleph_n problem,open,none_known,theory_only,none,Categoricity of atomic models in aleph_n for n beyond known cases
+C091,model_theory,model_theory,Infinite minimal field characteristic 0 algebraically closed problem,open,none_known,theory_only,none,Whether an infinite minimal field of characteristic 0 must be algebraically closed
+C092,model_theory,model_theory,Borel monadic real order and well-ordering decidability problem,open,none_known,theory_only,none,Decidability of Borel monadic theories of real order and well-orderings as listed
+C093,model_theory,model_theory,Laurent series and polynomial field decidability problems,open,none_known,theory_only,none,Decidability of theories of Laurent series fields and polynomial rings or fields as listed
+C094,model_theory,model_theory,Beth definability and delta interpolation logic problem,open,none_known,theory_only,none,Beth definability and interpolation variants in the stated logic
+C095,model_theory,model_theory,Keisler order structure problem,open,none_known,theory_only,none,Structure of Keisler order on countable complete theories
+C096,model_theory,model_theory,Proof-theoretic ordinal of second-order arithmetic in ZFC problem,open,none_known,theory_only,none,Exact proof theoretic ordinal and strength calibration as listed
+C097,probability,probability,Ibragimov-Iosifescu phi-mixing problem,open,none_known,theory_only,none,Phi-mixing and central limit or invariance principle conditions in Ibragimov-Iosifescu form as listed
