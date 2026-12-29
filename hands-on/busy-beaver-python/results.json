@@ -1,0 +1,223 @@
+{
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "convention": "Z halting transition writes, moves, counts as step; blank tape; start A; S(n)=max steps, Sigma(n)=max ones",
+  "machine_counts": {
+    "1": 64,
+    "2": 20736,
+    "3": 16777216,
+    "4": 25600000000,
+    "5": 63403380965376,
+    "6": 232218265089212416
+  },
+  "champions": {
+    "2": {
+      "code": "1RB1LB_1LA1RZ",
+      "expected_steps": 6,
+      "expected_ones": 4,
+      "result": {
+        "halted": true,
+        "steps": 6,
+        "ones": 4,
+        "head": 0,
+        "tape_ones_at": [
+          -2,
+          -1,
+          0,
+          1
+        ]
+      },
+      "seconds": 0.0,
+      "match": true,
+      "trace": [
+        {
+          "step": 1,
+          "state": "A",
+          "head": 0,
+          "read": 0,
+          "write": 1,
+          "move": "R",
+          "next": "B"
+        },
+        {
+          "step": 2,
+          "state": "B",
+          "head": 1,
+          "read": 0,
+          "write": 1,
+          "move": "L",
+          "next": "A"
+        },
+        {
+          "step": 3,
+          "state": "A",
+          "head": 0,
+          "read": 1,
+          "write": 1,
+          "move": "L",
+          "next": "B"
+        },
+        {
+          "step": 4,
+          "state": "B",
+          "head": -1,
+          "read": 0,
+          "write": 1,
+          "move": "L",
+          "next": "A"
+        },
+        {
+          "step": 5,
+          "state": "A",
+          "head": -2,
+          "read": 0,
+          "write": 1,
+          "move": "R",
+          "next": "B"
+        },
+        {
+          "step": 6,
+          "state": "B",
+          "head": -1,
+          "read": 1,
+          "write": 1,
+          "move": "R",
+          "next": "Z"
+        }
+      ]
+    },
+    "3": {
+      "code": "1RB1RZ_1LB0RC_1LC1LA",
+      "expected_steps": 21,
+      "expected_ones": 5,
+      "result": {
+        "halted": true,
+        "steps": 21,
+        "ones": 5,
+        "head": 1,
+        "tape_ones_at": [
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "seconds": 0.0,
+      "match": true
+    },
+    "4": {
+      "code": "1RB1LB_1LA0LC_1RZ1LD_1RD0RA",
+      "expected_steps": 107,
+      "expected_ones": 13,
+      "result": {
+        "halted": true,
+        "steps": 107,
+        "ones": 13,
+        "head": -9,
+        "tape_ones_at": [
+          -10,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "seconds": 0.0,
+      "match": true
+    },
+    "5": {
+      "code": "1RB1LC_1RC1RB_1RD0LE_1LA1LD_1RZ0LA",
+      "expected_steps": 47176870,
+      "expected_ones": 4098,
+      "result": {
+        "halted": true,
+        "steps": 47176870,
+        "ones": 4098,
+        "head": -12242
+      },
+      "seconds": 24.179,
+      "match": true
+    }
+  },
+  "sigma3_machine": {
+    "code": "1RB1RZ_0RC1RB_1LC1LA",
+    "expected_steps": 14,
+    "expected_ones": 6,
+    "result": {
+      "halted": true,
+      "steps": 14,
+      "ones": 6,
+      "head": 2,
+      "tape_ones_at": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "match": true
+  },
+  "exhaustive_n2": {
+    "total": 20736,
+    "halted_within_cap": 9784,
+    "cap": 200,
+    "max_steps": 6,
+    "max_ones": 4,
+    "a_max_steps_code": "0LB0LZ_1RA1LB",
+    "halted_step_distribution": {
+      "1": 6912,
+      "2": 2304,
+      "3": 384,
+      "4": 128,
+      "5": 16,
+      "6": 40
+    },
+    "note": "Machines not halting within cap are not proved non-halting here; known S(2)=6 makes cap 200 decisive only via literature."
+  },
+  "random_n3": {
+    "n": 3,
+    "trials": 100000,
+    "cap": 120,
+    "seed": 42,
+    "halted_within_cap": 45305,
+    "halted_fraction": 0.4531,
+    "max_steps_found": 18,
+    "max_ones_found": 5,
+    "best_steps_code": "1RC0LC_1LA1LZ_0RB1RB"
+  },
+  "random_n4": {
+    "n": 4,
+    "trials": 50000,
+    "cap": 300,
+    "seed": 42,
+    "halted_within_cap": 21746,
+    "halted_fraction": 0.4349,
+    "max_steps_found": 23,
+    "max_ones_found": 5,
+    "best_steps_code": "1RD1RA_1RB0RC_1LD1RC_0LB0RZ"
+  },
+  "antihydra_map": {
+    "halted_in_map": false,
+    "iterations": 10000,
+    "evens": 4954,
+    "odds": 5046,
+    "final_counter_a": 4862,
+    "min_counter_a_after_start": 2,
+    "final_b_digits": 1762,
+    "note": "Finite check only. Halting of Antihydra is open; no claim."
+  },
+  "all_champions_match": true
+}

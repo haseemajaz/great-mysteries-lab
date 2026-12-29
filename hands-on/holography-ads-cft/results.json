@@ -1,0 +1,95 @@
+{
+  "lane": "hands-on holography AdS/CFT Page curve toy",
+  "accounting": {
+    "solved": 0,
+    "claims": 0,
+    "spent_usd": 0,
+    "earned_usd": 0,
+    "posted": false
+  },
+  "ai_declared": true,
+  "units": "nats, x=t/tau dimensionless",
+  "parameters": {
+    "S0_nats": 8.317766166719343,
+    "S0_definition": "ln(4096)",
+    "primary_alpha": 1.3333333333333333,
+    "alphas": [
+      1.0,
+      1.3333333333333333
+    ],
+    "tau": 1.0
+  },
+  "cases": {
+    "1.0": {
+      "alpha": 1.0,
+      "page_time_fraction": 0.6464466094067263,
+      "page_time_bisection": 0.6464466094067263,
+      "page_time_abs_diff": 0.0,
+      "peak_entropy_nats": 4.1588830833596715,
+      "peak_fraction_of_S0": 0.5,
+      "branch_gap_at_page": 0.0,
+      "left_limit_eps1e-7": 4.158882299153194,
+      "right_limit_eps1e-7": 4.15888229915312,
+      "continuity_gap_eps": 7.37188088351104e-14,
+      "derivative_left_hawking_per_tau": 7.842065147748377,
+      "derivative_right_island_per_tau": -7.842065147748377,
+      "endpoint_start_nats": 0.0,
+      "endpoint_end_nats": 0.0,
+      "naive_hawking_final_nats": 8.317766166719343,
+      "grid_peak_nats": 4.1585175773861875,
+      "grid_peak_x": 0.6464
+    },
+    "1.3333333333333333": {
+      "alpha": 1.3333333333333333,
+      "page_time_fraction": 0.568040602275169,
+      "page_time_bisection": 0.568040602275169,
+      "page_time_abs_diff": 0.0,
+      "peak_entropy_nats": 4.753009238125339,
+      "peak_fraction_of_S0": 0.5714285714285714,
+      "branch_gap_at_page": 0.0,
+      "left_limit_eps1e-7": 4.75300826004801,
+      "right_limit_eps1e-7": 4.753008504567286,
+      "continuity_gap_eps": 2.445192759381598e-07,
+      "derivative_left_hawking_per_tau": 9.780773662545064,
+      "derivative_right_island_per_tau": -7.3355802469087985,
+      "endpoint_start_nats": 0.0,
+      "endpoint_end_nats": 0.0,
+      "naive_hawking_final_nats": 11.090354888959123,
+      "grid_peak_nats": 4.7526121226827485,
+      "grid_peak_x": 0.568
+    }
+  },
+  "haar_mind_bending_comparison": {
+    "D": 4096,
+    "peak_split": [
+      64,
+      64
+    ],
+    "peak_mean_nats": 3.658847967873767,
+    "peak_page_formula_nats": 3.659025493260554,
+    "peak_island_min_nats": 4.1588830833596715,
+    "island_min_minus_page_formula": 0.49985759009911757,
+    "alpha1_toy_peak_equals_ln64": 0.0
+  },
+  "checks": {
+    "alpha_1.0000": {
+      "min_switch_at_page": true,
+      "continuity_branch_gap_lt_1e-12": true,
+      "continuity_eps_gap_lt_1e-5": true,
+      "derivative_sign_change": true,
+      "endpoints_zero": true,
+      "monotone_rise_then_fall_grid": true,
+      "bisection_matches_analytic_lt_1e-12": true
+    },
+    "alpha_1.3333": {
+      "min_switch_at_page": true,
+      "continuity_branch_gap_lt_1e-12": true,
+      "continuity_eps_gap_lt_1e-5": true,
+      "derivative_sign_change": true,
+      "endpoints_zero": true,
+      "monotone_rise_then_fall_grid": true,
+      "bisection_matches_analytic_lt_1e-12": true
+    },
+    "alpha1_peak_is_ln64": true
+  }
+}

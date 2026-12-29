@@ -1,0 +1,4 @@
+Great Mysteries Lab, Lean 4 hands-on
+add_zero_example is a theorem about every Nat, for example 41 + 0 = 41
+Elementary theorems live in GreatMysteriesLean/Basic.lean
+Skeleton files with sorry live in skeletons/ and are not verified

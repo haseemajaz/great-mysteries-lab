@@ -1,0 +1,8 @@
+info: great-mysteries-lean: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [4/10] Built GreatMysteriesLean.Basic (676ms)
+✔ [6/10] Built GreatMysteriesLean.Basic:c.o (1.7s)
+✔ [7/10] Built Main (2.0s)
+✔ [9/10] Built Main:c.o (182ms)
+✔ [10/10] Built «great-mysteries-lean»:exe (1.8s)
+Build completed successfully (10 jobs).

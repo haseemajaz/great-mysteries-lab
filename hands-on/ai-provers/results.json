@@ -1,0 +1,419 @@
+{
+  "lane": "great-mysteries-lab hands-on ai-provers",
+  "ai_declared": true,
+  "solved": 0,
+  "claims": 0,
+  "cost_usd": 0,
+  "system": "toy equational rewrite system, 16 named rules, expressions over variables a, b and constants 0, 1, 2",
+  "goals": [
+    {
+      "name": "warmup_identity",
+      "note": "a*(b+0)+0 = a*b",
+      "start": "((a * (b + 0)) + 0)",
+      "goal": "(a * b)",
+      "branching_at_start": 6,
+      "bfs": {
+        "found": true,
+        "proof_length": 2,
+        "nodes_expanded": 3,
+        "nodes_generated": 16,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "add_zero_r",
+            "position": [],
+            "from": "((a * (b + 0)) + 0)",
+            "to": "(a * (b + 0))"
+          },
+          {
+            "rule": "add_zero_r",
+            "position": [
+              2
+            ],
+            "from": "(a * (b + 0))",
+            "to": "(a * b)"
+          }
+        ]
+      },
+      "greedy_best_first": {
+        "found": true,
+        "proof_length": 2,
+        "nodes_expanded": 2,
+        "nodes_generated": 9,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "add_zero_r",
+            "position": [
+              1,
+              2
+            ],
+            "from": "((a * (b + 0)) + 0)",
+            "to": "((a * b) + 0)"
+          },
+          {
+            "rule": "add_zero_r",
+            "position": [],
+            "from": "((a * b) + 0)",
+            "to": "(a * b)"
+          }
+        ]
+      },
+      "brute_force_dfs": {
+        "found": true,
+        "proof_length": 2,
+        "nodes_expanded": 3,
+        "nodes_generated": 16,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "add_zero_r",
+            "position": [],
+            "from": "((a * (b + 0)) + 0)",
+            "to": "(a * (b + 0))"
+          },
+          {
+            "rule": "add_zero_r",
+            "position": [
+              2
+            ],
+            "from": "(a * (b + 0))",
+            "to": "(a * b)"
+          }
+        ]
+      },
+      "grid_points_agree": 49,
+      "tamper_test": {
+        "checker_ok": false,
+        "reason": "step 0: rule mul_zero does not apply"
+      },
+      "bfs_expanded_over_brute_force": 1.0
+    },
+    {
+      "name": "square_of_sum",
+      "note": "(a+b)*(a+b) = a*a + (2*a)*b + b*b",
+      "start": "((a + b) * (a + b))",
+      "goal": "(((a * a) + ((2 * a) * b)) + (b * b))",
+      "branching_at_start": 4,
+      "bfs": {
+        "found": true,
+        "proof_length": 8,
+        "nodes_expanded": 441,
+        "nodes_generated": 3341,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "distrib_l",
+            "position": [],
+            "from": "((a + b) * (a + b))",
+            "to": "(((a + b) * a) + ((a + b) * b))"
+          },
+          {
+            "rule": "comm_mul",
+            "position": [
+              1
+            ],
+            "from": "(((a + b) * a) + ((a + b) * b))",
+            "to": "((a * (a + b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "distrib_l",
+            "position": [
+              1
+            ],
+            "from": "((a * (a + b)) + ((a + b) * b))",
+            "to": "(((a * a) + (a * b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "distrib_r",
+            "position": [
+              2
+            ],
+            "from": "(((a * a) + (a * b)) + ((a + b) * b))",
+            "to": "(((a * a) + (a * b)) + ((a * b) + (b * b)))"
+          },
+          {
+            "rule": "assoc_add_r",
+            "position": [],
+            "from": "(((a * a) + (a * b)) + ((a * b) + (b * b)))",
+            "to": "((((a * a) + (a * b)) + (a * b)) + (b * b))"
+          },
+          {
+            "rule": "assoc_add_l",
+            "position": [
+              1
+            ],
+            "from": "((((a * a) + (a * b)) + (a * b)) + (b * b))",
+            "to": "(((a * a) + ((a * b) + (a * b))) + (b * b))"
+          },
+          {
+            "rule": "double",
+            "position": [
+              1,
+              2
+            ],
+            "from": "(((a * a) + ((a * b) + (a * b))) + (b * b))",
+            "to": "(((a * a) + (2 * (a * b))) + (b * b))"
+          },
+          {
+            "rule": "assoc_mul_r",
+            "position": [
+              1,
+              2
+            ],
+            "from": "(((a * a) + (2 * (a * b))) + (b * b))",
+            "to": "(((a * a) + ((2 * a) * b)) + (b * b))"
+          }
+        ]
+      },
+      "greedy_best_first": {
+        "found": true,
+        "proof_length": 9,
+        "nodes_expanded": 301,
+        "nodes_generated": 2290,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "distrib_l",
+            "position": [],
+            "from": "((a + b) * (a + b))",
+            "to": "(((a + b) * a) + ((a + b) * b))"
+          },
+          {
+            "rule": "comm_mul",
+            "position": [
+              1
+            ],
+            "from": "(((a + b) * a) + ((a + b) * b))",
+            "to": "((a * (a + b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "distrib_l",
+            "position": [
+              1
+            ],
+            "from": "((a * (a + b)) + ((a + b) * b))",
+            "to": "(((a * a) + (a * b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "assoc_add_l",
+            "position": [],
+            "from": "(((a * a) + (a * b)) + ((a + b) * b))",
+            "to": "((a * a) + ((a * b) + ((a + b) * b)))"
+          },
+          {
+            "rule": "factor_r",
+            "position": [
+              2
+            ],
+            "from": "((a * a) + ((a * b) + ((a + b) * b)))",
+            "to": "((a * a) + ((a + (a + b)) * b))"
+          },
+          {
+            "rule": "assoc_add_r",
+            "position": [
+              2,
+              1
+            ],
+            "from": "((a * a) + ((a + (a + b)) * b))",
+            "to": "((a * a) + (((a + a) + b) * b))"
+          },
+          {
+            "rule": "double",
+            "position": [
+              2,
+              1,
+              1
+            ],
+            "from": "((a * a) + (((a + a) + b) * b))",
+            "to": "((a * a) + (((2 * a) + b) * b))"
+          },
+          {
+            "rule": "distrib_r",
+            "position": [
+              2
+            ],
+            "from": "((a * a) + (((2 * a) + b) * b))",
+            "to": "((a * a) + (((2 * a) * b) + (b * b)))"
+          },
+          {
+            "rule": "assoc_add_r",
+            "position": [],
+            "from": "((a * a) + (((2 * a) * b) + (b * b)))",
+            "to": "(((a * a) + ((2 * a) * b)) + (b * b))"
+          }
+        ]
+      },
+      "brute_force_dfs": {
+        "found": true,
+        "proof_length": 8,
+        "nodes_expanded": 49437,
+        "nodes_generated": 379884,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "distrib_l",
+            "position": [],
+            "from": "((a + b) * (a + b))",
+            "to": "(((a + b) * a) + ((a + b) * b))"
+          },
+          {
+            "rule": "comm_mul",
+            "position": [
+              1
+            ],
+            "from": "(((a + b) * a) + ((a + b) * b))",
+            "to": "((a * (a + b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "distrib_l",
+            "position": [
+              1
+            ],
+            "from": "((a * (a + b)) + ((a + b) * b))",
+            "to": "(((a * a) + (a * b)) + ((a + b) * b))"
+          },
+          {
+            "rule": "distrib_r",
+            "position": [
+              2
+            ],
+            "from": "(((a * a) + (a * b)) + ((a + b) * b))",
+            "to": "(((a * a) + (a * b)) + ((a * b) + (b * b)))"
+          },
+          {
+            "rule": "assoc_add_r",
+            "position": [],
+            "from": "(((a * a) + (a * b)) + ((a * b) + (b * b)))",
+            "to": "((((a * a) + (a * b)) + (a * b)) + (b * b))"
+          },
+          {
+            "rule": "assoc_add_l",
+            "position": [
+              1
+            ],
+            "from": "((((a * a) + (a * b)) + (a * b)) + (b * b))",
+            "to": "(((a * a) + ((a * b) + (a * b))) + (b * b))"
+          },
+          {
+            "rule": "double",
+            "position": [
+              1,
+              2
+            ],
+            "from": "(((a * a) + ((a * b) + (a * b))) + (b * b))",
+            "to": "(((a * a) + (2 * (a * b))) + (b * b))"
+          },
+          {
+            "rule": "assoc_mul_r",
+            "position": [
+              1,
+              2
+            ],
+            "from": "(((a * a) + (2 * (a * b))) + (b * b))",
+            "to": "(((a * a) + ((2 * a) * b)) + (b * b))"
+          }
+        ]
+      },
+      "grid_points_agree": 49,
+      "tamper_test": {
+        "checker_ok": false,
+        "reason": "step 0: rule mul_zero does not apply"
+      },
+      "bfs_expanded_over_brute_force": 0.00892
+    },
+    {
+      "name": "distribute_then_collect",
+      "note": "a*b + a*a = a*(b+a)",
+      "start": "((a * b) + (a * a))",
+      "goal": "(a * (b + a))",
+      "branching_at_start": 3,
+      "bfs": {
+        "found": true,
+        "proof_length": 1,
+        "nodes_expanded": 1,
+        "nodes_generated": 2,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "factor_l",
+            "position": [],
+            "from": "((a * b) + (a * a))",
+            "to": "(a * (b + a))"
+          }
+        ]
+      },
+      "greedy_best_first": {
+        "found": true,
+        "proof_length": 1,
+        "nodes_expanded": 1,
+        "nodes_generated": 3,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "factor_l",
+            "position": [],
+            "from": "((a * b) + (a * a))",
+            "to": "(a * (b + a))"
+          }
+        ]
+      },
+      "brute_force_dfs": {
+        "found": true,
+        "proof_length": 1,
+        "nodes_expanded": 1,
+        "nodes_generated": 3,
+        "checker_ok": true,
+        "checker_reason": "all steps verified, final state equals goal",
+        "proof": [
+          {
+            "rule": "factor_l",
+            "position": [],
+            "from": "((a * b) + (a * a))",
+            "to": "(a * (b + a))"
+          }
+        ]
+      },
+      "grid_points_agree": 49,
+      "tamper_test": {
+        "checker_ok": false,
+        "reason": "step 0: rule mul_zero does not apply"
+      },
+      "bfs_expanded_over_brute_force": 1.0
+    },
+    {
+      "name": "unreachable_control",
+      "note": "a+b = a*b is false in general; search must fail, checker must never accept. Depth capped at 5.",
+      "start": "(a + b)",
+      "goal": "(a * b)",
+      "branching_at_start": 1,
+      "bfs": {
+        "found": false,
+        "proof_length": null,
+        "nodes_expanded": 2,
+        "nodes_generated": 2,
+        "checker_ok": null,
+        "checker_reason": "no proof found",
+        "proof": []
+      },
+      "greedy_best_first": null,
+      "brute_force_dfs": {
+        "found": false,
+        "proof_length": null,
+        "nodes_expanded": 5,
+        "nodes_generated": 5,
+        "checker_ok": null,
+        "checker_reason": "no proof found",
+        "proof": []
+      }
+    }
+  ]
+}
